@@ -8,4 +8,4 @@ If you want to deploy Magma, the docs at https://magma.github.io/magma/ will wal
 Contributing
 ---
 
-Link to contributing guidelines to come.
+Start with [[Contributing]], then read the general coding conventions and the page(s) relevant to the languages that you're submitting code in.
