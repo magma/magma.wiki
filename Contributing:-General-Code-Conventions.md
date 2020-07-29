@@ -1,6 +1,7 @@
 These are general architecture/cleanliness guidelines for all contributed code. There are also language-specific guidelines in different pages:
 
-TODO link here
+- [Go](Contributing: Go Code Conventions)
+- [Python](Contributing: Python Code Conventions)
 
 Single Responsibilities
 ---
