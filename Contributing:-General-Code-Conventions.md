@@ -57,7 +57,7 @@ func NewMyService(storage MyServiceStorage, search SearchQuerier) MyService {
 Avoid Non-Trivial Static Functions
 ---
 
-Complex logic doesn't belong in a static (not bound to a class/struct) method/function. Any calling code that uses a complex static function is creating an implicit dependency on that logic. Pull interfaces out of your complex static functions and inject them into the components that depend on them.
+Complex logic doesn't belong in a static (not bound to an interface) method/function. Any calling code that uses a complex static function is creating an implicit dependency on that logic. Pull interfaces out of your complex static functions and inject them into the components that depend on them.
 
 Only Write Trivial Logic in Contructors
 ---
