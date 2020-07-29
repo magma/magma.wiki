@@ -87,7 +87,7 @@ def main():
 
 # And if you don't want your caller to instantiate the connection:
 
-def create_my_service() -> MyService:
+def create_my_service_redis() -> MyService:
   redis_connection = ...
   ...
   return MyService(storage)
