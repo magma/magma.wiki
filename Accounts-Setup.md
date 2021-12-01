@@ -1,0 +1,1 @@
+This page will describe what accounts are needed to be able to contribute to Magma
