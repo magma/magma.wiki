@@ -7,5 +7,5 @@ This document contains information about the Magma community to help new and est
 5. [Accounts Setup](https://github.com/magma/magma/wiki/Accounts-Setup)
 6. [Tracking and Fixing Bugs](https://github.com/magma/magma/wiki/Tracking-and-Fixing-Bugs)
 7. [Adding and Tracking Proposals](https://github.com/magma/magma/wiki/Adding-and-Tracking-Proposals)
-8. Contributing code
+8. [Contributing Code](https://github.com/magma/magma/wiki/Contributing-Code)
 9. Contributing documentation
