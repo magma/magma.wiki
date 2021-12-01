@@ -5,7 +5,7 @@ This document contains information about the Magma community to help new and est
 2. [Communication Tools and Processes](https://github.com/magma/magma/wiki/Communication-Tools-and-Processes)
 4. [Tools](https://github.com/magma/magma/wiki/Tools)
 5. [Accounts Setup](https://github.com/magma/magma/wiki/Accounts-Setup)
-6. Tracking and fixing bugs
+6. [Tracking and Fixing Bugs](https://github.com/magma/magma/wiki/Tracking-and-Fixing-Bugs)
 7. Adding and tracking proposals
 8. Contributing code
 9. Contributing documentation
