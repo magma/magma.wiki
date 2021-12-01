@@ -1,0 +1,1 @@
+This page will describe the release cycle and release management in Magma
