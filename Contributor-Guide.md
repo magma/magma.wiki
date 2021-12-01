@@ -1,7 +1,7 @@
 # Introduction
 This document contains information about the Magma community to help new and established contributors to make themselves familiar with the tools and processes that the community is using.
 
-1. 
+1. Overview of the Community Structure and Governance
 2. Communication tools and processes
 3. Overview of the contribution workflow
 4. Tools overview (if not covered in the previous sections)
