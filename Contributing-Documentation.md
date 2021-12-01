@@ -1,0 +1,1 @@
+This page will describe how to contribute changes to the Magma documentation including the contributor guide
