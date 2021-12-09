@@ -31,8 +31,12 @@ Because Slack is not very durable or searchable - slack is not the preferred mec
 
 ## Github Issues
 
-[GH Issues](https://github.com/magma/magma/issues)
+Magma uses [GH Issues](https://github.com/magma/magma/issues) for a variety of purposes, including but perhaps not limited to:
+
+- [Tracking and Fixing Bugs](../Tracking-and-Fixing-Bugs)
+- Tying Pull Requests to efforts specified by GH Issues
+- Change [Proposal Process](../Adding-and-Tracking-Proposals)
 
 ## Github Discussions
 
-[GH Discussions](https://github.com/magma/magma/discussions)
+[GH Discussions](https://github.com/magma/magma/discussions) may be a good starting point for certain types of questions.  They are more durable and discoverable.  If you have a problem, you might start by searching here, or post a question.  If you want to propose some change to Magma, you might also begin here to see if there is a related historical discussion - or open a discussion yourself to get feedback on the idea before beginning the [Proposal Process](../Adding-and-Tracking-Proposals).
