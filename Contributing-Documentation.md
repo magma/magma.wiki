@@ -4,7 +4,9 @@ This page will describe how to contribute changes to the Magma documentation inc
 
 The Magma documentation website is generated through the [Docusaurus](https://docusaurus.io/) tool and is hosted under the Linux Foundation's Magma [page](https://www.magmacore.org/). Changes to the documentation made within the Magma Github repository will be reflected on within the Magma documentation [website](https://docs.magmacore.org/docs/basics/introduction.html). 
 
-In order to modify or add new documentation, users will need to navigate to the proper location within the Github. For edits to any versioned documents, users should navigate to the `magma/docs/docusaurus/versioned_docs/` parent directory and select the appropriate subfolder or file. For edits to master, users should navigate to the `magma/docs/readmes/` directory. Finally, for any general changes such as updates to the sidebars, packages, or Docker components, users should utilize the `magma/docs/docusaurus/` folder. 
+In order to modify or add new documentation, users will need to navigate to the proper location within the Github. For edits to any versioned documents, users should navigate to the `magma/docs/docusaurus/versioned_docs/` parent directory and select the appropriate subfolder or file. For edits to master, users should navigate to the `magma/docs/readmes/` directory.
+
+Finally, for any general changes such as updates to the sidebars, packages, or Docker components, users should utilize the `magma/docs/docusaurus/` folder. The `sidebars.json` and `siteConfig.js` are the main entry points for updating the look and feel of documentation site. The former determines which README docs are displayed, and the latter sets site-wide config values.
 
 # Styling and Writing Conventions
 
@@ -36,6 +38,23 @@ The end-goal is uniform, approachable documentation, especially in the Docusauru
 - Use long form of CLI flags
     - --deployment rather than -d.
 
+Follow the existing conventions when naming and placing new READMEs. Notably,
+
+- Use short, concise verbs as section and document titles (e.g. "Upgrade", "Deploy", "Debug")
+- Guide names and format should match across Magma components (i.e. Orc8r's "Upgrade to v1.4" and AGW's "Upgrade to v1.4" should flow together logically)
+- A document's ID should match its filename
+
+Some examples of proper naming
+
+- Upgrade guide (upgrade to v1.4)
+    - Title: `Upgrade to v1.4`
+    - ID: `upgrade_1_4`
+    - Filename: `lte/upgrade_1_4.md`, `orc8r/upgrade_1_4.md`
+- Deploy guide (install)
+    - Title: `Install Orchestrator`, `Install Access Gateway`
+    - ID: `deploy_install`
+    - Filename: `lte/deploy_install.md`, `orc8r/deploy_install.md`
+
 # Versioning Documentation
 
 All versioned documentation is located under the `magma/docs/docusaurus/versioned_docs/` folder. Prior to creating or editing documentation, ensure that the changes you are making are applied to the right versioned docs. If they are for an upcoming release, they can be placed within the master `magma/docs/readmes/` directory.  
@@ -50,12 +69,10 @@ Major releases will all follow the X.X.0 convention while minor releases and upd
 
 ### Versioning Process
 
-# Untitled
-
 If you want to cut a new versioned documentation release, bring up the Docusaurus container
 
 ```
-`cd ${MAGMA_ROOT}/docs/docusaurus
+cd ${MAGMA_ROOT}/docs/docusaurus
 docker-compose down
 docker build --tag magma_docusaurus .
 docker-compose -f docker-compose.yml -f docker-compose.publish.yml up --detach
@@ -65,17 +82,41 @@ docker-compose exec docusaurus bash`
 From inside the container, build the site
 
 ```
-`yarn install
-yarn build`
+yarn install
+yarn build
 ```
 
 Now you can create a new versioned release
 
 ```
-`yarn run version X.Y.0  # e.g. version 1.5.0`
+yarn run version X.Y.0  # e.g. version 1.5.0
 ```
 
 Commit all the new generated files and tweak the sidebars if you need to. Run `make dev` to preview your changes.
 
-## Versioning Workflow
-Roles and steps (https://docs.magmacore.org/docs/next/docs/docs_overview)
+# Versioning Workflow
+
+### Make changes
+
+- Add a doc: add the doc to the appropriate path under `docs/readmes/`, then update `sidebars.json` to include the added doc
+- Update a current doc: edit the relevant doc under `docs/readmes/`
+- Update a versioned doc: first update the corresponding current doc, then edit the relevant doc under `docs/docusaurus/versioned_docs`
+
+### Precommit
+
+Before pushing, verify your Markdown passes the linter. This is enforced by the `markdown-lint` [CI check](https://docs.magmacore.org/docs/next/contributing/contribute_ci_checks). See [Markdownlint rules](https://github.com/DavidAnson/markdownlint/blob/main/doc/Rules.md) and [Magma's Markdownlint config](https://github.com/magma/magma/blob/master/docs/readmes/.markdownlint.yaml) for more info
+
+```
+# Check if changes pass Markdown lintscd ${MAGMA_ROOT}/docs && make precommit
+# Automatically fix some of the lintscd ${MAGMA_ROOT}/docs && make precommit_fix
+```
+
+### View local changes
+
+Generate and run a local server serving your changes
+
+```
+cd ${MAGMA_ROOT}/docs && make dev
+```
+
+
