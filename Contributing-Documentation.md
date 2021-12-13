@@ -119,4 +119,7 @@ Generate and run a local server serving your changes
 cd ${MAGMA_ROOT}/docs && make dev
 ```
 
+# Contributor Guide Documentation
+
+In order to edit this document or other documents within in the Magma Contributor Guide Wiki you must first ensure your account is established as part of the Magma organization. Once you are a member of the organization you will see an "Edit" button located in the top right hand portion of each wiki page. Selecting this button will enable you to make edits to any page within the Magma Wiki. 
 
