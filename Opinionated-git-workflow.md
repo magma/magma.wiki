@@ -1,3 +1,5 @@
+### :warning: Some commands used in this workflow are not generally safe to use for beginners. Especially branch deletion and force pushes should only be made with care!
+
 ## Productivity tools
 
 This is a list of opinionated tools for a git workflow. No tool on the list is strictly required.
