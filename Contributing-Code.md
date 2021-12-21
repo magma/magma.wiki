@@ -35,7 +35,6 @@ Git has a [build in flag for sign-off](https://git-scm.com/docs/git-commit#Docum
 #### Pull-request and commit message title and following [conventional commits](https://www.conventionalcommits.org/en/v1.0.0/#summary) format
 
 - Supported scopes and types can be found in the [CI check definition](https://github.com/magma/magma/blob/master/.github/workflows/semantic-pr.yml). The list is based on [the original one from conventional commits project](https://github.com/commitizen/conventional-commit-types/blob/v3.0.0/index.json).
-- **Note:** Single-commit pull-requests also require the commit's title to follow the semantic format.
 - In short, the format is `type(scope): Title`, e.g. `fix(agw): Fix pyroute2 dependency`.
 
 #### Labeled backward-breaking pull requests
