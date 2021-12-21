@@ -32,7 +32,7 @@ Once your pull-request has been [approved and passed all CI checks](#code-review
 You must sign-off all commits on the originating branch for a pull-request. There is a CI check that will fail if any commit in your branch has an unsigned commit or an invalid signature.
 Git has a [build in flag for sign-off](https://git-scm.com/docs/git-commit#Documentation/git-commit.txt--s).
 
-#### Pull-request title following [conventional commits](https://www.conventionalcommits.org/en/v1.0.0/#summary) format
+#### Pull-request and commit message title and following [conventional commits](https://www.conventionalcommits.org/en/v1.0.0/#summary) format
 
 - Supported scopes and types can be found in the [CI check definition](https://github.com/magma/magma/blob/master/.github/workflows/semantic-pr.yml). The list is based on [the original one from conventional commits project](https://github.com/commitizen/conventional-commit-types/blob/v3.0.0/index.json).
 - **Note:** Single-commit pull-requests also require the commit's title to follow the semantic format.
