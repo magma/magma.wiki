@@ -1,1 +1,0 @@
-https://docs.magmacore.org/docs/next/contributing/contribute_conventions#python
