@@ -70,6 +70,7 @@ Most of the checks are implemented as [Github Actions](https://github.com/magma/
 ### Blocking Checks
 
 > ToDo: If and when documentation on components is migrated, the links here need to be updated.
+> Note: No user mentions in Github wiki so far: https://github.com/isaacs/github/issues/205.
 
 Merge blocking CI checks are listed below.
 
