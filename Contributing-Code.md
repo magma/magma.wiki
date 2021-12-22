@@ -13,6 +13,8 @@ VSCode works well with the devcontainer setup as described [here](Contributing-C
 
 # Coding Guidelines
 
+As coding guidelines are quite extensive, you can find them in the separate page about [Contributing Conventions](Contributing-Code-Conventions).
+
 # Developing Workflow
 
 Magma follows the standard "fork and pull-request" development workflow. For more information on this workflow, consider the following resources.
