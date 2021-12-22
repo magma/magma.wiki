@@ -76,7 +76,7 @@ Inside the newly created VSCode window, go to **File → Open Workspace** and se
 
 To open a GitHub codespace from any branch or pull request, you can use the `<Code>`-button usually situated somewhere on the top right of the page (depending on the view). The currently selected git reference will automatically be opened in the configured DevContainer.
 
-![Open Github codespace](assets/github-codespace-open.png)
+![Open Github codespace](assets/contributing/github-codespace-open.png)
 
 If you intend to make changes and submit a pull request, always select your fork of Magma.
 
@@ -100,6 +100,7 @@ With option 1 the state of your work would always be deleted when you terminate 
 With option 2 you use a previously cloned version of the repository already cloned on your hard-drive. This copy will than be reopened (i.e. mounted) to your running DevContainer. Changes to the code made outside the DevContainer will also be available inside, and vice versa. Be aware that the IDE might need some time or refresh to become aware of changes. With option 2 it is in principle possible to use other IDEs to code (e.g. IntelliJ), while still using DevContainer to build and test changes.
 
 To start a remote container in VS Code, press `F1` and search for `Remote - Containers`. An overview of options will be presented.
+
 ![Remote containers options](../assets/contributing/remote-containers.png)
 
 To follow the above-mentioned option 1, choose `Clone {Repository|Github Pull Request} in Container Volume...`.
