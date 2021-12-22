@@ -75,7 +75,9 @@ Inside the newly created VSCode window, go to **File → Open Workspace** and se
 - Membership of Magma organization in order to use [GitHub Codespaces](https://github.com/features/codespaces)
 
 To open a GitHub codespace from any branch or pull request, you can use the `<Code>`-button usually situated somewhere on the top right of the page (depending on the view). The currently selected git reference will automatically be opened in the configured DevContainer.
+
 ![Open Github codespace](assets/github-codespace-open.png)
+
 If you intend to make changes and submit a pull request, always select your fork of Magma.
 
 Any changes made inside the DevContainer will be wiped when it is upgraded. This should not happen often and you will always be given a prompt before the DevContainer upgrades. To have persisting personal configs, refer to the GitHub's documentation on [Personalizing Codespaces for your account](https://docs.github.com/en/codespaces/customizing-your-codespace/personalizing-codespaces-for-your-account).
