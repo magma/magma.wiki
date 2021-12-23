@@ -76,7 +76,7 @@ Inside the newly created VSCode window, go to **File → Open Workspace** and se
 
 To open a GitHub codespace from any branch or pull request, you can use the `<Code>`-button usually situated somewhere on the top right of the page (depending on the view). The currently selected git reference will automatically be opened in the configured DevContainer.
 
-![Open Github codespace](assets/contributing/github-codespace-open.png)
+![Open Github codespace](assets/Contributing-Code-with-VSCode/github-codespace-open.png)
 
 If you intend to make changes and submit a pull request, always select your fork of Magma.
 
@@ -190,7 +190,7 @@ The **bazel-stack-vscode** extension adds [codelens](https://code.visualstudio.c
 
 For example, to run a single unit test for SessionD, open `lte/gateway/c/session_manager/test/BUILD.bazel` and click the `test` codelens. Similarly, click the `build` codelens to build only. If the codelens does not show up, try opening up a different `BUILD.bazel` file, or reloading the file (**Command+Shift+P** then **File: Revert File**).
 
-![SessionD Unit Test Codelens](assets/contributing/sessiond-unit-test-codelens.png)
+![SessionD Unit Test Codelens](assets/Contributing-Code-with-VSCode/sessiond-unit-test-codelens.png)
 
 At the top of each `BUILD.bazel` file, there is a codelens to build and test all targets in the file.
 
@@ -212,14 +212,14 @@ Run **Command+Shift+D** to open the debug tab. In the drop down menu at the top 
 
 The test output will be printed out in the terminal tab, and the debug console tab will contain a GDB interface.
 
-![SessionD Start Debug](assets/contributing/sessiond-start-debug.png)
+![SessionD Start Debug](assets/Contributing-Code-with-VSCode/sessiond-start-debug.png)
 
 Once the task is launched, the test will start execution immeditately. It is recommended to add a breakpoint before triggering the debugger to halt the execution.
 
 To add a breakpoint, simply click on the left most edge of the code to add a red circle.
 
-![SessionD Breakpoint Code](assets/contributing/sessiond-breakpoint-code.png)
+![SessionD Breakpoint Code](assets/Contributing-Code-with-VSCode/sessiond-breakpoint-code.png)
 
 With a breakpoint added, the debug console will show when the breakpoint is hit. Finally, use the debug console like a normal GDB console to aid your testing!
 
-![SessionD GDB List](assets/contributing/sessiond-gdb-list.png)
+![SessionD GDB List](assets/Contributing-Code-with-VSCode/sessiond-gdb-list.png)
