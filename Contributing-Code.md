@@ -8,8 +8,8 @@ This page will describe the steps and setup needed to be able to contribute code
 
 Essentially there are two different Integrated Development Environments (IDEs) used within the project, [IntelliJ](https://www.jetbrains.com/de-de/idea/) and [Visual Studio Code (VSCode)](https://code.visualstudio.com/).
 
-IntelliJ works well with the virtual machine setup as described [here](Contributing-Code-with-IntelliJ).
-VSCode works well with the devcontainer setup as described [here](Contributing-Code-with-VSCode). You can use devcontainer locally as well as in the cloud with [Github codespaces](https://github.com/features/codespaces).
+- [**IntelliJ** works well with the virtual machine setup](Contributing-Code-with-IntelliJ).
+- [**VSCode** works well with the devcontainer setup](Contributing-Code-with-VSCode). You can use devcontainer locally as well as in the cloud with [Github codespaces](https://github.com/features/codespaces).
 
 # Coding Guidelines
 
