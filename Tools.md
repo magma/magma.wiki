@@ -7,4 +7,4 @@ Not all tools are necessary, some are duplicate and depend upon contributor pref
 |[gitpod.io](https://www.gitpod.io/)|Spin up a Magma-custom developer environment in your browser (40 hours per month free for open source projects)|
 |IntelliJ IDEA|Editing code or documentation {C/C++, Python, Golang, Markdown, etc}|
 |VirtualBox|The Virtualization tooling optionally used for either development or for integration testing of Magma changes - e.g. `LTE Integration Tests`|
-|Docker|Containerization tooling optionally used to build developer containers|
+|Docker|Containerization tooling optionally used to build developer containers in which Magma code can be built and tested, containers are additionally used for various CI phases of build and test|
