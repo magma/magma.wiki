@@ -2,13 +2,13 @@ This page (a work in progress) will describe the communication tools and process
 
 # Communications Channels
 
-## Magma Public Meetings
+## Magma Meetings (Open to All)
 
-Magma Public meetings are listed in our [Public Calendar](https://calendar.google.com/calendar/embed?src=c_gbiu1t7a67ika1th2smldeh19s%40group.calendar.google.com).  Everybody is welcome to drop in to each of these meetings and get a feel for the topics of discussion - or to pose their own questions.  Most meetings have meeting notes linked in the public calendar information - in which you can add your own agenda items should you like to add topics to the meeting discussion.
+Magma meetings are listed in our [Calendar](https://calendar.google.com/calendar/embed?src=c_gbiu1t7a67ika1th2smldeh19s%40group.calendar.google.com).  Everybody is welcome to drop in to each of these meetings and get a feel for the topics of discussion - or to pose their own questions.  Most meetings have meeting notes linked in the calendar information - in which you can add your own agenda items should you like to add topics to the meeting discussion.
 
 ## Magma Technical Steering Committee (TSC)
 
-This is one of the Public Meetings, which we call out here as it has a special role in various procedural operations of the Magma foundation.  The Magma TSC is described [elsewhere](https://www.magmacore.org/committee/tsc/) and defined in the [Magma Core Foundation (MCF) Governance](https://www.magmacore.org/community#governance).  You might attend the TSC in order to:
+This is one of the regular meetings, which we call out here as it has a special role in various procedural operations of the Magma foundation.  The Magma TSC is described [elsewhere](https://www.magmacore.org/committee/tsc/) and defined in the [Magma Core Foundation (MCF) Governance](https://www.magmacore.org/community#governance).  You might attend the TSC in order to:
 
 - Reach out for help or attention on your outstanding Magma Proposal
 - Ask questions or raise concerns generally
