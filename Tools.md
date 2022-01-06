@@ -2,7 +2,7 @@ Not all tools are necessary, some are duplicate and depend upon contributor pref
 
 |Tool|Purpose|
 |:--|:--|
-|Visual Studio Code|Editing code or documentation {C/C++, Python, Golang, Markdown, etc}|
+|[Visual Studio Code](https://github.com/magma/magma/wiki/Contributing-Code-with-VSCode)|Editing code or documentation {C/C++, Python, Golang, Markdown, etc}|
 |[GitHub Code Spaces](https://github.com/features/codespaces)|Spin up a Magma-custom developer environment in your browser (for free) - requires Magma Github organization membership for use|
 |[gitpod.io](https://www.gitpod.io/)|Spin up a Magma-custom developer environment in your browser (40 hours per month free for open source projects)|
 |IntelliJ IDEA|Editing code or documentation {C/C++, Python, Golang, Markdown, etc}|
