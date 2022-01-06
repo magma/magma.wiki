@@ -9,3 +9,4 @@ Not all tools are necessary, some are duplicate and depend upon contributor pref
 |VirtualBox|The Virtualization tooling optionally used for either development or for integration testing of Magma changes - e.g. `LTE Integration Tests`|
 |Docker|Containerization tooling optionally used to build developer containers in which Magma code can be built and tested, containers are additionally used for various CI phases of build and test|
 |GitHub Actions|The tooling used by Magma for the bulk of the Continuous Integration workflows, though not all|
+|[Docusaurus](https://docs.magmacore.org/docs/next/docs/docs_overview#docusaurus)|The documentation tooling used by Magma for versioned documentation tied to releases|
