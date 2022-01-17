@@ -28,8 +28,14 @@ If an issue has been reviewed its label (e.g. 'New issue') is removed.
 
 Find more info on triaging issues in Sentry [here](https://docs.sentry.io/product/issues/states-triage/).
 
+## Assigning issues to developers on Sentry and GitHub
+
 ## Creating and linking GitHub issues to Sentry issues
 
-## Assigning issues to developers on Sentry and GitHub
+Integrating Sentry issues into GitHub (GH) is easy. To create a new GH issue for a Sentry issue or link it to an existing GH issue you need to open the Sentry issue and click on the button "Link GitHub Issue" in the column on the right hand side. A pop-up appears. It lets you create a new or link an existing GH issue in the [Magma Repo](https://github.com/magma/magma) to the opened Sentry issue. In case you create a new issue it is also possible to directly assign them to someone.
+
+In GH the issue is created by 'sentry-io bot'. If an issue the is linked, the bot leaves a comment in the GH issue with a reference to the Sentry issue. Thus, it should be good practice to also leave a comment in the issue to make your authorship visible. This can also be done in the pop-up, when creating the issue (by modifying the 'Description" field in case you create a GH issue or the 'Comment' field in case you link to a GH issue).
+
+In case you mistakenly created a link you can delete it again by clicking the x-button that appears next to the link.
 
 # C/C++ native issues
