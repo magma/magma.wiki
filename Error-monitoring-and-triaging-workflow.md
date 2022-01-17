@@ -9,4 +9,4 @@
 
 ## Assigning issues to developers on Sentry and GitHub
 
-### C/C++ native issues
+# C/C++ native issues
