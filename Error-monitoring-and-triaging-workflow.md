@@ -1,8 +1,7 @@
 [Sentry](https://sentry.io/welcome/) is the error monitoring platform that is used within the project. It gathers and groups the errors (called *events* in Sentry) it receives. Grouped events are called *issue* on Sentry. Each event comes with context information, e.g. tags and so called *breadcrumbs* (trail of events preceding the error).
 
-Here, we describe how Sentry is used by Magma developers. The goal is to monitor all errors that require action by developers.
+Here, we describe how Sentry is used by Magma developers. We distinguish two types of errors
 
-We distinguish between
 - platform errors ~ bugs
 - application errors ~ user errors (configuration, broken communication etc.).
 
