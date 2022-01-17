@@ -14,7 +14,7 @@ Sentry is about detecting and monitoring platform errors.
 
 Sentry makes error tracking easy. But there is still some work to do. That is, new incoming issues need to be reviewed and appropriate actions need to be taken to be taken in order for Sentry to be a valuable help in the development process.
 
-There are two convenient channels, `devops-sentry` and `devops-sentry-python`, in Magma's [Slack](https://magmacore.slack.com) that are connected to Sentry's lab-agws-native (C/C++) and lab-agws-python projects. Here you can see all new issues from these projects. (TODO: also regression and unignored issues? test)
+There are two convenient channels, `devops-sentry` and `devops-sentry-python`, in Magma's [Slack](https://magmacore.slack.com) that are connected to Sentry's lab-agws-native (C/C++) and lab-agws-python projects. Here you can see all new issues from these projects.
 
 Alternatively, the issues can be managed through the 'Issues' section of a project on sentry.io (to be found in the navigation menu).
 
