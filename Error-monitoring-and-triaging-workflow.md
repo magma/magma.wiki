@@ -1,7 +1,28 @@
-[Sentry](https://sentry.io/welcome/) is the error monitoring platform that is used within the project.
+[Sentry](https://sentry.io/welcome/) is the error monitoring platform that is used within the project. It gathers and groups the errors (called *events* in Sentry) it receives. Grouped events are called *issue* on Sentry. Each event comes with context information, e.g. tags and so called *breadcrumbs* (trail of events preceding the error).
+
+Here, we describe how Sentry is used by Magma developers. The goal is to monitor all errors that require action by developers.
+
+We distinguish between
+- platform errors ~ bugs
+- application errors ~ user errors (configuration, broken communication etc.).
+
+Platform errors are the type of errors that have to be handled by developers. They can be bugs, unexpected behaviour etc. Application errors are the kind of errors that have to be resolved by Magma users, that is a failure of a working program for example due to faulty configurations. These types of errors are not unexpected and have to be fixed by the user. 
+
+Sentry is about detecting and monitoring platform errors.
 
 # Monitoring Sentry
 
+Sentry makes error tracking easy. But there is still some work to do. That is, new incoming issues need to be reviewed and appropriate actions need to be taken to be taken in order for Sentry to be a valuable help in the development process.
+
+There are two convenient channels, `devops-sentry` and `devops-sentry-python`, in Magma's [Slack](https://magmacore.slack.com) that are connected to Sentry's lab-agws-native (C/C++) and lab-agws-python projects. Here you can see all new issues from these projects. (TODO: also regression and unignored issues? test)
+
+Alternatively, the issues can be managed through the 'Issues' section of a project on sentry.io (to be found in the navigation menu).
+
+Monitoring issues also includes to check their volume regularly. The volume of individual issues can be monitored in the 'Issue' section as well. There is also a 'Stats' section where the overall volume of all projects can be monitored. Both is important to recognize high-volume peaks and avoid exhaustion of Sentry limits in time.
+
+If you feel like discovering more, check out the 'Discover' section of the project that interests you.
+
+Finally, there is a 'Releases' section. It lists the releases known to Sentry. Sentry-releases are used by Sentry's resolve mechanism ([see below](#resolving-issues)).
 
 # Triaging issues in Sentry (resolving, ignoring, linking and more)
 
@@ -17,10 +38,10 @@ New unresolved issues should be reviewed on a daily basis. This can be done by m
 Furthermore, the 'Issue' section of your Sentry project offers a tab called 'For Review'. It contains a subset of all unresolved issues, by default it contains all new unresolved issues that are assigned to yourself or nobody yet. If not reviewed, issues are removed from the 'For Review'-list after seven days by default.
 
 Triaging of a Sentry issue should include:
-    - assign an owner if it does not have one yet
-    - if issue needs resolution: create issue on GitHub (GH) or link to existing GH issue
-    - if issue should be ignored: ignore issue and specify the ignore-condition (for example ignore until it has appeared 50 times)
-    - if issue is resolved: mark as resolved in respective version
+- assign an owner if it does not have one yet
+- if issue needs resolution: create issue on GitHub (GH) or link to existing GH issue
+- if issue should be ignored: ignore issue and specify the ignore-condition (for example ignore until it has appeared 50 times)
+- if issue is resolved: mark as resolved in respective version
 
 Assigning, resolving and ignoring Sentry issues can be done in the Slack channel directly if you link your Slack account to your Sentry account.
 
@@ -37,5 +58,7 @@ Integrating Sentry issues into GitHub (GH) is easy. To create a new GH issue for
 In GH the issue is created by 'sentry-io bot'. If an issue the is linked, the bot leaves a comment in the GH issue with a reference to the Sentry issue. Thus, it should be good practice to also leave a comment in the issue to make your authorship visible. This can also be done in the pop-up, when creating the issue (by modifying the 'Description" field in case you create a GH issue or the 'Comment' field in case you link to a GH issue).
 
 In case you mistakenly created a link you can delete it again by clicking the x-button that appears next to the link.
+
+## Resolving issues
 
 # C/C++ native issues
