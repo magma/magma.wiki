@@ -42,7 +42,7 @@ Triaging of a Sentry issue should include:
 - if issue should be ignored: ignore issue and specify the ignore-condition (for example ignore until it has appeared 50 times)
 - if issue is resolved: mark as resolved in respective version
 
-Assigning, resolving and ignoring Sentry issues can be done in the Slack channel directly if you link your Slack account to your Sentry account.
+Assigning, resolving and ignoring Sentry issues can be done in the Slack channel directly if you link your Slack account to your Sentry account (type `/sentry link` in Slack).
 
 If an issue has been reviewed its label (e.g. 'New issue') is removed.
 
