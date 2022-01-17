@@ -10,3 +10,4 @@ Not all tools are necessary, some are duplicate and depend upon contributor pref
 |Docker|Containerization tooling optionally used to build developer containers in which Magma code can be built and tested, containers are additionally used for various CI phases of build and test|
 |[GitHub Actions](https://github.com/magma/magma/tree/master/.github/workflows)|The tooling used by Magma for the bulk of the Continuous Integration workflows, though not all|
 |[Docusaurus](https://docs.magmacore.org/docs/next/docs/docs_overview#docusaurus)|The documentation tooling used by Magma for versioned documentation tied to releases|
+|[Sentry](https://sentry.io/organizations/lf-9c/projects/) | Error monitoring (You need to be part of the `lf-9c` organization in Sentry.)
