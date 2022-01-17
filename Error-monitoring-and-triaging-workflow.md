@@ -9,7 +9,7 @@ Each issue can be in one of three states
 
 - unresolved (default)
 - ignored
-- resolved
+- resolved.
 
 *Unresolved* issues are either new issues, ignored issues that are unignored (because they meet their ignore condition) and issues that re-occur after they have been resolved. They come with labels 'New issue', 'Unignored' and 'Regression'.
 
