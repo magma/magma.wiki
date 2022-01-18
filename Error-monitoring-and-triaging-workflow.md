@@ -15,7 +15,7 @@ Sentry makes error tracking easy. But there is still some work to do. Incoming i
 
 There are two convenient channels, `devops-sentry` and `devops-sentry-python`, in [Magma's Slack](https://magmacore.slack.com) that are connected to Sentry's lab-agws-native (C/C++) and lab-agws-python projects. Here you can see all new issues from these projects.
 
-Alternatively, the issues can be managed through the 'Issues' section of a project on sentry.io (to be found in the navigation menu).
+Alternatively, the issues can be managed through the 'Issues' section of a project on sentry.io.
 
 Monitoring issues also includes to check their volume regularly. The volume of individual issues can be monitored in the 'Issue' section as well. There is also a 'Stats' section where the overall volume of all projects can be monitored. Both is important to recognize high-volume peaks and avoid exhaustion of Sentry limits in time.
 
