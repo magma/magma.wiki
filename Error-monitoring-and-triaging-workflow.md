@@ -7,7 +7,7 @@ Here, we describe how Sentry is used by Magma developers. We distinguish two typ
 
 Platform errors are the type of errors that have to be handled by developers. They can be bugs, unexpected behaviour etc. Application errors are the kind of errors that have to be resolved by Magma users, that is a failure of a working program for example due to faulty configurations. These types of errors are not unexpected and have to be fixed by the user. 
 
-Magma's Sentry is about detecting and monitoring platform errors.
+Magma's Sentry is about detecting and monitoring platform errors. 
 
 # Monitoring Sentry
 
