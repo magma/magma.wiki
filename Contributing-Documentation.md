@@ -123,3 +123,6 @@ cd ${MAGMA_ROOT}/docs && make dev
 
 In order to edit this document or other documents within in the Magma Contributor Guide Wiki you must first ensure your account is established as part of the Magma organization. Once you are a member of the organization you will see an "Edit" button located in the top right hand portion of each wiki page. Selecting this button will enable you to make edits to any page within the Magma Wiki. 
 
+## Adding images to the Magma Github Wiki
+
+To add images to the Wiki, you will need to [clone the Wiki repository and commit them using git](https://dzone.com/articles/how-add-images-github-wiki). Place you images in a subfolder with the same name as the page you are editing within the assets folder. You can link the images by using the full path to the repository root, e.g. `![your_image_alternative_text](assets/page-you-are-adding-the-image-to/image-name.png)`.
