@@ -74,3 +74,8 @@ Please note that this set of qualities is not an exact requirement -- if you're 
 | uri200           | obatalla@fb.com                        | Oriol Batalla            |
 
 # Governance bodies and leadership roles
+
+## Technical Steering Committee
+
+## Outreach Committee
+
