@@ -11,9 +11,9 @@ Magma's Sentry is about detecting and monitoring platform errors.
 
 # Monitoring Sentry
 
-Sentry makes error tracking easy. But there is still some work to do. Incoming issues need to be reviewed and appropriate actions need to be taken for Sentry to be a valuable helper in the development process.
+Sentry makes error tracking easy. But there is still some work to do. Incoming issues need to be reviewed and appropriate actions need to be taken for Sentry to be a valuable helper in the development process. But where to look?
 
-There are two convenient channels, `devops-sentry` and `devops-sentry-python`, in [Magma's Slack](https://magmacore.slack.com) that are connected to Sentry's lab-agws-native (C/C++) and lab-agws-python projects. Here you can see all new issues from these projects.
+There are two convenient channels, `devops-sentry` and `devops-sentry-python`, in [Magma's Slack](https://magmacore.slack.com) that are connected to lab-agws-native (C/C++) and lab-agws-python Sentry projects. Each channel alerts you on all new issues from the respective project.
 
 Alternatively, the issues can be managed through the 'Issues' section of a project on sentry.io.
 
@@ -25,22 +25,24 @@ Finally, there is a 'Releases' section. It lists the releases known to Sentry. S
 
 # Triaging issues in Sentry (resolving, ignoring, linking and more)
 
-Each issue can be in one of three states
+While the last section was about where to look, this section is about what to do. We start with a little more Sentry specific terminology that is helpful to understand the process.
 
-- unresolved (default)
-- ignored
-- resolved
+On Sentry, each issue can be in one of three states
 
-Unresolved issues can be either new issues, formerly ignored issues that are unignored (because they meet their ignore condition) or issues that re-occur after they have been resolved. They carry a label that gives a way their origin ('New issue', 'Unignored' and 'Regression').
+- _unresolved_ (default)
+- _ignored_
+- _resolved_
+
+Unresolved issues can be either new issues, formerly ignored issues that are unignored (because they meet their ignore condition) or issues that re-occur after they have been resolved. They carry a label that gives a way their origin (_'New issue'_, _'Unignored'_ and _'Regression'_).
 
 New unresolved issues should be reviewed on a daily basis. This can be done by monitoring the Sentry Slack channels for new issues.
 Furthermore, the 'Issue' section of your Sentry project offers a tab called 'For Review'. It contains a subset of all unresolved issues, by default it contains all new unresolved issues that are assigned to yourself or nobody yet. If not reviewed, issues are removed from the 'For Review'-list after seven days by default.
 
 Triaging of a Sentry issue should include:
-- assign an owner if it does not have one yet
-- if issue needs resolution: create issue on GitHub (GH) or link to existing GH issue
+- [assign an owner if it does not have one yet](#assigning-issues-to-developers-on-sentry-and-github)
+- if issue needs resolution: [create issue on GitHub (GH) or link to existing GH issue](#creating-and-linking-github-issues-to-sentry-issues)
 - if issue should be ignored: ignore issue and specify the ignore-condition (for example ignore until it has appeared 50 times)
-- if issue is resolved: mark as resolved in respective version
+- if issue is resolved: [mark as resolved in respective version](#resolving-issues)
 
 Assigning, resolving and ignoring Sentry issues can be done in the Slack channel directly if you link your Slack account to your Sentry account (type `/sentry link` in Slack).
 
