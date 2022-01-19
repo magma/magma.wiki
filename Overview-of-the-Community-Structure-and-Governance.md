@@ -46,9 +46,9 @@ In order to receive a nomination, the project requests the following qualities i
 
 Please note that this set of qualities is not an exact requirement -- if you're interested in supporting the project as a codeowner, please reach out! We'd love to work with you, and work on a path toward you becoming a Magma codeowner.
 
-#### Github-to-Slack ID mappings
+#### Codowners
 
-| GitHub           | Slack (email)                          | Slack (displayname)      |
+| GitHub           | Email                                  | Slack (displayname)      |
 | ---------------- | -------------------------------------- | ------------------------ |
 | 119Vik           | vitalii@freedomfi.com                  | Vitalii Kostenko         |
 | aharonnovo       |                                        |
