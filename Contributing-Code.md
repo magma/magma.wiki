@@ -75,7 +75,7 @@ Most of the checks are implemented as [Github Actions](https://github.com/magma/
 
 Merge blocking CI checks are listed below.
 
-| Check Name             | Purpose                                       | Owner Group                   | Remediation Steps |
+| Check Name             | Purpose                                       | Owner                         | Remediation Steps |
 | ---------------------- | --------------------------------------------- | ----------------------------- | ----------------- |
 | DCO Check              | Check PR is signed off                        | any maintainer                | [PR guidelines](#commit-and-pull-request-guidelines)
 | Semantic PR            | PR format checker                             | any maintainer                | [PR guidelines](#commit-and-pull-request-guidelines)
