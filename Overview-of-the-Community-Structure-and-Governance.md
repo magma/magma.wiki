@@ -8,9 +8,9 @@ Magma technical leads are an informal subset of the Magma maintainers, organized
 
 The [list of current Magma maintainers is available on Github](https://github.com/orgs/magma/teams/repo-magma-maintain/members).
 
-#### Github-to-Slack ID mappings
+#### Component Technical Leads
 
-| Component                          | GitHub     | Slack (email)     | Slack (displayname) |
+| Component                          | GitHub     | Email             | Slack (displayname) |
 |------------------------------------|------------|-------------------|---------------------|
 | AGW (3GPP)                         | ulaskozat  | kozat@fb.com      | Ulas Kozat          |
 | Datapath                           | pshelar    | pbshelar@fb.com   | pravin              |
