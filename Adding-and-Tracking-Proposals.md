@@ -9,7 +9,7 @@ Proposals can cover all types of proposed changes, including:
 - Process proposals
 - and more
 
-The Magma community is using [GitHub Issues in the main Magma repository](https://github.com/magma/magma/issues) to propose and track proposals. This chapter will provide you with important information to be able to find and manage existing proposals and open new ones.
+The Magma community is using [GitHub Issues in the main Magma repository](https://github.com/magma/magma/issues?q=is%3Aissue+label%3A%22type%3A+proposal%22+) to propose and track proposals. This chapter will provide you with important information to be able to find and manage existing proposals and open new ones.
 
 # Tracking Proposals
 TODO
