@@ -67,7 +67,7 @@ When a pull request (PR) is submitted to the Magma repository, a suite of Contin
 
 Most of the checks are implemented as [Github Actions](https://github.com/magma/magma/actions), which need to run successfully. Anything not in Github to date, is planned to be migrated in the future.
 
-### Blocking Checks
+### Blocking checks
 
 > ToDo: If and when documentation on components is migrated, the links here need to be updated.
 > 
@@ -104,7 +104,7 @@ Merge blocking CI checks are listed below.
 | markdown-lint          | Ensure documentation changes are formatted    | @magma/approvers-docs         | [Docs precommit](https://docs.magmacore.org/docs/next/docs/docs_overview.md#precommit)
 | C/C++ unit tests with Bazel | Run all C/C++ tests covered with Bazel   | @magma/approvers-agw          | [AGW tests](https://docs.magmacore.org/docs/next/lte/dev_unit_testing)
 
-### Non-blocking Checks
+### Non-blocking checks
 
 The CI checks listed below do not block merging on failure.
 
@@ -116,3 +116,15 @@ The CI checks listed below do not block merging on failure.
 | GCC Warnings & Errors / build_session_manager | Annotate PRs with any GCC Warnings or Errors for session_manager | @electronjoe         | N/A
 | Jenkins CWAG Libvirt                          | Run CWF integration tests                                        | @themarwhal @mattymo | TODO
 | C / C++ code coverage                         | Upload AGW C/C++ code coverage                                   | @electronjoe         | N/A
+
+### How to add a new CI check to Magma
+
+To add a non-blocking check,
+
+1. [the table of non-blocking checks](#Non-blocking-checks) must be updated to include the new check with at least the Purpose and PoC filled out.
+
+To add a blocking check,
+
+1. [the table of blocking checks](#Blocking-checks) must be updated to include the new check with all columns filled out.
+2. File a proposal to outline the motivation and any relevant timelines and assign to a relevant codeowner or TSC ([An example propsal](https://github.com/magma/magma/issues/7774))
+3. Once the proposal is accepted, announce the plan in [#dev](https://magmacore.slack.com/archives/C018J8UMGMR) and coordinate with one of the [repo admins](https://github.com/orgs/magma/teams/repo-magma-admin/members) to make the switch.
