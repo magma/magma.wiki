@@ -54,11 +54,11 @@ Find more info on triaging issues in Sentry [here](https://docs.sentry.io/produc
 
 ## Creating and linking GitHub issues to Sentry issues
 
-Integrating Sentry issues into GitHub (GH) is easy. To create a new GH issue for a Sentry issue or link it to an existing GH issue you need to open the Sentry issue and click on the button "Link GitHub Issue" in the column on the right hand side. A pop-up appears. It lets you create a new or link an existing GH issue in the [Magma Repo](https://github.com/magma/magma) to the opened Sentry issue. In case you create a new issue it is also possible to directly assign them to someone.
+Integrating Sentry issues into GitHub (GH) is done simply by clicking the button "Link GitHub Issue" in the column on the right hand side. You can either create a new issue or link the Sentry issue to an existing issue.
 
-In GH the issue is created by 'sentry-io bot'. If an issue the is linked, the bot leaves a comment in the GH issue with a reference to the Sentry issue. Thus, it should be good practice to also leave a comment in the issue to make your authorship visible. This can also be done in the pop-up, when creating the issue (by modifying the 'Description" field in case you create a GH issue or the 'Comment' field in case you link to a GH issue).
+Please note that the 'sentry-io bot' is author of issues or comments that you create via Sentry. Thus, it should be good practice to leave an additional comment to make your authorship visible. (This can also be done directly in the pop-up that opens when you click on "Link GitHub issue". Use the 'Description' or 'Comment' field.)
 
-In case you mistakenly created a link you can delete it again by clicking the x-button that appears next to the link.
+To delete a mistakenly created link to a GH issue from Sentry, hit the x-button that appears next to the link.
 
 ## Resolving issues
 
