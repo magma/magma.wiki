@@ -21,7 +21,7 @@ Monitoring issues also includes to check their volume regularly. The volume of i
 
 If you feel like discovering more, check out the 'Discover' section of the project that interests you.
 
-Finally, there is a 'Releases' section. It lists the releases known to Sentry. Sentry-releases are used by Sentry's resolve mechanism ([see below](#resolving-issues)).
+Finally, there is a 'Releases' section. It lists the releases known to Sentry. Sentry-releases are used by Sentry's resolve mechanism ([see below](#handling-issues)).
 
 # Triaging issues in Sentry (resolving, ignoring, linking and more)
 
@@ -60,6 +60,6 @@ Please note that the 'sentry-io bot' is author of issues or comments that you cr
 
 To delete a mistakenly created link to a GH issue from Sentry, hit the x-button that appears next to the link.
 
-## Resolving issues
+## Handling issues
 
 # C/C++ native issues
