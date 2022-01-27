@@ -70,7 +70,7 @@ In case you ignore an issue at this stage without an ignore condition, please le
 
 Integrating Sentry issues into GH is done simply by clicking the button "Link GitHub Issue" in the column on the right hand side. You can either create a new issue or link the Sentry issue to an existing issue.
 
-<img src="assets/Error-monitoring-and-triaging-workflow/link-GH-button.png" alt="Link GH issue Button" width="200"/>
+<img src="assets/Error-monitoring-and-triaging-workflow/link-GH-button.png" alt="Link GH issue Button" width="500" class="center"/>
 
 Please note that the 'sentry-io bot' is author of issues or comments that you create via Sentry. Thus, it should be good practice to leave an additional comment to make your authorship visible. (This can also be done directly in the pop-up that opens when you click on "Link GitHub issue". Use the 'Description' or 'Comment' field.)
 
