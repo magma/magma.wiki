@@ -8,9 +8,9 @@ Here, we describe how Sentry is used by Magma developers. We distinguish two typ
 _Platform errors_ are the type of errors that have to be handled by developers. They can be bugs or unexpected behavior.
 _Application errors_ are the kind of errors that have to be resolved by Magma users, that is a failure of a working program for example due to faulty configurations. These types of errors are not unexpected and have to be fixed by the user. 
 
-Magma's Sentry is about detecting and monitoring platform errors.
+Magma's Sentry is dedicated to detection and monitoring of platform errors.
 
-# Monitoring Sentry
+## Monitoring Sentry
 
 Sentry makes error tracking easy. But there is still some work to do. Incoming issues need to be reviewed and appropriate actions need to be taken for Sentry to be a valuable helper in the development process. But where to look?
 
@@ -22,7 +22,7 @@ Monitoring issues also includes to check their volume regularly. The volume of i
 
 If you feel like discovering more, check out the 'Discover' section of the project that interests you.
 
-# Triaging issues in Sentry (resolving, ignoring, linking and more)
+## Triaging issues in Sentry (resolving, ignoring, linking and more)
 
 While the last section was about where to look, this section is about what to do. We start with a little more Sentry specific terminology that is helpful to understand the process.
 
@@ -97,4 +97,4 @@ To ignore a Sentry issue, you can open the issue on sentry.io and hit the 'Ignor
 
 In case you ignore an issue unconditionally, please remember to leave a comment on your reasons in the issue's activity section.
 
-# C/C++ native issues
+## C/C++ native issues
