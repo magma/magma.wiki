@@ -9,6 +9,21 @@ _Platform errors_ are the type of errors that have to be handled by developers. 
 _Application errors_ are the kind of errors that have to be resolved by Magma users, that is a failure of a working program for example due to faulty configurations. These types of errors are not unexpected and have to be fixed by the user. 
 
 Magma's Sentry is dedicated to detection and monitoring of platform errors.
+You need to have permissions to access the [Magma Sentry](https://sentry.io/organizations/lf-9c/projects/).
+
+## Sentry workflow for new errors
+
+1. Trigger: New error submitted to Sentry as event
+1. Sentry automatic message to respective [Magma Slack](https://magmacore.slack.com) channel (`devops-sentry`).
+1. Create a Github issue for new Sentry event.
+1. Assign a fitting owner to the new Github event. The owner of the issue will also be owner of the Sentry event.
+1. Handling the Github issue with one of two outcomes:
+   1. A bug was fixed in ${version}.
+   1. A user error was excluded from reporting.
+1. Closing the Sentry event with the respective status:
+   1. Resolve in ${version}.
+   1. Ignore.
+1. Closing Github issue naming the action taken. (Can be a linked PR, of course.)
 
 ## Monitoring Sentry
 
