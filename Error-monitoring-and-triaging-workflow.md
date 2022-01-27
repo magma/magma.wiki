@@ -76,10 +76,6 @@ Integrating Sentry issues into GH is done simply by clicking the button "Link Gi
 
 Please note that the 'sentry-io bot' is author of issues or comments that you create via Sentry. Thus, it should be good practice to leave an additional comment to make your authorship visible. (This can also be done directly in the pop-up that opens when you click on "Link GitHub issue". Use the 'Description' or 'Comment' field.)
 
-<p align=center>
-<img src="assets/Error-monitoring-and-triaging-workflow/link-GH-popup.png" alt="Link GH issue pop up" width="500" class="center"/>
-</p>
-
 To delete a mistakenly created link to a GH issue from Sentry, hit the x-button that appears next to the link.
 
 ### Finding an owner for the GH issue
@@ -106,7 +102,11 @@ When an application error is "resolved" by one of the above options, it should b
 
 ### Resolve issues on Sentry
 
-You can resolve an issue on Sentry by opening it on sentry.io and hitting the drop-down menu next to the 'Resolve' button at the top. Please don't resolve an issue unconditionally (by just hitting the 'Resolve' button). Instead use the drop-down menu to choose a release in which the issue is resolved. If your fix has been merged, the option 'The current release' is a good choice. 
+You can resolve an issue on Sentry by opening it on sentry.io and hitting the drop-down menu next to the 'Resolve' button at the top. Please don't resolve an issue unconditionally (by just hitting the 'Resolve' button). Instead use the drop-down menu to choose a release in which the issue is resolved. If your fix has been merged, the option 'The current release' is a good choice.
+
+<p align=center>
+<img src="assets/Error-monitoring-and-triaging-workflow/resolve-ignore.png" alt="Resolve and Ignore Button" width="700" class="center"/>
+</p>
 
 Sentry's resolve mechanism uses release numbers (SemVer format) that are created especially for Sentry and sent with each issue. The releases known to Sentry are listed in the 'Releases' section on sentry.io. Whenever a resolved issue re-occurs, Sentry compares its release with the release in which it was resolved. Only if the release number is newer, the issue shows up again, labeled as 'Regression'.
 
