@@ -11,54 +11,53 @@ _Application errors_ are the kind of errors that have to be resolved by Magma us
 Magma's Sentry is dedicated to detection and monitoring of platform errors.
 You need to have permissions to access the [Magma Sentry](https://sentry.io/organizations/lf-9c/projects/).
 
+## Glossary
+
+- Sentry event
+- Sentry issue
+
 ## Sentry workflow for new errors
 
 1. Trigger: New issue on Sentry (unknown issue, regression issue or unignored issue)
 1. Sentry automatic message to respective [Magma Slack](https://magmacore.slack.com) channel (`devops-sentry`, `devops-sentry-python`).
 1. Create a Github issue for new Sentry issue.
-1. Assign a fitting owner to the new Github issue. The owner of the issue will also be owner of the Sentry issue.
-1. Handling the Github issue with one of two outcomes:
+1. [Assign a fitting owner to the new Github issue](#assigning-issues-to-developers). The owner of the issue will also be owner of the Sentry issue.
+1. [Handling the Github issue](#handling-issues) with one of two outcomes:
    1. A bug was fixed in ${sentry-release}.
    1. A user error was excluded from reporting.
 1. Closing the Sentry issue:
-   1. Resolve in ${sentry-release}.
-   1. Ignore.
+   1. [Resolve in ${sentry-release}.](#resolve-issues-on-sentry)
+   1. [Ignore with certain condition.](#ignore-issues-on-sentry)
 1. Closing Github issue naming the action taken. (Can be a linked PR, of course.)
 
-### Event volume
+## Event volume
 
-:warning: Event volume can vary for existing issues and affect the Sentry subscription, as it is event based.
+:warning: Event volume can vary for existing issues and affect the Sentry subscription, as it is event volume based. Thus event volume should be regularly monitored.
 
-Monitoring issues also includes to check their volume regularly. The volume of individual issues can be monitored in the 'Issue' section as well. There is also a 'Stats' section where the overall volume of all projects can be monitored. Both is important to recognize high-volume peaks and avoid exhaustion of Sentry limits in time.
+Event volume can be assessed in the [Issue section](https://sentry.io/organizations/lf-9c/issues/) or the [Stats section](https://sentry.io/organizations/lf-9c/stats/) of Sentry.
 
-If you feel like discovering more, check out the 'Discover' section of the project that interests you.
+## Sentry issues
 
-## Triaging issues in Sentry (resolving, ignoring, linking and more)
+### States of Sentry issues
 
-While the last section was about where to look, this section is about what to do. We start with a little more Sentry specific terminology that is helpful to understand the process.
+Sentry issues are in one of three states
 
-On Sentry, each issue can be in one of three states
+- _ignored_, for issues fulfilling an ignore condition or manually set to `ignore`,
+- _resolved_, for issues being marked as resolved (from a certain version on-wards?),
+- _unresolved_ (default), for all other issues.
 
-- _unresolved_ (default)
-- _ignored_
-- _resolved_
+Unresolved issues carry the label
+- _'Unignored'_ in case, they have been in the _ignored_ state before,
+- _'Regression'_ in case, they have been in the _resolved_ state before, or
+- _'New issue'_ in any other case (?).
 
-Unresolved issues can be either new issues, formerly ignored issues that are unignored (because they meet their ignore condition) or issues that re-occur after they have been resolved. They carry a label that gives a way their origin (_'New issue'_, _'Unignored'_ and _'Regression'_).
+### Trivia / Tips & Tricks
 
-New unresolved issues should be reviewed on a daily basis. This can be done by monitoring the Sentry Slack channels for new issues.
-Furthermore, the 'Issue' section of your Sentry project offers a tab called 'For Review'. It contains a subset of all unresolved issues, by default it contains all new unresolved issues that are assigned to yourself or nobody yet. If not reviewed, issues are removed from the 'For Review'-list after seven days by default.
+- The 'Issue' section of your Sentry project offers a tab called 'For Review'. It contains a subset of all unresolved issues. By default it contains all new unresolved issues that are assigned to yourself or unasigned. If not reviewed, issues are removed from the 'For Review'-list after seven days by default.
 
-Triaging of a Sentry issue should include:
-- [Creating a GitHub issue to assign an owner](#assigning-issues-to-developers)
-- [Handling the issue](#handling-issues) depending on its error type (platform or application error)
-- If the issue is resolved: [mark as resolved in respective release](#resolve-issues-on-sentry)
-- If the issue should be ignored: [ignore issue](#ignore-issues-on-sentry) and specify the ignore-condition (for example ignore until it has appeared 50 times)
+### Triaging issues in Sentry
 
-Assigning, resolving and ignoring Sentry issues can be done in the Slack channel directly if you link your Slack account to your Sentry account (type `/sentry link` in Slack).
-
-If an issue has been reviewed its label (e.g. 'New issue') is removed.
-
-Find more info on triaging issues in Sentry [here](https://docs.sentry.io/product/issues/states-triage/).
+Detailed documentation on triaging issues in Sentry is available in [the Sentry documentation](https://docs.sentry.io/product/issues/states-triage/).
 
 ## Assigning issues to developers
 
@@ -115,3 +114,11 @@ To ignore a Sentry issue, you can open the issue on sentry.io and hit the 'Ignor
 In case you ignore an issue unconditionally, please remember to leave a comment on your reasons in the issue's activity section.
 
 ## C/C++ native issues
+
+## Issue Filtering
+
+## Sentry integration with
+
+### Slack
+
+Assigning, resolving and ignoring Sentry issues can be done in the Slack channel directly if you link your Slack account to your Sentry account (type `/sentry link` in Slack).
