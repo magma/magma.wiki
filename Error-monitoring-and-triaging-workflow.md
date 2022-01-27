@@ -76,6 +76,10 @@ Integrating Sentry issues into GH is done simply by clicking the button "Link Gi
 
 Please note that the 'sentry-io bot' is author of issues or comments that you create via Sentry. Thus, it should be good practice to leave an additional comment to make your authorship visible. (This can also be done directly in the pop-up that opens when you click on "Link GitHub issue". Use the 'Description' or 'Comment' field.)
 
+<p align=center>
+<img src="assets/Error-monitoring-and-triaging-workflow/link-GH-popup.png" alt="Link GH issue pop up" width="500" class="center"/>
+</p>
+
 To delete a mistakenly created link to a GH issue from Sentry, hit the x-button that appears next to the link.
 
 ### Finding an owner for the GH issue
