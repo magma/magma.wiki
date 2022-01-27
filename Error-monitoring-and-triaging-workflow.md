@@ -16,7 +16,7 @@ You need to have permissions to access the [Magma Sentry](https://sentry.io/orga
 1. Trigger: New error submitted to Sentry as event
 1. Sentry automatic message to respective [Magma Slack](https://magmacore.slack.com) channel (`devops-sentry`, `devops-sentry-python`).
 1. Create a Github issue for new Sentry event.
-1. Assign a fitting owner to the new Github event. The owner of the issue will also be owner of the Sentry event.
+1. Assign a fitting owner to the new Github issue. The owner of the issue will also be owner of the Sentry event.
 1. Handling the Github issue with one of two outcomes:
    1. A bug was fixed in ${version}.
    1. A user error was excluded from reporting.
@@ -25,13 +25,11 @@ You need to have permissions to access the [Magma Sentry](https://sentry.io/orga
    1. Ignore.
 1. Closing Github issue naming the action taken. (Can be a linked PR, of course.)
 
-### Event volume
+## Event volume
 
-:warning: Event volume can vary for existing issues and affect the Sentry subscription, as it is event based.
+:warning: Event volume can vary for existing issues and affect the Sentry subscription, as it is event volume based.
 
-Monitoring issues also includes to check their volume regularly. The volume of individual issues can be monitored in the 'Issue' section as well. There is also a 'Stats' section where the overall volume of all projects can be monitored. Both is important to recognize high-volume peaks and avoid exhaustion of Sentry limits in time.
-
-If you feel like discovering more, check out the 'Discover' section of the project that interests you.
+Event volume can be assessed in the [Issue section](https://sentry.io/organizations/lf-9c/issues/) or the [Stats section](https://sentry.io/organizations/lf-9c/stats/) of Sentry.
 
 ## Triaging issues in Sentry (resolving, ignoring, linking and more)
 
