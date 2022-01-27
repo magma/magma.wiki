@@ -13,23 +13,25 @@ You need to have permissions to access the [Magma Sentry](https://sentry.io/orga
 
 ## Sentry workflow for new errors
 
-1. Trigger: New error submitted to Sentry as event
+1. Trigger: New issue on Sentry (unknown issue, regression issue or unignored issue)
 1. Sentry automatic message to respective [Magma Slack](https://magmacore.slack.com) channel (`devops-sentry`, `devops-sentry-python`).
-1. Create a Github issue for new Sentry event.
-1. Assign a fitting owner to the new Github issue. The owner of the issue will also be owner of the Sentry event.
+1. Create a Github issue for new Sentry issue.
+1. Assign a fitting owner to the new Github issue. The owner of the issue will also be owner of the Sentry issue.
 1. Handling the Github issue with one of two outcomes:
-   1. A bug was fixed in ${version}.
+   1. A bug was fixed in ${sentry-release}.
    1. A user error was excluded from reporting.
-1. Closing the Sentry event with the respective status:
-   1. Resolve in ${version}.
+1. Closing the Sentry issue:
+   1. Resolve in ${sentry-release}.
    1. Ignore.
 1. Closing Github issue naming the action taken. (Can be a linked PR, of course.)
 
-## Event volume
+### Event volume
 
-:warning: Event volume can vary for existing issues and affect the Sentry subscription, as it is event volume based.
+:warning: Event volume can vary for existing issues and affect the Sentry subscription, as it is event based.
 
-Event volume can be assessed in the [Issue section](https://sentry.io/organizations/lf-9c/issues/) or the [Stats section](https://sentry.io/organizations/lf-9c/stats/) of Sentry.
+Monitoring issues also includes to check their volume regularly. The volume of individual issues can be monitored in the 'Issue' section as well. There is also a 'Stats' section where the overall volume of all projects can be monitored. Both is important to recognize high-volume peaks and avoid exhaustion of Sentry limits in time.
+
+If you feel like discovering more, check out the 'Discover' section of the project that interests you.
 
 ## Triaging issues in Sentry (resolving, ignoring, linking and more)
 
@@ -67,6 +69,8 @@ In case you ignore an issue at this stage without an ignore condition, please le
 ### Creating and linking GitHub issues to Sentry issues
 
 Integrating Sentry issues into GH is done simply by clicking the button "Link GitHub Issue" in the column on the right hand side. You can either create a new issue or link the Sentry issue to an existing issue.
+
+![Link GH issue Button](assets/Error-monitoring-and-triaging-workflow/link-GH-button.png)
 
 Please note that the 'sentry-io bot' is author of issues or comments that you create via Sentry. Thus, it should be good practice to leave an additional comment to make your authorship visible. (This can also be done directly in the pop-up that opens when you click on "Link GitHub issue". Use the 'Description' or 'Comment' field.)
 
