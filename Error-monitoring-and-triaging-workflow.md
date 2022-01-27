@@ -5,7 +5,7 @@ Here, we describe how Sentry is used by Magma developers. We distinguish two typ
 - platform errors ~ bugs
 - application errors ~ user errors (configuration, broken communication etc.).
 
-Platform errors are the type of errors that have to be handled by developers. They can be bugs, unexpected behaviour etc. Application errors are the kind of errors that have to be resolved by Magma users, that is a failure of a working program for example due to faulty configurations. These types of errors are not unexpected and have to be fixed by the user. 
+Platform errors are the type of errors that have to be handled by developers. They can be bugs, unexpected behavior etc. Application errors are the kind of errors that have to be resolved by Magma users, that is a failure of a working program for example due to faulty configurations. These types of errors are not unexpected and have to be fixed by the user. 
 
 Magma's Sentry is about detecting and monitoring platform errors.
 
@@ -68,7 +68,7 @@ An owner should be assigned to each such GH issue. It is not always obvious who 
 
 ## Handling issues
 
-After documenting the isses on GH, the issue needs to be handled. How an issue is resolved depends on its category of error. If an issue is a __platform error__, it has to be fixed. If a fix is merged the assignee of the GH issue should also [resolve the issue on Sentry](#resolving-issues-on-sentry).
+After documenting the issues on GH, the issue needs to be handled. How an issue is resolved depends on its category of error. If an issue is a __platform error__, it has to be fixed. If a fix is merged the assignee of the GH issue should also [resolve the issue on Sentry](#resolving-issues-on-sentry).
 
 If an issue is an __application error__ that does not require action by developers, there are several options. You can either use the _opt-out functionality_ to disconnect the issue from Sentry by tagging the error log message:
 
@@ -92,8 +92,8 @@ Sentry's resolve mechanism uses release numbers (SemVer format) that are created
 
 ### Ignore issues on Sentry
 
-To ignore a Sentry issue, you can open the issue on sentry.io and hit the 'Ignore' button at the top. This ignores an issue unconditionally (also possible via the respective Slack channel for example). Please think about defining an ingnore condition instead. To do this, hit the drop-down menu next to the button and define the appropriate condition.
+To ignore a Sentry issue, you can open the issue on sentry.io and hit the 'Ignore' button at the top. This ignores an issue unconditionally (also possible via the respective Slack channel for example). Please think about defining an ignore condition instead. To do this, hit the drop-down menu next to the button and define the appropriate condition.
 
-In case you ignore an issue unconditionally, please remember to leave a comment on your reasons in the issue's acitivity section.
+In case you ignore an issue unconditionally, please remember to leave a comment on your reasons in the issue's activity section.
 
 # C/C++ native issues
