@@ -14,7 +14,7 @@ You need to have permissions to access the [Magma Sentry](https://sentry.io/orga
 ## Sentry workflow for new errors
 
 1. Trigger: New error submitted to Sentry as event
-1. Sentry automatic message to respective [Magma Slack](https://magmacore.slack.com) channel (`devops-sentry`).
+1. Sentry automatic message to respective [Magma Slack](https://magmacore.slack.com) channel (`devops-sentry`, `devops-sentry-python`).
 1. Create a Github issue for new Sentry event.
 1. Assign a fitting owner to the new Github event. The owner of the issue will also be owner of the Sentry event.
 1. Handling the Github issue with one of two outcomes:
@@ -25,13 +25,9 @@ You need to have permissions to access the [Magma Sentry](https://sentry.io/orga
    1. Ignore.
 1. Closing Github issue naming the action taken. (Can be a linked PR, of course.)
 
-## Monitoring Sentry
+### Event volume
 
-Sentry makes error tracking easy. But there is still some work to do. Incoming issues need to be reviewed and appropriate actions need to be taken for Sentry to be a valuable helper in the development process. But where to look?
-
-There are two convenient channels, `devops-sentry` and `devops-sentry-python`, in [Magma's Slack](https://magmacore.slack.com) that are connected to lab-agws-native (C/C++) and lab-agws-python Sentry projects. Each channel alerts you on all new issues from the respective project.
-
-Alternatively, the issues can be managed through the 'Issues' section of a project on sentry.io.
+:warning: Event volume can vary for existing issues and affect the Sentry subscription, as it is event based.
 
 Monitoring issues also includes to check their volume regularly. The volume of individual issues can be monitored in the 'Issue' section as well. There is also a 'Stats' section where the overall volume of all projects can be monitored. Both is important to recognize high-volume peaks and avoid exhaustion of Sentry limits in time.
 
