@@ -39,8 +39,8 @@ Furthermore, the 'Issue' section of your Sentry project offers a tab called 'For
 Triaging of a Sentry issue should include:
 - [Creating a GitHub issue to assign an owner](#assigning-issues-to-developers)
 - [Handling the issue](#handling-issues) depending on its error type (platform or application error)
-- if issue is resolved: [mark as resolved in respective release](#resolve-issues-on-sentry)
-- if issue should be ignored: [ignore issue](#ignore-issues-on-sentry) and specify the ignore-condition (for example ignore until it has appeared 50 times)
+- If the issue is resolved: [mark as resolved in respective release](#resolve-issues-on-sentry)
+- If the issue should be ignored: [ignore issue](#ignore-issues-on-sentry) and specify the ignore-condition (for example ignore until it has appeared 50 times)
 
 Assigning, resolving and ignoring Sentry issues can be done in the Slack channel directly if you link your Slack account to your Sentry account (type `/sentry link` in Slack).
 
@@ -50,7 +50,7 @@ Find more info on triaging issues in Sentry [here](https://docs.sentry.io/produc
 
 ## Assigning issues to developers
 
-The team that is monitoring Sentry should open a corresponding GH issue for each issue on Sentry (or link it to an existing one) for issues that should be handeld. Issues that only appear rarely or are considered known and unimportant should be [marked as ignored](#ignore-issues-on-sentry).
+The team that is monitoring Sentry should open a corresponding GH issue for each issue on Sentry (or link it to an existing one) for issues that should be handled. Issues that only appear rarely or are considered known and unimportant should be [marked as ignored](#ignore-issues-on-sentry).
 
 In case you ignore an issue at this stage without an ignore condition, please leave a comment in the "Activity" tab of the issue to explain your decision briefly. 
 
@@ -64,13 +64,23 @@ To delete a mistakenly created link to a GH issue from Sentry, hit the x-button 
 
 ### Finding an owner for the GH issue
 
-An owner should be assigned to each such GH issue. It is not always obvious who to assign the GH issue to. For example Sentry issues often do not come with a stack trace and it can require some inspection of the code and its history to figure out whom to address. If this is unclear, you can either assign the issue to the respective code owners or ask in for redirection in the Sentry channels on Magma Slack. Of course you can also assign the issue to yourself.
+An owner should be assigned to each such GH issue. It is not always obvious who to assign the GH issue to. For example Sentry issues often do not come with a stack trace and it can require some inspection of the code and its history to figure out whom to address. If this is unclear, you can either assign the issue to the respective code owners or ask for help in the Sentry channels on Magma Slack. Of course you can also assign the issue to yourself.
 
 ## Handling issues
 
-After documenting the isses on GH, the issue needs to be handled. How an issue is resolved depends on its category of error. If an issue is a __platform error__, it has to be fixed. If a fix is merged the assignee of the GH issue also has to [resolve the issue on Sentry](#resolving-issues-on-sentry).
+After documenting the isses on GH, the issue needs to be handled. How an issue is resolved depends on its category of error. If an issue is a __platform error__, it has to be fixed. If a fix is merged the assignee of the GH issue should also [resolve the issue on Sentry](#resolving-issues-on-sentry).
 
-If an issue is an __application error__, that does not require action by developers, there are several options. You can either use the [_opt-out functionality_](https://github.com/magma/magma/pull/11279) to disconnect the issue from Sentry. Another option can be to _reduce the log level_ of the error to `warning` or `info`. This should only be done if it is clear that the issue should not be communicated to users as an error. In some cases it can also make sense to make use of the existing _filter options_ that block error messages from showing up on Sentry. Error messages can be [_filtered on client side_](https://github.com/magma/magma/blob/master/docs/readmes/lte/configure_sentry.md#client-side-filters-for-error-messages), which prevents them from being sent to Sentry. This option is helpful for third party code for example. Issues can be [_filtered on Sentry side_](https://docs.sentry.io/product/data-management-settings/filtering/) as well. This option can be helpful if an issue is causing a lot of noise and should be blocked quickly without going through the review process on GH (but should not be the permanent solution).
+If an issue is an __application error__ that does not require action by developers, there are several options. You can either use the _opt-out functionality_ to disconnect the issue from Sentry by tagging the error log message:
+
+```python
+from magma.common.sentry import EXCLUDE_FROM_ERROR_MONITORING
+
+logging.error("An application error happened...", extra=EXCLUDE_FROM_ERROR_MONITORING)
+```
+
+Another option can be to _reduce the log level_ of the error to `warning` or `info`. This should only be done if it is clear that the issue need not be communicated to users as an error.
+
+In some cases it can also make sense to make use of the existing _filter options_ that block error messages from showing up on Sentry. Error messages can be [_filtered on client side_](https://github.com/magma/magma/blob/master/docs/readmes/lte/configure_sentry.md#client-side-filters-for-error-messages), which prevents them from being sent to Sentry. This option is helpful for third party code for example. Issues can be [_filtered on Sentry side_](https://docs.sentry.io/product/data-management-settings/filtering/) as well. This option can be helpful if an issue is causing a lot of noise and should be blocked quickly without going through the review process on GH (but should not be the permanent solution).
 
 When an application error is "resolved" by one of the above options, it should be [ignored on Sentry](#ignore-issues-on-sentry).
 
@@ -78,7 +88,7 @@ When an application error is "resolved" by one of the above options, it should b
 
 You can resolve an issue on Sentry by opening it on sentry.io and hitting the drop-down menu next to the 'Resolve' button at the top. Please don't resolve an issue unconditionally (by just hitting the 'Resolve' button). Instead use the drop-down menu to choose a release in which the issue is resolved. If your fix has been merged, the option 'The current release' is a good choice. 
 
-Sentry's resolve mechanism uses release numbers (SemVer format) that are created especially for Sentry and sent with each issue. The releases known to Sentry are listed in the 'Releases' section on sentry.io. Whenever a resolved issue re-occurrs, Sentry compares its release with the release in which it was resolved. Only if the release number is newer, the issue shows up again, labeled as 'Regression'.
+Sentry's resolve mechanism uses release numbers (SemVer format) that are created especially for Sentry and sent with each issue. The releases known to Sentry are listed in the 'Releases' section on sentry.io. Whenever a resolved issue re-occurs, Sentry compares its release with the release in which it was resolved. Only if the release number is newer, the issue shows up again, labeled as 'Regression'.
 
 ### Ignore issues on Sentry
 
