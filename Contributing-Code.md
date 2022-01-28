@@ -116,7 +116,7 @@ The CI checks listed below do not block merging on failure.
 | GCC Warnings & Errors / build_session_manager | Annotate PRs with any GCC Warnings or Errors for session_manager | @electronjoe         | N/A
 | Jenkins CWAG Libvirt                          | Run CWF integration tests                                        | @themarwhal @mattymo | TODO
 | C / C++ code coverage                         | Upload AGW C/C++ code coverage                                   | @electronjoe         | N/A
-
+| Jsonlint gateway.mconfig files                | syntax check for mconfig jsons                                   | @alexzurbonsen       | validate json syntax
 ### How to add a new CI check to Magma
 
 To add a non-blocking check,
