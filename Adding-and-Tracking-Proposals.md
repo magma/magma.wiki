@@ -43,11 +43,12 @@ To start, consider skimming the existing [Magma project proposals](https://githu
 
 ### Acceptance
 
-To be accepted, proposals must receive a majority vote from the TSC.
+To be accepted, proposals must receive a majority vote from the TSC (these votes occur in TSC discussion in any of `TSC Meetings` (recorded), 
+`#governance-tsc slack channel`, or `magma-tsc-voting@lists.magmacore.org` email group).
 
 ### Tracking
 
-Proposals are tracked as GitHub Issues, using the [`type: proposal`](https://github.com/magma/magma/issues?q=is%3Aissue+label%3A%22type%3A+proposal%22+) label.
+Proposals are tracked as GitHub Issues, using the [`type: proposal`](https://github.com/magma/magma/issues?q=is%3Aissue+label%3A%22type%3A+proposal%22+) label. Note that once resolved (`proposal: accepted`, `proposal: withdrawn` or `proposal: rejectd`), the associated Proposal GitHub issue is `closed` but remains [discoverable](https://github.com/magma/magma/issues?q=is%3Aissue+label%3A%22type%3A+proposal%22+is%3Aclosed) in order to document the conclusion.
 
 The `#proposals` Slack channel receives notifications when new proposals are created.
 
@@ -55,7 +56,7 @@ The `#proposals` Slack channel receives notifications when new proposals are cre
 
 ### Submit an Issue
 
-[Submit a GitHub Issue](https://github.com/magma/magma/issues/new/choose) following the "Proposal" template. The proposal contents should be clear and concise. Aim for a "one-pager" style.
+[Submit a GitHub Issue](https://github.com/magma/magma/issues/new/choose) following the "Proposal" template. The proposal contents should be clear and concise. Aim for a "one-pager" style.  **Some more complex proposals may merit a `Design Doc`** (either by determination of the proposer, or as requested by the Magma `TSC`).  Design docs if authored are submitted by Pull Request (PR) to [docs/readmes/proposals](https://github.com/magma/magma/tree/master/docs/readmes/proposals), the PR description should reference the parent Proposal GitHub Issue for tracking purposes.  Review of the design doc PR should be restricted to grammar, formatting, and the like - not the contents of the design doc. Content oriented discussion should instead happen on the associated proposal GH Issue (for tracking).
 
 In many cases, the TSC will delegate their decision to one of the [approvers teams](https://github.com/orgs/magma/teams?query=approvers-). To expedite this process, you can [label your proposal with the applicable component](https://github.com/magma/magma/labels?q=component%3A), which will help the TSC identify domain experts.
 
