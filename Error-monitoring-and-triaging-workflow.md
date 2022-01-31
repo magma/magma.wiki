@@ -11,11 +11,6 @@ _Application errors_ are the kind of errors that have to be resolved by Magma us
 Magma's Sentry is dedicated to detection and monitoring of platform errors.
 You need to have permissions to access the [Magma Sentry](https://sentry.io/organizations/lf-9c/projects/).
 
-## Glossary
-
-- Sentry event
-- Sentry issue
-
 ## Sentry workflow for new errors
 
 1. Trigger: New issue on Sentry (unknown issue, regression issue or unignored issue)
@@ -36,46 +31,18 @@ You need to have permissions to access the [Magma Sentry](https://sentry.io/orga
 
 Event volume can be assessed in the [Issue section](https://sentry.io/organizations/lf-9c/issues/) or the [Stats section](https://sentry.io/organizations/lf-9c/stats/) of Sentry.
 
-## Sentry issues
+## Sentry Documentation
 
-### States of Sentry issues
+Sentry has a good documentation. You are encouraged to use it. Amongst other it tells you about
+- [Issues](https://docs.sentry.io/product/issues/)
+  - [Issue states and triage](https://docs.sentry.io/product/issues/states-triage/)
+  - [Issue ownership and assignees](https://docs.sentry.io/product/issues/issue-owners/)
+  - [Issue management and Github integration](https://docs.sentry.io/product/integrations/source-code-mgmt/github/#issue-management)
 
-Sentry issues are in one of three states
+## Best practices 
 
-- _ignored_, for issues fulfilling an ignore condition or manually set to `ignore`,
-- _resolved_, for issues being marked as resolved (from a certain version on-wards?),
-- _unresolved_ (default), for all other issues.
-
-Unresolved issues carry the label
-- _'Unignored'_ in case, they have been in the _ignored_ state before,
-- _'Regression'_ in case, they have been in the _resolved_ state before, or
-- _'New issue'_ in any other case (?).
-
-### Trivia / Tips & Tricks
-
-- The 'Issue' section of your Sentry project offers a tab called 'For Review'. It contains a subset of all unresolved issues. By default it contains all new unresolved issues that are assigned to yourself or unasigned. If not reviewed, issues are removed from the 'For Review'-list after seven days by default.
-
-### Triaging issues in Sentry
-
-Detailed documentation on triaging issues in Sentry is available in [the Sentry documentation](https://docs.sentry.io/product/issues/states-triage/).
-
-## Assigning issues to developers
-
-The team that is monitoring Sentry should open a corresponding GH issue for each issue on Sentry (or link it to an existing one) for issues that should be handled. Issues that only appear rarely or are considered known and unimportant should be [marked as ignored](#ignore-issues-on-sentry).
-
-In case you ignore an issue at this stage without an ignore condition, please leave a comment in the "Activity" tab of the issue to explain your decision briefly. 
-
-### Creating and linking GitHub issues to Sentry issues
-
-Integrating Sentry issues into GH is done simply by clicking the button "Link GitHub Issue" in the column on the right hand side. You can either create a new issue or link the Sentry issue to an existing issue.
-
-<p align=center>
-<img src="assets/Error-monitoring-and-triaging-workflow/link-GH-button.png" alt="Link GH issue Button" width="500" class="center"/>
-</p>
-
-Please note that the 'sentry-io bot' is author of issues or comments that you create via Sentry. Thus, it should be good practice to leave an additional comment to make your authorship visible. (This can also be done directly in the pop-up that opens when you click on "Link GitHub issue". Use the 'Description' or 'Comment' field.)
-
-To delete a mistakenly created link to a GH issue from Sentry, hit the x-button that appears next to the link.
+- If you decide to ignore an Sentry issue, you should use an sensible ignore condition.
+- If you decide to ignore an Sentry issue, leave a justification in the "Activity" tab.
 
 ### Finding an owner for the GH issue
 
