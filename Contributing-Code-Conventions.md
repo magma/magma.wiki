@@ -310,7 +310,7 @@ Where applicable, the [Google C++ Style Guide](https://google.github.io/stylegui
 
 #### Type annotations
 
-- All new code should be fully type anotatated
+- All new code should be fully type annotated
 - We have a mandatory unit test that runs the [Flow](https://docs.magmacore.org/docs/next/nms/dev_testing#pre-commit-tests#flow) type checker on the NMS codebase
     - On CI, the check gets run as part of the `nms-flow-test` job
 
@@ -326,6 +326,18 @@ Where applicable, the [Google C++ Style Guide](https://google.github.io/stylegui
 - Run [ESLint](https://docs.magmacore.org/docs/next/nms/dev_testing#pre-commit-tests#eslint) to lint your changes locally
 - For mandatory lint checks, we have a unit test that runs `eslint` on JS code
     - On CI, the check gets run as part of the `eslint` job
+
+### Dockerfile
+
+- [Dockerfile best practises](https://docs.docker.com/develop/develop-images/dockerfile_best-practices/) should be followed
+- In multiline statements, the bash logical operator is **pre**pended. E.g.
+  ```
+  RUN mkdir -p /usr/src/things \
+      && curl -SL https://example.com/big.tar.xz \
+      |  tar -xJC /usr/src/things \
+      || echo "ERROR!" \
+      ;  make -C /usr/src/things all
+  ```
 
 ## Tools
 
