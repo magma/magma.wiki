@@ -12,36 +12,36 @@ Proposals can cover all types of proposed changes, including:
 The Magma community is using [GitHub Issues in the main Magma repository](https://github.com/magma/magma/issues?q=is%3Aissue+label%3A%22type%3A+proposal%22+) to propose and track proposals. This chapter will provide you with important information to be able to find and manage existing proposals and open new ones.
 
 ```
-        ┌────────────────────────────┐                                              
-        │ Issue with `proposal` tag  │                                              
-        │   created by contributor   │                                              
-        └───────────┬────────────────┘                                              
-                    │                                                               
-        ┌───────────▼────────────────┐                                              
-        │ Discussion in public venue ◀──────────────────────┐                       
-        │    by TSC (TSC meeting,    │                      │                       
-        │  #governance-tsc slack or  │                      │                       
-        │magma-tsc-voting@lists.magma│        ┌─────────────┴──────────────────┐    
-        │         core.org)          │        │await one or more of:           │    
-        └───────────┬────────────────┘        │- PR merge of updated design doc│    
-                    │                         │- reply on GH Issue by proposer │    
-        ┌───────────▼────────────────┐        │- community comment on GH Issue │    
-        │ Discussion location, notes │        └─────────────▲──────────────────┘    
-        │  of outcome posted to GH   │                      │                       
-        │       Issue Proposal       │                      │                       
-        └─────────────────────────┬──┘          ┌───────────┴──────────────────────┐
-                                  │             │                                  │
-                                  ▼             │TSC notes need for:               │
-                                 ╱ ╲            │- revision to design doc or       │
-                                ▕   ▏──────────▶│- further community discussion or │
-                                 ╲ ╱            │- proposer response               │
-                                  V             │                                  │
-                                  │             └──────────────────────────────────┘
-           ┌──────────────────────┼───────────────────────┐                         
-           ▼                      ▼                       ▼                         
-┌────────────────────┐ ┌─────────────────────┐ ┌────────────────────┐               
-│ label: `proposal:  │ │       label:        │ │       label:       │               
-│     accepted`      │ │`proposal: withdrawn`│ │`proposal: rejected`│               
-│  and close issue   │ │   and close issue   │ │  and close issue   │               
-└────────────────────┘ └─────────────────────┘ └────────────────────┘               
+        ┌────────────────────────────┐                                                 
+        │ Issue with `proposal` tag  │                                                 
+        │   created by contributor   │                                                 
+        └───────────┬────────────────┘                                                 
+                    │                                                                  
+        ┌───────────▼────────────────┐                                                 
+        │ Discussion in public venue ◀──────────────────────┐                          
+        │    by TSC (TSC meeting,    │                      │                          
+        │  #governance-tsc slack or  │                      │                          
+        │magma-tsc-voting@lists.magma│      ┌───────────────┴─────────────────────────┐
+        │core.org). Notes on outcome │      │await one or more of:                    │
+        │  are posted to GH Issue.   │      │- PR merge of new or updated design doc  │
+        └───────────┬────────────────┘      │- reply on GH Issue by proposer          │
+                    │                       │- community comment on GH Issue          │
+                    │                       └───────────────▲─────────────────────────┘
+                    │                                       │                          
+                    │                                       │                          
+                    │                           ┌───────────┴──────────────────────┐   
+                    ▼                           │TSC notes need for:               │   
+                    Λ                           │- a design doc or                 │   
+                   ╱ ╲                          │- revision to design doc or       │   
+                  ▕   ▏────────────────────────▶│- further community discussion or │   
+                   ╲ ╱                          │- proposer response               │   
+                    V                           │                                  │   
+                    │                           └──────────────────────────────────┘   
+           ┌────────┴─────────────┬───────────────────────┐                            
+           ▼                      ▼                       ▼                            
+┌────────────────────┐ ┌─────────────────────┐ ┌────────────────────┐                  
+│ label: `proposal:  │ │       label:        │ │       label:       │                  
+│     accepted`      │ │`proposal: withdrawn`│ │`proposal: rejected`│                  
+│  and close issue   │ │   and close issue   │ │  and close issue   │                  
+└────────────────────┘ └─────────────────────┘ └────────────────────┘                              
 ```
