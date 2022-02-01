@@ -101,3 +101,5 @@ This solution will require elevated rights in Sentry.
 ### Slack
 
 Assigning, resolving and ignoring Sentry issues can be done in the Slack channel directly if you link your Slack account to your Sentry account (type `/sentry link` in Slack).
+
+## Debugging C/C++ with Sentry
