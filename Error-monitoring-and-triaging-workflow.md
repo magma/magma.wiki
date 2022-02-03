@@ -92,9 +92,11 @@ In some cases it can also make sense to make use of the existing _filter options
 
 Issues can be [_filtered on Sentry side_](https://docs.sentry.io/product/data-management-settings/filtering/) as well. This option can be helpful if an issue is causing a lot of noise and should be blocked quickly without going through the review process on Github, but should not be the permanent solution.
 
+With one exception: In case the issue comes from an old release, that does not contain opt-out and client-filter functionality, the server side filters can be used to exclude the issue from Sentry. 
+
 This solution will require elevated rights in Sentry.
 
-:warning: :warning: This option should only be applied with utmost care, if the [event volume](#event-volume) spikes and the Sentry quota is likely to be exceeded without immediate action.
+:warning: This option should only be applied with care, if the [event volume](#event-volume) spikes and the Sentry quota is likely to be exceeded without immediate action.
 
 ## Sentry integration with
 
