@@ -47,9 +47,9 @@ Sentry has a good documentation. You are encouraged to use it. Amongst other it 
 
 ## Best practices 
 
-- If you resolve an issue manually, give an commit or version for which it is resolved. Do _not_ resolve unconditionally.
-- If you decide to ignore an Sentry issue, you should use an sensible ignore condition.
-- If you decide to ignore an Sentry issue, leave a justification in the "Activity" tab.
+- If you resolve an issue manually, give a commit or version for which it is resolved. Do _not_ resolve unconditionally.
+- If you decide to ignore a Sentry issue, you should use a sensible ignore condition.
+- If you decide to ignore a Sentry issue, leave a justification in the "Activity" tab.
 
 ## Assigning issues to developers
 
@@ -86,7 +86,7 @@ You can _reduce the log level_ of the error to `warning` or `info`. This should 
 
 In some cases it can also make sense to make use of the existing _filter options_ that block error messages from showing up on Sentry. Error messages can be [_filtered on client side_](https://github.com/magma/magma/blob/master/docs/readmes/lte/configure_sentry.md#client-side-filters-for-error-messages), which prevents them from being sent to Sentry. This option is helpful for third party code for example.
 
-:warning: This option should only be applied with care, if non of the above can be utilized.
+:warning: This option should only be applied with care, if none of the above can be utilized.
 
 #### Server side filters
 
