@@ -23,7 +23,7 @@ _Application errors_ are the kind of errors that have to be resolved by Magma us
 1. [Assign a fitting owner to the new Github issue](#assigning-issues-to-developers). The owner of the issue will also be owner of the Sentry issue.
 1. [Handling the Github issue](#handling-issues) with one of two outcomes:
    1. A bug was fixed in ${sentry-release}.
-   1. A user error was excluded from reporting.
+   1. An application error was excluded from reporting.
 1. Closing the Sentry issue:
    1. Resolve in ${sentry-release}.
    1. Ignore with certain condition.
