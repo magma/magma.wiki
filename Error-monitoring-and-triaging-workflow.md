@@ -154,7 +154,7 @@ Afterwards, you can test core.dump with readelf. If the core.dump file is corrup
 
 You can get `minidump-2-core` by installing [BreakPad](https://github.com/google/breakpad). LLDB does not require this conversion step. In general, LLDB shows more utilisable information than GDB and additionally provides a UI. Thus, we recommend applying LLDB to debug sentry crash reports.
 
-:warning: Minidumps as well as converted coredumps do not support resuming processes. Moreover, it can happen that no meaningful stack traces can be generated even all required crash report files are available.
+:warning: Minidumps as well as converted coredumps do not support resuming processes. Moreover, it can happen that no meaningful stacktraces can be generated even all required crash report files are available.
 
 ### Start Debugger
 
