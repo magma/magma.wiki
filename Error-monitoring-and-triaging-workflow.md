@@ -154,7 +154,7 @@ Afterwards, you can test core.dump with readelf. If the core.dump file is corrup
 
 You can get `minidump-2-core` by installing [BreakPad](https://github.com/google/breakpad). LLDB does not require this conversion step. Additionally, LLDB shows better stacktrace results than GDB.
 
-Note: Minidumps as well as converted coredumps do not support resuming processes.
+:warning: Minidumps as well as converted coredumps do not support resuming processes.
 
 ### Start Debugger
 
