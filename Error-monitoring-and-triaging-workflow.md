@@ -112,7 +112,7 @@ The Sentry SDK for C++ contains BreakPad which is able to capture information wh
 
 More information is given in the [mindump documentation provided by Sentry](https://docs.sentry.io/platforms/native/guides/minidumps/).
 
-Note: Minidumps have uploaded automatically but debug information files generated with `objcopy` need to be uploaded via `sentry-cli` beforehand. When using Bazel for the build process, `gold` is set as linker by default which leads to missing unwind information and may reduce the quality of the extractable stacktrace. Switching to `lld` as a linker solve the issue.
+While minidumps are uploaded automatically debug information files generated with `objcopy` need to be uploaded manually via `sentry-cli` beforehand. When using Bazel for the build process, `gold` is set as linker by default which leads to missing `unwind` information and may reduce the quality of the extractable stacktrace. Switching to `lld` as a linker solve the issue.
 
 ### Debug crash reports
 
