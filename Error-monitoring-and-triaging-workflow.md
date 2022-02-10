@@ -158,6 +158,12 @@ You can get `minidump-2-core` by installing [BreakPad](https://github.com/google
 
 ### Start Debugger
 
+LLDB
+
+```bash
+  $ lldb --core mini.dmp EXECUTABLE.debug
+```
+
 GDB
 
 ```bash
@@ -167,12 +173,6 @@ GDB
 <!-- ```bash
   $ gdb EXECUTABLE.debug -q -ex "set solib-search-path <lib1>:<lib2>:..." --core core.dmp 
 ``` -->
-
-LLDB
-
-```bash
-  $ lldb --core mini.dmp EXECUTABLE.debug
-```
 
 The table below shows suitable GDB commands and its LLDB counterparts. It is only a small slecetion of usefull commands.
 
