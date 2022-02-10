@@ -152,7 +152,7 @@ Afterwards, you can test core.dump with readelf. If the core.dump file is corrup
   $ readelf -a core.dmp 2>&1 | grep -i warn 
 ```
 
-You can get `minidump-2-core` by installing [BreakPad](https://github.com/google/breakpad). LLDB does not require this conversion step. Additionally, LLDB shows better stacktrace results than GDB.
+You can get `minidump-2-core` by installing [BreakPad](https://github.com/google/breakpad). LLDB does not require this conversion step. In general, LLDB shows more utilisable information than GDB and additionally provides a UI. Thus, we recommend applying LLDB to debug sentry crash reports.
 
 :warning: Minidumps as well as converted coredumps do not support resuming processes.
 
