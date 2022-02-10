@@ -107,3 +107,93 @@ This solution will require elevated rights in Sentry.
 Assigning, resolving and ignoring Sentry issues can be done in the Slack channel directly if you link your Slack account to your Sentry account (type `/sentry link` in Slack).
 
 ## Debugging C/C++ with Sentry
+
+The Sentry SDK for C++ contains BreakPad which is able to capture information when a process crashes and generate minidumps. Subsequently, Sentry SDK uploaded it to the URL specified in the sentry configuration. Minidumps are small memory dumps that typically include the runtime stack of all active threads when a crash occurs as well as relevant meta information about the application.
+
+More information is given in the [mindump documentation provided by Sentry](https://docs.sentry.io/platforms/native/guides/minidumps/).
+
+Note: Minidumps have uploaded automatically but debug information files generated with `objcopy` need to be uploaded via `sentry-cli` beforehand. When using Bazel for the build process, `gold` is set as linker by default which leads to missing unwind information and may reduce the quality of the extractable stacktrace. Switching to `lld` as a linker solve the issue.
+
+### Debug crash reports
+
+To debug a crash, you need to download two files, the executable that is equipped with debug information and the minidump file.
+
+1. On sentry.io, go to your sentry project and select `Issues` and choose one issue.
+
+2. Download the executable
+
+   1. Go to `Image Loaded` and select `Show Details`.
+
+   2. Select `View` for the EXECUTABLE.
+
+   3. Select `Download` to get EXECUTABLE.debug.
+
+3. Download the minidump
+  
+    1. In the issue view go down to `Attachments` bellow `Image Loaded`.
+  
+    2. Download the `.dmp` file by clicking the download button.
+
+In order to debug received crash report files, we recommend using the Magma VM since all required system and third-party libraries are there available. Otherwise, you can run `ldd` on EXECUTABLE.debug to show all libraries it depends on.
+
+```bash
+  $ ldd EXECUTABLE.debug
+```
+
+The debugger GDB is already installed in the VM, but we prefer the alternative LLDB. While LLDB can deal with minidumps GDB ask for coredump files. Thus, the minidump file must be converted into gdb-readable coredump format via `minidump-2-core`.
+
+```bash
+  $ minidump-2-core mini.dmp -o core.dmp
+```
+
+Afterwards, you can test core.dump with readelf. If the core.dump file is corrupt it will shows warnings.
+
+```bash
+  $ readelf -a core.dmp 2>&1 | grep -i warn 
+```
+
+You can get `minidump-2-core` by installing [BreakPad](https://github.com/google/breakpad). LLDB does not require this conversion step. Additionally, LLDB shows better stacktrace results than GDB.
+
+Note: Minidumps as well as converted coredumps do not support resuming processes.
+
+### Start Debugger
+
+GDB
+
+```bash
+  $ gdb --core core.dmp EXECUTABLE.debug 
+```
+
+<!-- ```bash
+  $ gdb EXECUTABLE.debug -q -ex "set solib-search-path <lib1>:<lib2>:..." --core core.dmp 
+``` -->
+
+LLDB
+
+```bash
+  $ lldb --core mini.dmp EXECUTABLE.debug
+```
+
+The table below shows suitable GDB commands and its LLDB counterparts. It is only a small slecetion of usefull commands.
+
+| Commands                                                | GDB                 | LLDB                  |
+|---------------------------------------------------------| ------------------- | --------------------- |
+| Show the stack backtrace of current frame               | bt                  | bt                    |
+| Select the frame that called current frame              | up                  | up                    |
+| Select the frame that is called by current frame        | down                | down                  |
+| Show local variables of current frame                   | info locals         | frame variable        |
+| Show content of local variable [var]                    | p [var]             | frame variable [var]  |
+| Show global/static variables                            |   -                 | target variable       |
+| Show contents of global variable [var]                  | p [var]             | target variable [var] |
+| List the all threads                                    | info threads        | thread list           |
+| Select thread with number [nr]                          | thread [nr]         | thread select [nr]    |
+| Show the stack backtraces for all threads               | thread apply all bt | thread backtrace all  |
+| List executable and all dependent shared libraries      | info shared         | image list            |
+
+Additionally, both debuggers provide a UI mode. For GDB, you can activate it by using `-tui` as start parameter.
+
+```bash
+  $ gdb --core core.dmp EXECUTABLE.debug -tui
+```
+
+In the case of LLDB, you can start the UI mode with the command `gui` when LLDB is running.
