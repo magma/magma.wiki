@@ -116,9 +116,9 @@ While minidumps are uploaded automatically debug information files generated wit
 
 ### Debug crash reports
 
-To debug a crash, you need to download two files, the executable that is equipped with debug information and the minidump file.
+To debug a crash, you need to download two files, the executable equipped with debug information and the minidump file.
 
-1. On sentry.io, go to your sentry project and select `Issues` and choose one issue.
+1. On sentry.io, go to your sentry project, select `Issues` and choose one issue.
 
 2. Download the executable
 
@@ -130,7 +130,7 @@ To debug a crash, you need to download two files, the executable that is equippe
 
 3. Download the minidump
   
-    1. In the issue view go down to `Attachments` bellow `Image Loaded`.
+    1. In the issue view, go down to `Attachments` below `Image Loaded`.
   
     2. Download the `.dmp` file by clicking the download button.
 
@@ -146,7 +146,7 @@ The debugger GDB is already installed in the VM, but we prefer the alternative L
   $ minidump-2-core mini.dmp -o core.dmp
 ```
 
-Afterwards, you can test core.dump with readelf. If the core.dump file is corrupt it will shows warnings.
+Afterwards, you can test core.dump with readelf. If the core.dump file is corrupt it will show warnings.
 
 ```bash
   $ readelf -a core.dmp 2>&1 | grep -i warn 
@@ -154,7 +154,7 @@ Afterwards, you can test core.dump with readelf. If the core.dump file is corrup
 
 You can get `minidump-2-core` by installing [BreakPad](https://github.com/google/breakpad). LLDB does not require this conversion step. In general, LLDB shows more utilisable information than GDB and additionally provides a UI. Thus, we recommend applying LLDB to debug sentry crash reports.
 
-:warning: Minidumps as well as converted coredumps do not support resuming processes. Moreover, it can happens that no meaningful stack traces can be generated even all required crash report files are available.
+:warning: Minidumps as well as converted coredumps do not support resuming processes. Moreover, it can happen that no meaningful stack traces can be generated even all required crash report files are available.
 
 ### Start Debugger
 
@@ -174,8 +174,8 @@ GDB
   $ gdb EXECUTABLE.debug -q -ex "set solib-search-path <lib1>:<lib2>:..." --core core.dmp 
 ``` -->
 
-The table below shows suitable GDB commands and its LLDB counterparts. It is only a small selection of useful commands.
-After using `bt` to show the stacktrace, you start at the frame that is on top of the stack and can jump by applying `up` one or several times through the individual frames.
+The table below shows suitable GDB commands and their LLDB counterparts. It is only a small selection of useful commands.
+After using `bt` to show the stacktrace, you start at the frame on top of the stack and can jump by applying `up` one or several times through the individual frames.
 
 | Commands                                                | GDB                 | LLDB                  |
 |---------------------------------------------------------| ------------------- | --------------------- |
