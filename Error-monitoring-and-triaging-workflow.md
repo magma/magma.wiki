@@ -174,7 +174,7 @@ GDB
   $ gdb EXECUTABLE.debug -q -ex "set solib-search-path <lib1>:<lib2>:..." --core core.dmp 
 ``` -->
 
-The table below shows suitable GDB commands and their LLDB counterparts. It is only a small selection of useful commands.
+The table below shows suitable GDB commands and their LLDB counterparts. It is only a selection of essential commands.
 After using `bt` to show the stacktrace, you start at the frame on top of the stack and can jump by applying `up` one or several times through the individual frames.
 
 | Commands                                                | GDB                 | LLDB                  |
