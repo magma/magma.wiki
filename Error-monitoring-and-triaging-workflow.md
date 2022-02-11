@@ -199,5 +199,5 @@ In the case of GDB, you can activate a separate source code view by using `-tui`
   $ gdb --core core.dmp EXECUTABLE.debug -tui
 ```
 
-For more visual features, you can for example install [GDB dashboard](https://github.com/cyrus-and/gdb-dashboard). However, there are more LLDB and GDB UIs available in GitHub. 
+For more visual features, you can for example install [GDB dashboard](https://github.com/cyrus-and/gdb-dashboard). However, there are a couple of UIs available in GitHub for LLDB as well as for GDB. 
 
