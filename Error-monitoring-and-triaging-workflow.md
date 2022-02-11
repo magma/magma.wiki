@@ -191,11 +191,13 @@ After using `bt` to show the stacktrace, you start at the frame on top of the st
 | Show the stack backtraces for all threads               | thread apply all bt | thread backtrace all  |
 | List executable and all dependent shared libraries      | info shared         | image list            |
 
-Additionally, both debuggers provide a UI mode. For GDB, you can activate a separate source code view by using `-tui` as start parameter. More features can be added by installing [GDB dashboard](https://github.com/cyrus-and/gdb-dashboard).
-
+Additionally, both debuggers provide a UI mode. 
+For LLDB, you can start the UI mode with the command `gui` when LLDB is running.
+In the case of GDB, you can activate a separate source code view by using `-tui` as start parameter. 
 
 ```bash
   $ gdb --core core.dmp EXECUTABLE.debug -tui
 ```
 
-In the case of LLDB, you can start the UI mode with the command `gui` when LLDB is running.
+For more visual features, you can for example install [GDB dashboard](https://github.com/cyrus-and/gdb-dashboard). However, there are more GDB UIs available in GitHub. 
+
