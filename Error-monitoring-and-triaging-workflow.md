@@ -192,7 +192,7 @@ After using `bt` to show the stacktrace, you start at the frame on top of the st
 | List executable and all dependent shared libraries      | info shared         | image list            |
 
 Additionally, both debuggers provide a UI mode. 
-For LLDB, you can start the UI mode with the command `gui` when LLDB is running.
+For LLDB, you can start the text-based UI mode with the command `gui` when LLDB is running.
 In the case of GDB, you can activate a separate source code view by using `-tui` as start parameter. 
 
 ```bash
