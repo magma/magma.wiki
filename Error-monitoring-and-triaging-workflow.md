@@ -122,11 +122,11 @@ To debug a crash, you need to download two files, the executable equipped with d
 
 2. Download the executable
 
-   1. Go to `Image Loaded` and select `Show Details`.
+   1. Scroll down to `Image Loaded` and select `Show Details`.
 
-   2. Select `View` for the EXECUTABLE.
+   2. Select `View` for ${YOUR_SERVICE_EXECUTABLE}.
 
-   3. Select `Download` to get EXECUTABLE.debug.
+   3. Select `Download` to get ${YOUR_SERVICE_EXECUTABLE}.debug .
 
 3. Download the minidump
   
@@ -134,10 +134,10 @@ To debug a crash, you need to download two files, the executable equipped with d
   
     2. Download the `.dmp` file by clicking the download button.
 
-In order to debug received crash report files, we recommend using the Magma VM since all required system and third-party libraries are there available. Otherwise, you can run `ldd` on EXECUTABLE.debug to show all libraries it depends on.
+In order to debug received crash report files, we recommend using the Magma VM since all required system and third-party libraries are there available. Otherwise, you can run `ldd` on ${YOUR_SERVICE_EXECUTABLE}.debug to show all libraries it depends on.
 
 ```bash
-  $ ldd EXECUTABLE.debug
+  $ ldd ${YOUR_SERVICE_EXECUTABLE}.debug
 ```
 
 The debugger GDB is already installed in the VM, but we prefer the alternative LLDB. While LLDB can deal with minidumps GDB ask for coredump files. Thus, the minidump file must be converted into gdb-readable coredump format via `minidump-2-core`.
@@ -161,17 +161,17 @@ You can get `minidump-2-core` by installing [BreakPad](https://github.com/google
 LLDB
 
 ```bash
-  $ lldb --core mini.dmp EXECUTABLE.debug
+  $ lldb --core mini.dmp ${YOUR_SERVICE_EXECUTABLE}.debug
 ```
 
 GDB
 
 ```bash
-  $ gdb --core core.dmp EXECUTABLE.debug 
+  $ gdb --core core.dmp ${YOUR_SERVICE_EXECUTABLE}.debug 
 ```
 
 <!-- ```bash
-  $ gdb EXECUTABLE.debug -q -ex "set solib-search-path <lib1>:<lib2>:..." --core core.dmp 
+  $ gdb ${YOUR_SERVICE_EXECUTABLE}.debug -q -ex "set solib-search-path <lib1>:<lib2>:..." --core core.dmp 
 ``` -->
 
 The table below shows suitable GDB commands and their LLDB counterparts. It is only a selection of essential commands.
@@ -196,7 +196,7 @@ For LLDB, you can start the text-based UI mode with the command `gui` when LLDB 
 In the case of GDB, you can activate a separate source code view by using `-tui` as start parameter. 
 
 ```bash
-  $ gdb --core core.dmp EXECUTABLE.debug -tui
+  $ gdb --core core.dmp ${YOUR_SERVICE_EXECUTABLE}.debug -tui
 ```
 
 For more visual features, you can for example install [GDB dashboard](https://github.com/cyrus-and/gdb-dashboard). However, there are a couple of UIs available in GitHub for LLDB as well as for GDB. 
