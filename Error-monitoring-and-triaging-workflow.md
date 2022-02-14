@@ -146,12 +146,6 @@ Store the downloaded files inside the Magma Repo in a temporary folder, `minidum
   VM:~/magma/minidump$ ldd ${EXECUTABLE_IDENTIFIER}.debug
 ```
 
-<!-- iii) Is an optional step. You can run `ldd` on ${YOUR_SERVICE_EXECUTABLE}.debug to show all dynamic libraries it depends on.
-
-```bash
-  VM:~/magma/minidump$ ldd ${YOUR_SERVICE_EXECUTABLE}.debug
-``` -->
-
 iii) We provide two alternative ways to debug minidump files using either LLDB or GDB. However, we recommend using LLDB as our preferred debugger. In general, LLDB shows more utilisable information than GDB and additionally provides a usable UI out of the box.
 
 ### LLDB
