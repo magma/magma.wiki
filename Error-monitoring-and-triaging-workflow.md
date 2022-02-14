@@ -108,96 +108,107 @@ Assigning, resolving and ignoring Sentry issues can be done in the Slack channel
 
 ## Debugging C/C++ with Sentry
 
-The Sentry SDK for C++ contains BreakPad which is able to capture information when a process crashes and generate minidumps. Subsequently, Sentry SDK uploaded it to the URL specified in the sentry configuration. Minidumps are small memory dumps that typically include the runtime stack of all active threads when a crash occurs as well as relevant meta information about the application.
+The Sentry SDK for C++ contains BreakPad, which is able to capture information when a process crashes and generate minidumps. Subsequently, Sentry SDK uploaded it to the URL specified in the sentry configuration. Minidumps are small memory dumps that typically include the runtime stack of all active threads when a crash occurs as well as relevant meta-information about the application.
 
 More information is given in the [mindump documentation provided by Sentry](https://docs.sentry.io/platforms/native/guides/minidumps/).
 
-While minidumps are uploaded automatically debug information files generated with `objcopy` must be uploaded manually via `sentry-cli` beforehand. When using Bazel for the build process, `gold` is set as linker by default which leads to missing `unwind` information and may reduce the quality of the extractable stacktrace. Switching to `lld` as a linker solves the issue.
+While minidumps are uploaded automatically, debug information files generated with `objcopy` must be uploaded manually via `sentry-cli` beforehand. When using Bazel for the build process, `gold` is set as linker by default which leads to missing `unwind` information and may reduce the quality of the extractable stacktrace. Switching to `lld` as a linker solves the issue and additionally provides the opportunity to combine `unwind` and `symbol` information in one executable when using the `objcopy` command. Since both information are combined in one file, the debugger can benefit from it in a later step.
+
+:warning: Minidumps as well as converted coredumps do not support resuming processes. Moreover, it can happen that no meaningful stacktraces can be generated even all required crash report files are available.
 
 ### Debug crash reports
 
-To debug a crash, you need to download two files, the executable equipped with debug information and the minidump file.
+In order to debug crash reports, we have some requirements.
+
+i) We recommend using the Magma VM for debugging since all required system and third-party libraries are there available.
+
+ii) You need to download two files, the executable equipped with debug information and the minidump file.
 
 1. On [sentry.io](https://sentry.io/organizations/lf-9c/projects/), go to your sentry project, select `Issues` and choose one issue.
 
 2. Download the executable
 
-   1. Scroll down to `Image Loaded` and select `Show Details`.
+    1. Scroll down to `Image Loaded` and select `Show Details`.
 
-   2. Select `View` for ${YOUR_SERVICE_EXECUTABLE}.
+    2. Select `View` for ${YOUR_SERVICE_EXECUTABLE} labelled with `elf debug companion`.
 
-   3. Select `Download` to get ${YOUR_SERVICE_EXECUTABLE}.debug .
+    3. Click on the `Download` button to get ${YOUR_SERVICE_EXECUTABLE}.debug.
 
 3. Download the minidump
-  
+
     1. In the issue view, go down to `Attachments` below `Image Loaded`.
-  
+
     2. Download the `.dmp` file by clicking the download button.
 
-In order to debug received crash report files, we recommend using the Magma VM since all required system and third-party libraries are there available. Otherwise, you can run `ldd` on ${YOUR_SERVICE_EXECUTABLE}.debug to show all libraries it depends on.
+Store the downloaded files inside the Magma Repo in a temporary folder `minidump`.
+
+<!-- iii) Is an optional step. You can run `ldd` on ${YOUR_SERVICE_EXECUTABLE}.debug to show all dynamic libraries it depends on.
 
 ```bash
-  $ ldd ${YOUR_SERVICE_EXECUTABLE}.debug
-```
-
-The debugger GDB is already installed in the VM, but we prefer the alternative LLDB. While LLDB can deal with minidumps GDB ask for coredump files. Thus, the minidump file must be converted into gdb-readable coredump format via `minidump-2-core`.
-
-```bash
-  $ minidump-2-core mini.dmp -o core.dmp
-```
-
-Afterwards, you can test core.dump with readelf. If the core.dump file is corrupt it will show warnings.
-
-```bash
-  $ readelf -a core.dmp 2>&1 | grep -i warn 
-```
-
-You can get `minidump-2-core` by installing [BreakPad](https://github.com/google/breakpad). LLDB does not require this conversion step. In general, LLDB shows more utilisable information than GDB and additionally provides a UI. Thus, we recommend applying LLDB to debug sentry crash reports.
-
-:warning: Minidumps as well as converted coredumps do not support resuming processes. Moreover, it can happen that no meaningful stacktraces can be generated even all required crash report files are available.
-
-### Start Debugger
-
-LLDB
-
-```bash
-  $ lldb --core mini.dmp ${YOUR_SERVICE_EXECUTABLE}.debug
-```
-
-GDB
-
-```bash
-  $ gdb --core core.dmp ${YOUR_SERVICE_EXECUTABLE}.debug 
-```
-
-<!-- ```bash
-  $ gdb ${YOUR_SERVICE_EXECUTABLE}.debug -q -ex "set solib-search-path <lib1>:<lib2>:..." --core core.dmp 
+  VM:~/magma/minidump$ ldd ${YOUR_SERVICE_EXECUTABLE}.debug
 ``` -->
 
-The table below shows suitable GDB commands and their LLDB counterparts. It is only a selection of essential commands.
-After using `bt` to show the stacktrace, you start at the frame on top of the stack and can jump by applying `up` one or several times through the individual frames.
+iii) We provide two alternative ways to debug minidump files using either LLDB or GDB. However, we recommend using LLDB as our preferred debugger. In general, LLDB shows more utilisable information than GDB and additionally provides a usable UI out of the box.
+
+### LLDB
+
+When using the LLDB debugger, you start the debugger inside the `minidump` folder with the following command line.
+
+```bash
+  VM:~/magma/minidump$ lldb --core ${IDENTIFIER}.dmp ${EXECUTABLE_IDENTIFIER}.debug
+```
+
+Note: If LLDB does not exist in the Magma VM, you can use `sudo apt install lldb` to install it.
+
+Inside LLDB, the `backtrace` command shows the current back trace of that thread which caused the exception. It starts on top of the stack. You can jump back in the back trace by using the `up` command one or several times until you have reached the position that interests you.
+If available, the corresponding part of the source code is displayed.
+The command `frame variable` lists all local variables and their current states if available. `target variable` does the same for global and static variables.
+
+Alternatively, you can start the text-based UI mode with the command `gui` when LLDB is running. It offers the same function as the described commands.
+
+For further suitable LLDB commands, you have a look at the table below. It is a selection of essential commands.
+
+### GDB
+
+The debugger GDB is already installed in the Magma VM. In contrast to LLDB, GDB has additional requirements. While LLDB can deal with minidumps, GDB ask for coredump files. For GDB, you must converted the minidump file into a gdb-readable coredump format. That can be achieved by the program `minidump-2-core`. The program is not installed in the VM.
+You can get it by following the instructions in [BreakPad](https://github.com/google/breakpad). The following command transfers the minidump file into a coredump.
+
+```bash
+  VM:~/magma/minidump$ minidump-2-core ${IDENTIFIER}.dmp -o core.dmp
+```
+
+Afterwards, you can test core.dump by using `readelf`. The program is already installed in the VM. In general, it displays information about the contents of ELF format files. The generated coredump file follows this format. If the coredump file is corrupt, the execution of the following line will show warnings.
+
+```bash
+  VM:~/magma/minidump$ readelf -a  core.dmp 2>&1 | grep -i warn 
+```
+
+Now you can start the debugger inside the `minidump` folder with the following command line.
+
+```bash
+  $ gdb --core core.dmp ${EXECUTABLE_IDENTIFIER}.debug 
+```
+
+The debugging procedure inside GDB corresponds to that of LLDB. Only some functions are called via other commands. The table below the LLDB commands and their GDB counterparts.
+
+Alternatively, you can activate a separate source code view inside the GDB environment by using `-tui` as an additional start parameter.
+
+```bash
+  $ gdb --core core.dmp ${EXECUTABLE_IDENTIFIER}.debug -tui
+```
+
+If you want more visual features, you can, for example, install [GDB dashboard](https://github.com/cyrus-and/gdb-dashboard). However, there are a couple of UIs available in GitHub for LLDB as well as for GDB.
 
 | Commands                                                | GDB                 | LLDB                  |
 |---------------------------------------------------------| ------------------- | --------------------- |
 | Show the stack backtrace of current frame               | bt                  | bt                    |
-| Select the frame that called current frame              | up                  | up                    |
+| Select the frame that calls current frame              | up                  | up                    |
 | Select the frame that is called by current frame        | down                | down                  |
 | Show local variables of current frame                   | info locals         | frame variable        |
-| Show content of local variable [var]                    | p [var]             | frame variable [var]  |
+| Show content of local variable ${var}                    | p ${var}             | frame variable ${var}  |
 | Show global/static variables                            |   -                 | target variable       |
-| Show contents of global variable [var]                  | p [var]             | target variable [var] |
-| List the all threads                                    | info threads        | thread list           |
-| Select thread with number [nr]                          | thread [nr]         | thread select [nr]    |
+| Show contents of global variable ${var}                  | p ${var}             | target variable ${var} |
+| List all threads                                    | info threads        | thread list           |
+| Select thread with number ${nr}]                          | thread ${nr}         | thread select ${nr}    |
 | Show the stack backtraces for all threads               | thread apply all bt | thread backtrace all  |
 | List executable and all dependent shared libraries      | info shared         | image list            |
-
-Additionally, both debuggers provide a UI mode. 
-For LLDB, you can start the text-based UI mode with the command `gui` when LLDB is running.
-In the case of GDB, you can activate a separate source code view by using `-tui` as start parameter. 
-
-```bash
-  $ gdb --core core.dmp ${YOUR_SERVICE_EXECUTABLE}.debug -tui
-```
-
-For more visual features, you can for example install [GDB dashboard](https://github.com/cyrus-and/gdb-dashboard). However, there are a couple of UIs available in GitHub for LLDB as well as for GDB. 
-
