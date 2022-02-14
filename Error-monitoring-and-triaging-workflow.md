@@ -197,16 +197,22 @@ Alternatively, you can activate a separate source code view inside the GDB envir
 
 If you want more visual features, you can, for example, install [GDB dashboard](https://github.com/cyrus-and/gdb-dashboard). However, there are a couple of UIs available in GitHub for LLDB as well as for GDB.
 
-| Commands                                                | GDB                 | LLDB                  |
-|---------------------------------------------------------| ------------------- | --------------------- |
-| Show the stack backtrace of the current frame           | backtrace           | backtrace             |
-| Select the frame that calls the current frame           | up                  | up                    |
-| Select the frame that is called by the current frame    | down                | down                  |
-| Show local variables of the current frame               | info locals         | frame variable        |
-| Show content of the local variable ${var}               | p ${var}            | frame variable ${var} |
-| Show all global/static variables                        |   -                 | target variable       |
-| Show contents of the global variable ${var}             | p ${var}            | target variable ${var}|
-| List all threads                                        | info threads        | thread list           |
-| Select the thread with the number ${nr}]                | thread ${nr}        | thread select ${nr}   |
-| Show the backtrace for all threads                      | thread apply all bt | thread backtrace all  |
-| List the executable and all dependent shared libraries  | info shared         | image list            |
+| Commands                                                   | GDB                 | LLDB                  |
+|----------------------------------------------------------- | ------------------- | --------------------- |
+| Show the stack backtrace of the current frame              | backtrace           | backtrace             |
+| Select the frame that calls the current frame              | up                  | up                    |
+| Select the frame that is called by the current frame       | down                | down                  |
+| Show local variables of the current frame                  | info locals         | frame variable        |
+| Show content of the local variable ${var}                  | p ${var}            | frame variable ${var} |
+| Show all global/static variables                           |   -                 | target variable       |
+| Show contents of the global variable ${var}                | p ${var}            | target variable ${var}|
+| List all threads                                           | info threads        | thread list           |
+| Select the thread with the number ${nr}]                   | thread ${nr}        | thread select ${nr}   |
+| Show the backtrace for all threads                         | thread apply all bt | thread backtrace all  |
+| List the executable and all dependent shared libraries     | info shared         | image list            |
+| Disassemble the current function for the current frame     | disassemble         | di                    |
+| Disassemble 10 instructions from a given address           | x/10i ${address}    | di -s ${address} -c 10|
+| Show mixed source and disassembly for the current function |   -                 | di -f -m              |
+| Disassemble the current function and show the opcode bytes |   -                 | di -f -b              |
+| Show all registers for the current thread                  | info all-registers  | register read --all   |
+| Show values for the register named "rip"                   |  p/t $rip           |  p/t $rip             |
