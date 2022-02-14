@@ -108,47 +108,40 @@ Assigning, resolving and ignoring Sentry issues can be done in the Slack channel
 
 ## Debugging C/C++ with Sentry
 
-The Sentry SDK for C++ contains BreakPad, which is able to capture information when a process crashes and generate minidumps. Subsequently, Sentry SDK uploaded it to the URL specified in the sentry configuration. Minidumps are small memory dumps that typically include the runtime stack of all active threads when a crash occurs as well as relevant meta-information about the application.
+The Sentry SDK for C++ contains BreakPad, which is able to capture information when a process crashes and generate minidumps. Subsequently, Sentry SDK uploads it to the URL specified in the sentry configuration. Minidumps are small memory dumps that typically include the runtime stack of all active threads when a crash occurs as well as relevant meta-information about the application.
 
 More information is given in the [mindump documentation provided by Sentry](https://docs.sentry.io/platforms/native/guides/minidumps/).
 
-While minidumps are uploaded automatically, debug information files generated with `objcopy` must be uploaded manually via `sentry-cli` beforehand. When using Bazel for the build process, `gold` is set as linker by default which leads to missing `unwind` information and may reduce the quality of the extractable stacktrace. Switching to `lld` as a linker solves the issue and additionally provides the opportunity to combine `unwind` and `symbol` information in one executable when using the `objcopy` command. Since both information are combined in one file, the debugger can benefit from it in a later step.
-
 :warning: Minidumps as well as converted coredumps do not support resuming processes. Moreover, it can happen that no meaningful stacktraces can be generated even all required crash report files are available.
+
+### Correct linking with Bazel 
+
+While minidumps are uploaded automatically, debug information files generated with `objcopy` must be uploaded manually via `sentry-cli` beforehand. When using Bazel for the build process, `gold` is set as linker by default which leads to missing `unwind` information and may reduce the quality of the extractable stacktrace. Switching to `lld` as a linker solves the issue and additionally provides the opportunity to combine `unwind` and `symbol` information in one executable when using the `objcopy` command. Since both information are combined in one file, the debugger can benefit from it in a later step.
 
 ### Debug crash reports
 
 In order to debug crash reports, we have some requirements.
 
-i) We recommend using the Magma VM for debugging since all required system and third-party libraries are there available.
+1. We recommend using the Magma VM for debugging since all required system and third-party libraries are there available.
+1. You need to download two files, the executable equipped with debug information and the minidump file.
+   1. On [sentry.io](https://sentry.io/organizations/lf-9c/projects/), go to your sentry project, select `Issues` and choose one issue.
+   1. Download the executable
+      1. Scroll down to `Image Loaded` and select `Show Details`.
+      1. Select `View` for ${YOUR_SERVICE_EXECUTABLE} labelled with `elf debug companion`.
+      1. Click on the `Download` button to get ${YOUR_SERVICE_EXECUTABLE}.debug.
+   1. Download the minidump
+      1. In the issue view, go down to `Attachments` below `Image Loaded`.
+      1. Download the `.dmp` file by clicking the download button.
+   1. Store the downloaded files inside the Magma Repo in a temporary folder, e.g. `minidump`. Then, if you want to know which dynamic libraries are required, you can run `ldd` on the downloaded ${EXECUTABLE_IDENTIFIER}.debug.
+      ```bash
+      VM:~/magma/minidump$ ldd ${EXECUTABLE_IDENTIFIER}.debug
+      ```
+1. We provide two alternative ways to debug minidump files using either LLDB or GDB. However, we recommend using LLDB as our preferred debugger. In general, LLDB shows more utilisable information than GDB and additionally provides a usable UI out of the box.
 
-ii) You need to download two files, the executable equipped with debug information and the minidump file.
+### LLDB (recommended)
 
-1. On [sentry.io](https://sentry.io/organizations/lf-9c/projects/), go to your sentry project, select `Issues` and choose one issue.
-
-2. Download the executable
-
-    1. Scroll down to `Image Loaded` and select `Show Details`.
-
-    2. Select `View` for ${YOUR_SERVICE_EXECUTABLE} labelled with `elf debug companion`.
-
-    3. Click on the `Download` button to get ${YOUR_SERVICE_EXECUTABLE}.debug.
-
-3. Download the minidump
-
-    1. In the issue view, go down to `Attachments` below `Image Loaded`.
-
-    2. Download the `.dmp` file by clicking the download button.
-
-Store the downloaded files inside the Magma Repo in a temporary folder, `minidump`. Then, if you want to know which dynamic libraries are required, you can run `ldd` on the downloaded ${EXECUTABLE_IDENTIFIER}.debug.
-
-```bash
-  VM:~/magma/minidump$ ldd ${EXECUTABLE_IDENTIFIER}.debug
-```
-
-iii) We provide two alternative ways to debug minidump files using either LLDB or GDB. However, we recommend using LLDB as our preferred debugger. In general, LLDB shows more utilisable information than GDB and additionally provides a usable UI out of the box.
-
-### LLDB
+Note: If LLDB does not exist in the Magma VM, you can use `sudo apt install lldb` to install it.
+LLDB debugging is compatible with DevContainer.
 
 When using the LLDB debugger, you start the debugger inside the `minidump` folder with the following command line.
 
@@ -156,9 +149,7 @@ When using the LLDB debugger, you start the debugger inside the `minidump` folde
   VM:~/magma/minidump$ lldb --core ${IDENTIFIER}.dmp ${EXECUTABLE_IDENTIFIER}.debug
 ```
 
-Note: If LLDB does not exist in the Magma VM, you can use `sudo apt install lldb` to install it.
-
-Inside LLDB, the `backtrace` command shows the current back trace of that thread which caused the exception. It starts on top of the stack. You can jump back in the back trace by using the `up` command one or several times until you have reached the position that interests you.
+Inside LLDB, the `backtrace` command shows the current back trace of that thread which caused the exception. It starts on top of the stack. You can jump back in the back trace by using the `up` command one or several times until you have reached the position of interest.
 If available, the corresponding part of the source code is displayed.
 The command `frame variable` lists all local variables and their current states if available. `target variable` does the same for global and static variables.
 
@@ -168,8 +159,9 @@ For further suitable LLDB commands, you have a look at the table below. It is a 
 
 ### GDB
 
-The debugger GDB is already installed in the Magma VM. In contrast to LLDB, GDB has additional requirements. While LLDB can deal with minidumps, GDB ask for coredump files. For GDB, you must converted the minidump file into a gdb-readable coredump format. That can be achieved by the program `minidump-2-core`. The program is not installed in the VM.
-You can get it by following the instructions in [BreakPad](https://github.com/google/breakpad). The following command transfers the minidump file into a coredump.
+While the debugger GDB is already installed in the Magma VM, it has additional requirements. Especially GDB requires coredump files, such that for GDB, you must convert the minidump file into a gdb-readable coredump format. That can be achieved by the program `minidump-2-core`. The program is not installed in the VM.
+You can get it by following the instructions in [BreakPad](https://github.com/google/breakpad).
+The following command transfers the minidump file into a coredump.
 
 ```bash
   VM:~/magma/minidump$ minidump-2-core ${IDENTIFIER}.dmp -o core.dmp
@@ -197,6 +189,8 @@ Alternatively, you can activate a separate source code view inside the GDB envir
 
 If you want more visual features, you can, for example, install [GDB dashboard](https://github.com/cyrus-and/gdb-dashboard). However, there are a couple of UIs available in GitHub for LLDB as well as for GDB.
 
+### Debug Tool Commands for LLDB and GDB
+ 
 The table below shows suitable GDB commands and their LLDB counterparts.
 
 | Commands                                                   | GDB                 | LLDB                  |
