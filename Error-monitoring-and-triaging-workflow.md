@@ -140,7 +140,11 @@ ii) You need to download two files, the executable equipped with debug informati
 
     2. Download the `.dmp` file by clicking the download button.
 
-Store the downloaded files inside the Magma Repo in a temporary folder `minidump`.
+Store the downloaded files inside the Magma Repo in a temporary folder, `minidump`. Then, if you want to know which dynamic libraries are required, you can run `ldd` on the downloaded ${EXECUTABLE_IDENTIFIER}.debug.
+
+```bash
+  VM:~/magma/minidump$ ldd ${EXECUTABLE_IDENTIFIER}.debug
+```
 
 <!-- iii) Is an optional step. You can run `ldd` on ${YOUR_SERVICE_EXECUTABLE}.debug to show all dynamic libraries it depends on.
 
@@ -186,7 +190,7 @@ Afterwards, you can test core.dump by using `readelf`. The program is already in
 Now you can start the debugger inside the `minidump` folder with the following command line.
 
 ```bash
-  $ gdb --core core.dmp ${EXECUTABLE_IDENTIFIER}.debug 
+  VM:~/magma/minidump$ gdb --core core.dmp ${EXECUTABLE_IDENTIFIER}.debug 
 ```
 
 The debugging procedure inside GDB corresponds to that of LLDB. Only some functions are called via other commands. The table below the LLDB commands and their GDB counterparts.
@@ -194,7 +198,7 @@ The debugging procedure inside GDB corresponds to that of LLDB. Only some functi
 Alternatively, you can activate a separate source code view inside the GDB environment by using `-tui` as an additional start parameter.
 
 ```bash
-  $ gdb --core core.dmp ${EXECUTABLE_IDENTIFIER}.debug -tui
+  VM:~/magma/minidump$ gdb --core core.dmp ${EXECUTABLE_IDENTIFIER}.debug -tui
 ```
 
 If you want more visual features, you can, for example, install [GDB dashboard](https://github.com/cyrus-and/gdb-dashboard). However, there are a couple of UIs available in GitHub for LLDB as well as for GDB.
