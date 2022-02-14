@@ -205,14 +205,14 @@ If you want more visual features, you can, for example, install [GDB dashboard](
 
 | Commands                                                | GDB                 | LLDB                  |
 |---------------------------------------------------------| ------------------- | --------------------- |
-| Show the stack backtrace of the current frame               | bt                  | bt                    |
-| Select the frame that calls the current frame               | up                  | up                    |
-| Select the frame that is called by the current frame        | down                | down                  |
-| Show local variables of the current frame                   | info locals         | frame variable        |
-| Show content of the local variable ${var}                   | p ${var}            | frame variable ${var} |
-| Show all global/static variables                            |   -                 | target variable       |
-| Show contents of the global variable ${var}                 | p ${var}            | target variable ${var}|
+| Show the stack backtrace of the current frame           | backtrace           | backtrace             |
+| Select the frame that calls the current frame           | up                  | up                    |
+| Select the frame that is called by the current frame    | down                | down                  |
+| Show local variables of the current frame               | info locals         | frame variable        |
+| Show content of the local variable ${var}               | p ${var}            | frame variable ${var} |
+| Show all global/static variables                        |   -                 | target variable       |
+| Show contents of the global variable ${var}             | p ${var}            | target variable ${var}|
 | List all threads                                        | info threads        | thread list           |
-| Select the thread with the number ${nr}]                        | thread ${nr}        | thread select ${nr}   |
-| Show the backtrace for all threads               | thread apply all bt | thread backtrace all  |
-| List the executable and all dependent shared libraries      | info shared         | image list            |
+| Select the thread with the number ${nr}]                | thread ${nr}        | thread select ${nr}   |
+| Show the backtrace for all threads                      | thread apply all bt | thread backtrace all  |
+| List the executable and all dependent shared libraries  | info shared         | image list            |
