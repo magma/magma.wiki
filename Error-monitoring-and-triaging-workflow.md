@@ -197,6 +197,8 @@ Alternatively, you can activate a separate source code view inside the GDB envir
 
 If you want more visual features, you can, for example, install [GDB dashboard](https://github.com/cyrus-and/gdb-dashboard). However, there are a couple of UIs available in GitHub for LLDB as well as for GDB.
 
+The table below shows suitable GDB commands and their LLDB counterparts.
+
 | Commands                                                   | GDB                 | LLDB                  |
 |----------------------------------------------------------- | ------------------- | --------------------- |
 | Show the stack backtrace of the current frame              | backtrace           | backtrace             |
