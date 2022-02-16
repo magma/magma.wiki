@@ -1,9 +1,5 @@
 This page will describe the steps and setup needed to be able to contribute code changes to any of the project repositories
 
-# Overview of Code Base
-## Repository Structure
-## Programming Languages
-
 # Development Environment
 
 Essentially there are two different Integrated Development Environments (IDEs) used within the project, [IntelliJ](https://www.jetbrains.com/de-de/idea/) and [Visual Studio Code (VSCode)](https://code.visualstudio.com/).
