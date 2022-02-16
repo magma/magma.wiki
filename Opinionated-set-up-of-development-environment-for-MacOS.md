@@ -1,3 +1,5 @@
+### :warning: The following workflow is a opinionated setup procedure for MacOS. It is advisable to look at the [Contributing Code](Contributing-Code#development-environment) section of the documentation as well as the [Prerequisits](https://docs.magmacore.org/docs/next/basics/prerequisites) and [Quick Start Guide](https://docs.magmacore.org/docs/next/basics/quick_start_guide) as well.
+
 ## Set up development environment
 
 Part of setting up the development environment involves updating your [shell rc files](https://superuser.com/questions/183870/difference-between-bashrc-and-bash-profile#183980). When we say "add to your shell rc file", if you don't know what that means, then [add it to your `~/.bash_profile`](https://joshstaiger.org/archives/2005/07/bash_profile_vs.html) (or `~/.zshrc` if you're using zsh).
