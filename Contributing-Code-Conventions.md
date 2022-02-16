@@ -376,3 +376,15 @@ The [Google Protocol Buffer style guide](https://developers.google.com/protocol-
 ### CLIs
 
 - Consolidate related functionality into a single CLI
+
+## Bazel (experimental)
+
+- Use the buildifier (`bazel run //:buildifier`) to apply auto-format to Bazel cchanges.
+- Define dependencies on the lowest level, e.g. let target `A` have a dependency on `B` and `C`. Also let `B` have a dependency on `C` then the dependency should be defined at `B`.
+- `srcs` and `deps` arguments should always be in-lined (i.e., not given as variables) so that the buildifier can sort entries correctly.
+- Use `visibility = ["//visibility:private"]` (default) to make more clear that a target is only used internally.
+
+### Python specifics
+
+- A service binary should only have the respective `main.py` as source and other needed source files wrapped in a `py_library' dependency. E.g. a target `my_service` (`py_binary`) has a dependency on `my_service_lib` (`py_library`).
+- Do not edit `requirements.txt` directly but generate it from `requirements.in`.
