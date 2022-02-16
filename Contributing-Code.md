@@ -7,6 +7,14 @@ Essentially there are two different Integrated Development Environments (IDEs) u
 - [**IntelliJ** works well with the virtual machine setup](Contributing-Code-with-IntelliJ).
 - [**VSCode** works well with the devcontainer setup](Contributing-Code-with-VSCode). You can use devcontainer locally as well as in the cloud with [Github codespaces](https://github.com/features/codespaces).
 
+# Where to start?
+
+You can use the [`good first issue` tag on our GitHub repository to search for good starter tasks](https://github.com/magma/magma/labels/good%20first%20issue). As you are working on your starter task, refer to the subsections of this page for guidance on how to author a pull request and [Contributing Conventions](Contributing-Code-Conventions) for Magma conventions. Once your pull request is approved and merged, you're now an official contributor to the Magma project!
+
+Also join our community Slack channel via the link from the [Community](https://www.magmacore.org/community/) page and say hello in `#general` channel. We can point you toward a good starter task or guide you choosing appropriate tasks given your skill set and the Magma roadmap.
+
+Next to the Github Wiki also consider the [documentation in DocuSaurus](https://docs.magmacore.org/docs/next/basics/introduction.html) as valuable information source.
+
 # Coding Guidelines
 
 As coding guidelines are quite extensive, you can find them in the separate page about [Contributing Conventions](Contributing-Code-Conventions).
@@ -50,7 +58,7 @@ For non-trivial pull-requests, codeowners will require you to include a test pla
 
 #### [Imperative mood](https://chris.beams.io/posts/git-commit/) for pull-request title and description
 
-A simple way to check this is to mentally prepend the phrase "This commit will ..." to the title and each bullet point of your description.
+A simple way to check this is to mentally prepend the phrase "This commit _will_ ..." to the title and each bullet point of your description.
 
 
 # Code Review Process
@@ -104,7 +112,7 @@ Merge blocking CI checks are listed below.
 
 The CI checks listed below do not block merging on failure.
 
-| CCheck Name                                   | Purpose                                                          | Point of Contact     | Remediation Steps |
+| Check Name                                    | Purpose                                                          | Point of Contact     | Remediation Steps |
 | --------------------------------------------- | ---------------------------------------------------------------- | -------------------- | ----------------- |
 | Shellcheck by Reviewdog                       | Annotate PRs with shell script static analysis                   | @electronjoe         | N/A
 | GCC Warnings & Errors / gen_build_container   | Passive Check generates container for GCC builds                 | @electronjoe         | N/A
