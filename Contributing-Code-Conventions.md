@@ -379,7 +379,7 @@ The [Google Protocol Buffer style guide](https://developers.google.com/protocol-
 
 ## Bazel (experimental)
 
-- Use the buildifier (`bazel run //:buildifier`) to apply auto-format to Bazel cchanges.
+- Use the buildifier (`bazel run //:buildifier`) to apply auto-format to Bazel changes.
 - Define dependencies on the lowest level, e.g. let target `A` have a dependency on `B` and `C`. Also let `B` have a dependency on `C` then the dependency should be defined at `B`.
 - `srcs` and `deps` arguments should always be in-lined (i.e., not given as variables) so that the buildifier can sort entries correctly.
 - Use `visibility = ["//visibility:private"]` (default) to make more clear that a target is only used internally.
