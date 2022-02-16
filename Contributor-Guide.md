@@ -1,5 +1,5 @@
 # Introduction
-This documentation provides insights into the Magma project to help newcomers and established contributors to understand better how the community operates and how they can participate and contribute. If you are looking for documentation about how the software works please check out the documentation [here](https://docs.magmacore.org/docs/basics/introduction.html).
+This documentation provides insights into the Magma project to help newcomers and established contributors to understand better how the community operates and how they can participate and contribute. If you are looking for documentation about how the software works please check out [the documentation pages](https://docs.magmacore.org/docs/basics/introduction.html).
 
 ## What is Magma?
 ### Software
