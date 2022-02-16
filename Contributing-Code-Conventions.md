@@ -386,5 +386,5 @@ The [Google Protocol Buffer style guide](https://developers.google.com/protocol-
 
 ### Python specifics
 
-- A service binary should only have the respective `main.py` as source and other needed source files wrapped in a `py_library' dependency. E.g. a target `my_service` (`py_binary`) has a dependency on `my_service_lib` (`py_library`).
+- A service binary should only have the respective `main.py` as source and other needed source files wrapped in a `py_library` dependency. E.g. a target `my_service` (`py_binary`) has a dependency on `my_service_lib` (`py_library`).
 - Do not edit `requirements.txt` directly but generate it from `requirements.in`.
