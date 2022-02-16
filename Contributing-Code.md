@@ -62,8 +62,10 @@ A simple way to check this is to mentally prepend the phrase "This commit _will_
 
 
 # Code Review Process
-# Testing Code Changes Locally
-# Testing Code Changes Upstream
+
+If you create a pull request (PR) against the Magma master branch, a codeowner will automatically be assigned to the PR for review. In addition for most PRs will be tested by an extensive set of CI checks (see below).
+
+Once all required CI checks passed and you have at least one approval from the respective codeowners, you can set the `ready2merge` label and a maintainer will get you changes landed.
 
 ## Continuous Integration (CI) / Continuous Deployment (CD)
 
