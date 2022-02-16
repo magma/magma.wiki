@@ -60,6 +60,8 @@ For non-trivial pull-requests, codeowners will require you to include a test pla
 
 A simple way to check this is to mentally prepend the phrase "This commit _will_ ..." to the title and each bullet point of your description.
 
+## Testing code locally
+
 
 # Code Review Process
 
