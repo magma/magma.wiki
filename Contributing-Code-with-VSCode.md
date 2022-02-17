@@ -5,7 +5,7 @@ This document walks a new developer through the process of setting up VSCode. Th
 There are two types of workspaces supported by the Magma team
 
 - Remote SSH workspace with Magma VM: A workspace for working with files in the Magma VM from your local machine. [Jump to Setup Remote SSH workspace with Magma VM](#setup-remote-ssh-workspace-with-magma-vm)
-- Devcontainer workspace: A Docker based development flow that is best suited for changes that only require unit testing. It is natively supported with GitHub Codespaces. However, it is currently only supported for AGW C/C++ code. [Setup Devcontainer workspace with GitHub Codespaces](#setup-devcontainer-workspace-with-github-codespaces)
+- Devcontainer workspace: A Docker based development flow that is best suited for changes that only require unit testing. It is natively supported with GitHub Codespaces. However, it is currently only supported for AGW C/C++ code. [Setup Devcontainer workspace with GitHub Codespaces](#using-devcontainer-with-github-codespaces)
 
 Visual Studio Code is available for downloads at [their official website](https://code.visualstudio.com).
 
