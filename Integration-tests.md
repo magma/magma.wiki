@@ -4,7 +4,7 @@ There is additional documentation about S1AP integration tests [in the docusauru
 
 ## Some classification of integration tests within Magma
 
-According to [the documentation](https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting/creating-diagrams) mermaid diagrams should render in Github. Use a [Browser plugin](https://addons.mozilla.org/en-US/firefox/addon/github-mermaid/), if they do not.
+According to [the documentation](https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting/creating-diagrams) mermaid diagrams should render in Github. Use a [Browser plugin](https://stackoverflow.com/a/69750803), if they do not.
 
 ```mermaid
 graph TB
