@@ -164,7 +164,7 @@ You can get it by following the instructions in [BreakPad](https://github.com/go
 The following command transfers the minidump file into a coredump.
 
 ```bash
-  VM:~/magma/minidump$ minidump-2-core ${IDENTIFIER}.dmp -o core.dmp
+  VM:~/magma/minidump$ ~/magma/dev_tools/minidump-2-core ${IDENTIFIER}.dmp -o core.dmp
 ```
 
 Afterwards, you can test core.dump by using `readelf`. The program is already installed in the VM. In general, it displays information about the contents of ELF format files. The generated coredump file follows this format. If the coredump file is corrupt, the execution of the following line will show warnings.
