@@ -140,8 +140,7 @@ In order to debug crash reports, we have some requirements.
 
 ### LLDB (recommended)
 
-Note: If LLDB does not exist in the Magma VM, you can use `sudo apt install lldb` to install it.
-LLDB debugging is compatible with DevContainer.
+LLDB debugging is compatible with both the Magma VM and the DevContainer.
 
 When using the LLDB debugger, you start the debugger inside the `minidump` folder with the following command line.
 
