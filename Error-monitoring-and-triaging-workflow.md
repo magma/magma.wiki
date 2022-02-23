@@ -149,7 +149,7 @@ When using the LLDB debugger, you start the debugger inside the `minidump` folde
   VM:~/magma/minidump$ lldb --core ${IDENTIFIER}.dmp ${EXECUTABLE_IDENTIFIER}.debug
 ```
 
-Inside LLDB, the `backtrace` command shows the current back trace of that thread which caused the exception. It starts on top of the stack. You can jump back in the back trace by using the `up` command one or several times until you have reached the position of interest.
+Inside LLDB, use the `thread backtrace` or the `bt` command to show the current back trace of that thread which caused the exception. It starts on top of the stack. You can jump back in the back trace by using the `up` command one or several times until you have reached the position of interest.
 If available, the corresponding part of the source code is displayed.
 The command `frame variable` lists all local variables and their current states if available. `target variable` does the same for global and static variables.
 
