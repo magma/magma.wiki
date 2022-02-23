@@ -168,9 +168,9 @@ If you see errors about clangd, try the following:
 
 ### Python code completion and navigation
 
-> Supported only in Remote SSH + Magma VM
+#### In Remote SSH + Magma VM
 
-First SSH into your VM and run `magitvate`. This will setup a virtual Python environment we will need.
+First SSH into your VM and run `magtivate`. This will setup a virtual Python environment we will need.
 
 Follow the following steps to enable code completion and navigation
 
@@ -179,6 +179,12 @@ Follow the following steps to enable code completion and navigation
 3. Run **Python: Build Workplace Symbols** via the command palette
 
 Additional features such as formatting on save is enabled for the Python source files.
+
+#### In DevContainer
+
+Python code navigation, code completion, formatting on save and other supporting features are available in the DevContainer by default. VS Code might prompt you to reload the window to activate the Pylance extension. This is necessary to enable code navigation and the like.
+
+Be aware that by default the selected Python Interpreter is the one from a virtual Python environment. Also, by default, every Terminal window that is opened while this interpreter is selected, will source the virtual environment. Of course you can deactivate the environment by running `deactivate`. Conversely, if you open a Terminal window while the virtual env interpreter is not selected, the environment won't be sourced automatically. You can acitvate it with the `magtivate` command.   
 
 ### Building and testing with Bazel
 
