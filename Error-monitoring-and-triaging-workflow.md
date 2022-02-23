@@ -195,7 +195,7 @@ The table below shows suitable GDB commands and their LLDB counterparts.
 
 | Commands                                                   | GDB                 | LLDB                  |
 |----------------------------------------------------------- | ------------------- | --------------------- |
-| Show the stack backtrace of the current frame              | backtrace           | backtrace             |
+| Show the stack backtrace of the current frame              | backtrace           | bt                    |
 | Select the frame that calls the current frame              | up                  | up                    |
 | Select the frame that is called by the current frame       | down                | down                  |
 | Show local variables of the current frame                  | info locals         | frame variable        |
