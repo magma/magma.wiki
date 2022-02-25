@@ -1,19 +1,19 @@
-This page will describe the steps and setup needed to be able to contribute code changes to any of the project repositories
+This page will describe the steps and setup needed to be able to contribute code changes to any of the project repositories.
 
 # Development Environment
 
 Essentially there are two different Integrated Development Environments (IDEs) used within the project, [IntelliJ](https://www.jetbrains.com/de-de/idea/) and [Visual Studio Code (VSCode)](https://code.visualstudio.com/).
 
 - [**IntelliJ** works well with the virtual machine setup](Contributing-Code-with-IntelliJ).
-- [**VSCode** works well with the devcontainer setup](Contributing-Code-with-VSCode). You can use devcontainer locally as well as in the cloud with [Github codespaces](https://github.com/features/codespaces).
+- [**VSCode** works well with the devcontainer setup](Contributing-Code-with-VSCode). You can use devcontainer locally as well as in the cloud with [GitHub Codespaces](https://github.com/features/codespaces).
 
 # Where to start?
 
-You can use the [`good first issue` tag on our GitHub repository to search for good starter tasks](https://github.com/magma/magma/labels/good%20first%20issue). As you are working on your starter task, refer to the subsections of this page for guidance on how to author a pull request and [Contributing Conventions](Contributing-Code-Conventions) for Magma conventions. Once your pull request is approved and merged, you're now an official contributor to the Magma project!
+You can use the [`good first issue` tag on our GitHub repository to search for good starter tasks](https://github.com/magma/magma/labels/good%20first%20issue). As you are working on your starter task, refer to the subsections of this page for guidance on how to author a pull request (PR) and [Contributing Conventions](Contributing-Code-Conventions) for Magma conventions. Once your PR is approved and merged, you're now an official contributor to the Magma project!
 
-Also join our community Slack channel via the link from the [Community](https://www.magmacore.org/community/) page and say hello in `#general` channel. We can point you toward a good starter task or guide you choosing appropriate tasks given your skill set and the Magma roadmap.
+Also join our community Slack channel via the link from the [Community](https://www.magmacore.org/community/) page and say hello in the `#general` channel. We can point you toward a good starter task or guide you choosing appropriate tasks given your skill set and the Magma roadmap.
 
-Next to the Github Wiki also consider the [documentation in DocuSaurus](https://docs.magmacore.org/docs/next/basics/introduction.html) as valuable information source.
+Next to the GitHub Wiki also consider the [documentation in DocuSaurus](https://docs.magmacore.org/docs/next/basics/introduction.html) as a valuable information source.
 
 # Coding Guidelines
 
@@ -21,13 +21,13 @@ As coding guidelines are quite extensive, you can find them in the separate page
 
 # Developing Workflow
 
-Magma follows the standard "fork and pull-request" development workflow. For more information on this workflow, consider the following resources.
+Magma follows the standard "fork and pull-request" development workflow. For more information on this workflow, consider the following resources:
 
-- [Github Documentation](https://docs.github.com/en/get-started/quickstart/contributing-to-projects)
+- [GitHub Documentation](https://docs.github.com/en/get-started/quickstart/contributing-to-projects)
 - [How To: Fork a GitHub Repository & Submit a Pull Request](https://jarv.is/notes/how-to-pull-request-fork-github/)
 - [GitHub Standard Fork & Pull Request Workflow (text only version)](https://gist.github.com/Chaser324/ce0505fbed06b947d962)
 
-Once your pull-request has been [approved and passed all CI checks](#code-review-process), use the [`ready2merge`](https://github.com/magma/magma/labels/ready2merge) label to indicate the maintainers can merge it.
+Once your PR has been [approved and passed all CI checks](#code-review-process), use the [`ready2merge`](https://github.com/magma/magma/labels/ready2merge) label to indicate the maintainers can merge it.
 
 ## Commit and pull-request guidelines
 
@@ -35,8 +35,8 @@ Once your pull-request has been [approved and passed all CI checks](#code-review
 
 #### Signed-off commits
 
-You must sign-off all commits on the originating branch for a pull-request. There is a CI check that will fail if any commit in your branch has an unsigned commit or an invalid signature.
-Git has a [build in flag for sign-off](https://git-scm.com/docs/git-commit#Documentation/git-commit.txt--s).
+You must sign-off all commits on the originating branch for a PR. There is a CI check that will fail if any commit in your branch has an unsigned commit or an invalid signature.
+Git has a [built-in flag for sign-off](https://git-scm.com/docs/git-commit#Documentation/git-commit.txt--s).
 
 #### Pull-request and commit message title and following [conventional commits](https://www.conventionalcommits.org/en/v1.0.0/#summary) format
 
@@ -45,7 +45,7 @@ Git has a [build in flag for sign-off](https://git-scm.com/docs/git-commit#Docum
 
 #### Labeled backward-breaking pull requests
 
-Backward-breaking pull-requests must use the [`breaking change` label](https://github.com/magma/magma/issues?q=label%3A%22breaking+change%22+). All breaking changes and their mitigation steps will be aggregated in the subsequent release notes. A breaking change fits one or more of the following criteria.
+Backward-breaking PRs must use the [`breaking change` label](https://github.com/magma/magma/issues?q=label%3A%22breaking+change%22+). All breaking changes and their mitigation steps will be aggregated in the subsequent release notes. A breaking change fits one or more of the following criteria:
 
 1. The change will require manual intervention on the next upgrade (e.g. a data migration script).
 2. The change will break the southbound interfaces between AGW and Orchestrator in a way that will require both components to upgrade in a coordinated way.
@@ -54,7 +54,7 @@ Backward-breaking pull-requests must use the [`breaking change` label](https://g
 
 #### Convincing test plan
 
-For non-trivial pull-requests, codeowners will require you to include a test plan detailing any manual verification steps you took.
+For non-trivial PRs, codeowners will require you to include a test plan detailing any manual verification steps you took.
 
 #### [Imperative mood](https://chris.beams.io/posts/git-commit/) for pull-request title and description
 
@@ -65,21 +65,21 @@ A simple way to check this is to mentally prepend the phrase "This commit _will_
 
 # Code Review Process
 
-If you create a pull request (PR) against the Magma master branch, a codeowner will automatically be assigned to the PR for review. In addition for most PRs will be tested by an extensive set of CI checks (see below).
+If you create a pull request against the Magma master branch, a codeowner will automatically be assigned to the PR for review. In addition for most PRs will be tested by an extensive set of CI checks (see below).
 
 Once all required CI checks passed and you have at least one approval from the respective codeowners, you can set the `ready2merge` label and a maintainer will get you changes landed.
 
 ## Continuous Integration (CI) / Continuous Deployment (CD)
 
-When a pull request (PR) is submitted to the Magma repository, a suite of Continuous Integration tests and analysis are executed. Checks marked as _required_ must pass for a PR to merge.
+When a PR is submitted to the Magma repository, a suite of CI tests and analysis are executed. Checks marked as _required_ must pass for a PR to be merged.
 
-Most of the checks are implemented as [Github Actions](https://github.com/magma/magma/actions), which need to run successfully. Anything not in Github to date, is planned to be migrated in the future.
+Most of the checks are implemented as [GitHub Actions](https://github.com/magma/magma/actions), which need to run successfully. Anything not in GitHub to date, is planned to be migrated in the future.
 
 ### Blocking checks
 
 > ToDo: If and when documentation on components is migrated, the links here need to be updated.
 > 
-> Note: No user mentions in Github wiki so far: https://github.com/isaacs/github/issues/205.
+> Note: No user mentions in GitHub wiki so far: https://github.com/isaacs/github/issues/205.
 
 Merge blocking CI checks are listed below.
 
@@ -109,7 +109,7 @@ Merge blocking CI checks are listed below.
 | cwf-operator-precommit | Run CWF deployer unit tests                   | @magma/approvers-cwf          | TODO
 | Python Format Check    | Ensure Python changes are formatted           | @themarwhal                   | [AGW formatting](https://docs.magmacore.org/docs/next/lte/dev_unit_testing#format-agw)
 | lint-clang-format      | Ensure C++/C changes are formatted            | @magma/approvers-agw          | [AGW formatting](https://docs.magmacore.org/docs/next/lte/dev_unit_testing#format-agw)
-| markdown-lint          | Ensure documentation changes are formatted    | @magma/approvers-docs         | [Docs precommit](https://docs.magmacore.org/docs/next/docs/docs_overview.md#precommit)
+| markdown-lint          | Ensure documentation changes are formatted    | @magma/approvers-docs         | [Docs precommit](https://docs.magmacore.org/docs/next/docs/docs_overview#precommit)
 | C/C++ unit tests with Bazel | Run all C/C++ tests covered with Bazel   | @magma/approvers-agw          | [AGW tests](https://docs.magmacore.org/docs/next/lte/dev_unit_testing)
 
 ### Non-blocking checks
@@ -119,12 +119,12 @@ The CI checks listed below do not block merging on failure.
 | Check Name                                    | Purpose                                                          | Point of Contact     | Remediation Steps |
 | --------------------------------------------- | ---------------------------------------------------------------- | -------------------- | ----------------- |
 | Shellcheck by Reviewdog                       | Annotate PRs with shell script static analysis                   | @electronjoe         | N/A
-| GCC Warnings & Errors / gen_build_container   | Passive Check generates container for GCC builds                 | @electronjoe         | N/A
-| GCC Warnings & Errors / build_oai             | Annotate PRs with any GCC Warnings or Errors for MME             | @electronjoe         | N/A
-| GCC Warnings & Errors / build_session_manager | Annotate PRs with any GCC Warnings or Errors for session_manager | @electronjoe         | N/A
+| GCC Warnings & Errors / gen_build_container   | Passive check generates container for GCC builds                 | @electronjoe         | N/A
+| GCC Warnings & Errors / build_oai             | Annotate PRs with any GCC warnings or errors for MME             | @electronjoe         | N/A
+| GCC Warnings & Errors / build_session_manager | Annotate PRs with any GCC warnings or errors for session_manager | @electronjoe         | N/A
 | Jenkins CWAG Libvirt                          | Run CWF integration tests                                        | @themarwhal @mattymo | TODO
 | C / C++ code coverage                         | Upload AGW C/C++ code coverage                                   | @electronjoe         | N/A
-| Jsonlint gateway.mconfig files                | syntax check for mconfig jsons                                   | @alexzurbonsen       | validate json syntax
+| Jsonlint gateway.mconfig files                | Syntax check for mconfig jsons                                   | @alexzurbonsen       | validate json syntax
 ### How to add a new CI check to Magma
 
 To add a non-blocking check,
@@ -134,5 +134,5 @@ To add a non-blocking check,
 To add a blocking check,
 
 1. [the table of blocking checks](#Blocking-checks) must be updated to include the new check with all columns filled out.
-2. File a proposal to outline the motivation and any relevant timelines and assign to a relevant codeowner or TSC ([An example propsal](https://github.com/magma/magma/issues/7774))
+2. File a proposal to outline the motivation and any relevant timelines and assign to a relevant codeowner or TSC ([An example proposal](https://github.com/magma/magma/issues/7774))
 3. Once the proposal is accepted, announce the plan in [#dev](https://magmacore.slack.com/archives/C018J8UMGMR) and coordinate with one of the [repo admins](https://github.com/orgs/magma/teams/repo-magma-admin/members) to make the switch.
