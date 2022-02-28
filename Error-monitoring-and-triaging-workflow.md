@@ -15,8 +15,6 @@ _Platform errors_ are the type of errors that have to be handled by developers. 
 
 _Application errors_ are the kind of errors that have to be resolved by Magma users, that is a failure of a working program for example due to faulty configurations. These types of errors are not unexpected and have to be fixed by the user. 
 
-
-
 ## Sentry workflow for new errors
 
 1. Trigger: New issue on Sentry (unknown issue, regression issue or unignored issue)
@@ -31,11 +29,13 @@ _Application errors_ are the kind of errors that have to be resolved by Magma us
    1. Ignore with certain condition.
 1. Closing Github issue naming the action taken. (Can be a linked PR, of course.)
 
-## Event volume
+## Event volume and Quota
 
 :warning: Event volume can vary for existing issues and affect the Sentry subscription, as it is event volume based. Thus event volume should be regularly monitored.
 
-Event volume can be assessed in the [Issue section](https://sentry.io/organizations/lf-9c/issues/) or the [Stats section](https://sentry.io/organizations/lf-9c/stats/) of Sentry.
+The **event volume** can be assessed in the [Issue section](https://sentry.io/organizations/lf-9c/issues/) or the [Stats section](https://sentry.io/organizations/lf-9c/stats/) of Sentry.
+
+The **event quota** (which is connected to the billing subscription) can be accessed in the [Billing section](https://sentry.io/settings/lf-9c/billing/overview/), but only if you have [the `owner` or `billing` role](https://sentry.io/settings/lf-9c/members/?query=role%3Abilling+role%3Aowner).
 
 ## Sentry Documentation
 
