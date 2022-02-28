@@ -102,6 +102,22 @@ This solution will require elevated rights in Sentry.
 
 :warning: This option should only be applied with care, if the [event volume](#event-volume) spikes and the Sentry quota is likely to be exceeded without immediate action.
 
+## AGWs connected to the project Sentry account
+
+| AGW name                                                   | Contact             | Comment                  |
+|----------------------------------------------------------- | ------------------- | -------------------------|
+| hil-1, hil-2, phy-u4, phy-u5, phy-u7, phy-u13              | @milapjoshi         | Hardware-in-the-loop lab |
+| TVM3-SA-regression, TVM3-SA-regression2, TVM3-SA-baseline  | ?                   |                          |
+| u-160-161-nat, u-160-161-nonnat                            | ?                   |                          |
+| agw-aws                                                    | ?                   |                          |
+| fre-agw7                                                   | ?                   |                          |
+| regressionAGW                                              | ?                   |                          |
+| agwNSA                                                     | ?                   |                          |
+| agw-dev                                                    | ?                   |                          |
+| ip-10-23-4-93                                              | ?                   |                          |
+| AGW-non-nat                                                | ?                   |                          |
+| agw-stateless                                              | ?                   |                          |
+
 ## Sentry integration with
 
 ### Slack
