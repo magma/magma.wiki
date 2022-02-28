@@ -1,6 +1,6 @@
 # Developing Magma with VSCode
 
-This document walks a new developer through the process of setting up VSCode. The primary focus of this guide is for AGW development.
+This page walks a new developer through the process of setting up VSCode. The primary focus of this guide is for AGW development.
 
 There are two types of workspaces supported by the Magma team
 
