@@ -71,9 +71,9 @@ Once all required CI checks passed and you have at least one approval from the r
 
 ## Continuous Integration (CI) / Continuous Deployment (CD)
 
-When a PR is submitted to the Magma repository, a suite of CI tests and analysis are executed. Checks marked as _required_ must pass for a PR to be merged.
+When a PR is submitted to the Magma repository, a suite of CI tests and analysis is executed. Checks marked as _required_ must pass for a PR to be merged.
 
-Most of the checks are implemented as [GitHub Actions](https://github.com/magma/magma/actions), which need to run successfully. Anything not in GitHub to date, is planned to be migrated in the future.
+Most of the checks are implemented as [GitHub Actions](https://github.com/magma/magma/actions), which need to run successfully. Anything not in GitHub to date is planned to be migrated in the future.
 
 ### Blocking checks
 
