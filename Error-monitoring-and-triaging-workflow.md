@@ -29,7 +29,7 @@ _Application errors_ are the kind of errors that have to be resolved by Magma us
    1. Ignore with certain condition.
 1. Closing Github issue naming the action taken. (Can be a linked PR, of course.)
 
-## Event volume and Quota
+## Event volume and quota
 
 :warning: Event volume can vary for existing issues and affect the Sentry subscription, as it is event volume based. Thus event volume should be regularly monitored.
 
