@@ -36,7 +36,7 @@ _Application errors_ are the kind of errors that have to be resolved by Magma us
 The **event volume** can be assessed in the [Issue section](https://sentry.io/organizations/lf-9c/issues/) or the [Stats section](https://sentry.io/organizations/lf-9c/stats/) of Sentry.
 
 The **event quota** (which is connected to the billing subscription) can be accessed in the [Billing section](https://sentry.io/settings/lf-9c/billing/overview/), but only if you have [the `owner` or `billing` role](https://sentry.io/settings/lf-9c/members/?query=role%3Abilling+role%3Aowner).
-You billing section is accessible at `https://sentry.io/settings/${YOUR_ORGANISATION}/billing/overview/`.
+Your billing section is accessible at `https://sentry.io/settings/${YOUR_ORGANISATION}/billing/overview/`.
 You can find more information on quota management in the [official Sentry documentation](https://docs.sentry.io/product/accounts/quotas/).
 
 ## Sentry Documentation
