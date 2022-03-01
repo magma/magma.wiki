@@ -9,6 +9,12 @@ There are two types of workspaces supported by the Magma team
 
 Visual Studio Code is available for downloads at [their official website](https://code.visualstudio.com).
 
+## Known issues with VScode
+
+- Heavy CPU load of process `rg`:
+  - Solution: set [`"search.followSymlinks": false`](https://github.com/microsoft/vscode/wiki/Search-Issues#slow-search-rg-running-for-a-long-time-or-consuming-lots-of-cpumemory)
+  - https://github.com/microsoft/vscode/issues/98594
+
 ## Opening up a VSCode workspace
 
 ### Setup Remote SSH workspace with Magma VM
