@@ -216,11 +216,9 @@ Refer to [Dealing with clangd extension errors](#dealing-with-clangd-extension-e
 
 #### Run unit tests with GDB
 
-> Currently only available for SessionD unit tests under `lte/gateway/c/session_manager/tests`, but it is easy to add configurations to enable it for any `cc_test`. Run `bazel query 'kind(cc_test,//...)'` in the terminal to get the full list of available targets. Modify `.vscode/tasks.json` and `.vscode/launch.json` to enable GDB debugging for other targets.
-
 First, build the test target that you wish to test. You can do this in the terminal by running Bazel directly, or through the codelens UI in the corresponding `BUILD.bazel` file.
 
-Run **Command+Shift+D** to open the debug tab. In the drop down menu at the top of the tab, select **(Remote SSH) Run SessionD test with GDB** and press the gree arrow. This will open up a new drop down menu with all SessionD unit test targets. Once a test is selected, VSCode will launch the test with GDB.
+Run **Command+Shift+D** to open the debug tab. In the drop down menu at the top of the tab, select **(Remote SSH) Run C/C++ test with GDB** and press the gree arrow. This will open up a new drop down menu with all `cc_test`###  targets. Once a test is selected, VSCode will launch the test with GDB.
 
 The test output will be printed out in the terminal tab, and the debug console tab will contain a GDB interface.
 
