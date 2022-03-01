@@ -218,11 +218,11 @@ Refer to [Dealing with clangd extension errors](#dealing-with-clangd-extension-e
 
 First, build the test target that you wish to test. You can do this in the terminal by running Bazel directly, or through the codelens UI in the corresponding `BUILD.bazel` file.
 
-Run **Command+Shift+D** to open the debug tab. In the drop down menu at the top of the tab, select **(Remote SSH) Run C/C++ test with GDB** and press the gree arrow. This will open up a new drop down menu with all `cc_test`###  targets. Once a test is selected, VSCode will launch the test with GDB.
+Run **Command+Shift+D** to open the debug tab. In the drop down menu at the top of the tab, select **(Remote SSH) Run C/C++ test with GDB** and press the gree arrow. This will open up a new drop down menu with all `cc_test` targets. Once a test is selected, VSCode will launch the test with GDB.
 
 The test output will be printed out in the terminal tab, and the debug console tab will contain a GDB interface.
 
-![SessionD Start Debug](assets/Contributing-Code-with-VSCode/sessiond-start-debug.png)
+![gdb-launch-select-test](https://user-images.githubusercontent.com/37634144/156178846-4a9ced99-72b4-49be-8880-09485795fd13.gif)
 
 Once the task is launched, the test will start execution immeditately. It is recommended to add a breakpoint before triggering the debugger to halt the execution.
 
