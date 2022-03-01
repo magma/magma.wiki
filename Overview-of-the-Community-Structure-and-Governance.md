@@ -64,9 +64,11 @@ Please note that this set of qualities is not an exact requirement -- if you're 
 | lionelgo         | lionel.gauthier@eurecom.fr             | Lionel Gauthier(Eurecom) |
 | mattymo          | matt@freedomfi.com                     | Matthew Mosesohn         |
 | markjen          | markjen@fb.com                         | Mark Jen                 |
+| nstng            | nils.semmelrock@tngtech.com            | Nils Semmelrock          |
 | pshelar          | pbshelar@fb.com                        | pravin                   |
 | quentinDERORY    | derory.quentin@gmail.com               | Quentin Derory           |
 | rdefosse         | raphael.defosseux@openairinterface.org | Raphael Defosseux(OSA)   |
+| sebathomas       | sebastian.thomas@tngtech.com           | Sebastian Thomas         |
 | ssanadhya        | ssanadhya@fb.com                       | Shruti                   |
 | themarwhal       | marwhal@fb.com                         | Marie Bremner            |
 | tmdzk            | timdzik@fb.com                         | Tim                      |
