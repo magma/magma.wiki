@@ -40,6 +40,12 @@ The **event quota** (which is connected to the billing subscription) can be acce
 Your billing section is accessible at `https://sentry.io/settings/${YOUR_ORGANISATION}/billing/overview/`.
 You can find more information on quota management in the [official Sentry documentation](https://docs.sentry.io/product/accounts/quotas/).
 
+### Rate Limiting
+
+There is documentation in the [official Sentry documentation regarding quota management](https://docs.sentry.io/product/accounts/quotas/). One specific action to be taken is [rate limiting](https://docs.sentry.io/product/accounts/quotas/manage-event-stream-guide/#6-rate-limiting). Rate limits are project specific and have to be configured for every client key (DSN). Your client keys are accessible at `https://sentry.io/settings/${YOUR_ORGANISATION}/projects/${YOUR_PROJECT}/keys/` expanding the a specific key with the "Configure" button.
+
+For Magma we recommend a rate limit of 100/minute as [should be configured for the Magma Python project](https://sentry.io/settings/lf-9c/projects/lab-agws-python/keys/c17c4896434c4c0795efb52bab6b0cda/).
+
 ## Sentry Documentation
 
 Sentry has a good documentation. You are encouraged to use it. Amongst other it tells you about
