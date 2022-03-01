@@ -107,7 +107,7 @@ This solution will require elevated rights in Sentry.
 | AGW name                                                   | Contact             | Comment                  |
 |----------------------------------------------------------- | ------------------- | -------------------------|
 | hil-1, hil-2, phy-u4, phy-u5, phy-u7, phy-u13              | @milapjoshi         | Hardware-in-the-loop lab |
-| TVM3-SA-regression, TVM3-SA-regression2, TVM3-SA-baseline  | ?                   |                          |
+| TVM3-SA-regression, TVM3-SA-regression2, TVM3-SA-baseline  | @vaishaliCI         |                          |
 | u-160-161-nat, u-160-161-nonnat                            | ?                   |                          |
 | agw-aws                                                    | ?                   |                          |
 | fre-agw7                                                   | ?                   |                          |
