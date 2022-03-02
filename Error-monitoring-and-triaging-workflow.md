@@ -125,6 +125,29 @@ This solution will require elevated rights in Sentry.
 | AGW-non-nat                                                | ?                   |                          |
 | agw-stateless                                              | ?                   |                          |
 
+## Inbound filters on Sentry
+
+For each Sentry project inbound filters can be configured, to exclude events witch matching error messages. The filtered out events do not count into the quota. The 'Stats' section provides statistics on the amount of events that are excluded on server side by these filters.
+
+The filters of the Python project can be configured [here](https://sentry.io/settings/lf-9c/projects/lab-agws-python/filters/data-filters/). For the Native project currently no inbound filters are currently configured. Filters can be configured by accounts with 'Manager' permissions or more.
+
+All applied filters are documented in the table below. If you add or remove a filter, please also update the table accordingly.
+
+|pattern                                     |reason for exclusion         |date added      |
+|--------------------------------------------|-----------------------------|----------------|
+|\*GetServiceInfo\*                          |frequent connection error, excluded in 1.7| |
+|\*GetOperationalStates\*                    |frequent connection error, excluded in 1.7| |
+|\*ConnectionError\*                         |frequent connection error, excluded in 1.7| |
+|\*Checkin Error\*                           |frequent connection error, excluded in 1.7| |
+|\*GetChallenge error!\*                     |frequent connection error, excluded in 1.7| |
+|\*Connection to FluentBit\*                 |frequent connection error, excluded in 1.7| |
+|\*\\[SyncRPC\\]\*                           |frequent connection error, excluded in 1.7| |
+|\*Metrics upload error\*                    |frequent connection error, excluded in 1.7| |
+|\*Streaming from the cloud failed!\*        |frequent connection error, excluded in 1.7| |
+|\*Fetch subscribers error!\*                |frequent connection error, excluded in 1.7| |
+|\*GRPC call failed for state replication\*  |frequent connection error, excluded in 1.7| |
+|\*database or disk is full\*                |high volume error message from TVM3-SA-baseline agw |2022-02-28|
+
 ## Sentry integration with
 
 ### Slack
