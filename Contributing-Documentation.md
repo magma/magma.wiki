@@ -1,4 +1,4 @@
-This page will describe how to contribute changes to the Magma documentation including the contributor guide.
+This page describes how to contribute changes to the Magma documentation including the Contributor Guide.
 
 # Overview of Documentation Structure and Sources
 
