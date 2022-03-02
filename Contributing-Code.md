@@ -1,4 +1,4 @@
-This page will describe the steps and setup needed to be able to contribute code changes to any of the project repositories.
+This page describes the steps and setup needed to be able to contribute code changes to any of the project repositories.
 
 # Development Environment
 
