@@ -6,13 +6,15 @@ The release notes and name can be found on the [Github Releases page](https://gi
 
 # Release Process
 
-The Magma release process is community driven and based on the needs of contributors. Community members are encouraged to create a release channel for each upcoming release where the community can align on what features to be worked on for the upcoming version. Prior to a release candidate being cut, the community must first ensure that master is healthy. From there a candidate release will go through three main phases:
+The Magma release process is community driven and based on the needs of contributors. Community members are encouraged to create a release channel for each upcoming release where the community can align on what features to be worked on for the upcoming version. Each release should be led by one organization, ideally the group that has the largest code contribution for the upcoming release. The organization will be responsible for planning the features for the release, the timelines, and communication structure to the broader Magma community. Prior to a release candidate being cut, the community must first ensure that master is healthy. From there no additional code will be added and the candidate release will go through three main phases:
 
 * Development - code creation, pull requests, CI checks, etc.
 * Validation - system integration testing, performance testing, stability testing, etc.
 * Release - the release is tagged, build created, communication to community, etc. 
 
 If the candidate passes all of the steps above then it will be an official release. If issues are identified as part of this process then they will be fixed on master in order to restore it to a healthy status. One that is complete, a new release candidate can be cut. 
+
+Releases should be conducted on a quarterly or shorter basis in order to minimize the amount of testing effort required. Minor releases can be conducted over a period of weeks. 
 
 # Planning Documents
 
