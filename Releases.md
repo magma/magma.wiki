@@ -13,3 +13,14 @@ The Magma release process is community driven and based on the needs of contribu
 * Release - the release is tagged, build created, communication to community, etc. 
 
 If the candidate passes all of the steps above then it will be an official release. If issues are identified as part of this process then they will be fixed on master in order to restore it to a healthy status. One that is complete, a new release candidate can be cut. 
+
+# Planning Documents
+
+1. [Release Planning Template](https://docs.google.com/spreadsheets/d/1VAIz6J2KV8jozdikNsDcIwueWqRZvtaTynAECN3y2qw/edit?usp=sharing)
+* Used to aggregate features under development across the Magma community and to align on the subset of features that will be included in the subsequent release. Additionally, the timeline tab can be used to share with the broader community the important milestone dates around cutting the release candidate and the conclusion of testing.
+
+2. [Release Tracker](https://docs.google.com/spreadsheets/d/12_61HmMc2Yy6YYroYQyS_ac6oNJpwG1sMMZwmSOAlNk/edit?usp=sharing)
+* Used to track the status for the set of features selected for the release. This provides project management functionality and visibility to the Magma community to track deliverables and understand the status of the release. Additionally, issues can be tracked separately in the second tab. This document can be reviewed by the community during the weekly release meeting. 
+
+3. [Release Reports](https://github.com/magma/magma/releases)
+* Used to share with the Magma community the features and changes made for the release. This report includes test reports, install scripts/logs, critical bug fixes, and key features/improvement descriptions. 
