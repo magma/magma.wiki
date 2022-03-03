@@ -2,7 +2,11 @@ This page describes how to contribute changes to the Magma documentation includi
 
 # Overview of Documentation Structure and Sources
 
-The Magma documentation website is generated through the [Docusaurus](https://docusaurus.io/) tool and is hosted under the Linux Foundation's Magma [page](https://www.magmacore.org/). Changes to the documentation made within the Magma Github repository will be reflected on within the Magma documentation [website](https://docs.magmacore.org/docs/basics/introduction.html). 
+The Magma documentation website is generated through the [Docusaurus](https://docusaurus.io/) tool and is hosted under the Linux Foundation's Magma [page](https://www.magmacore.org/). Changes to the documentation made within the Magma Github repository will be reflected on within the Magma documentation [website](https://docs.magmacore.org/docs/basics/introduction.html).
+
+Magma's documentation is versioned based on releases which results in a new version of the documentation for every major or minor release. The organization that is responsible for leading the release process will also be responsible to ensure that all relevant documentation is added to `master` prior to the release being cut. 
+
+# Documentation Structure
 
 In order to modify or add new documentation, users will need to navigate to the proper location within the Github. For edits to any versioned documents, users should navigate to the `magma/docs/docusaurus/versioned_docs/` parent directory and select the appropriate subfolder or file. For edits to master, users should navigate to the `magma/docs/readmes/` directory.
 
