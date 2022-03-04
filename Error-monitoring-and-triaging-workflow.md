@@ -124,6 +124,7 @@ This solution will require elevated rights in Sentry.
 | ip-10-23-4-93                                              | ?                   |                          |
 | AGW-non-nat                                                | ?                   |                          |
 | agw-stateless                                              | ?                   |                          |
+| agw-stateful                                               | ?                   |                          |
 
 ## Inbound filters on Sentry
 
