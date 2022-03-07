@@ -150,7 +150,6 @@ All applied filters are documented in the table below. If you add or remove a fi
 |\*Fetch subscribers error!\*                |frequent connection error, excluded via opt-out in 1.7          |                |
 |\*GRPC call failed for state replication\*  |frequent connection error, excluded via opt-out in 1.7          |                |
 |\*database or disk is full\*                |high volume error message from TVM3-SA-baseline agw             | 2022-02-28     |
-|\*0f03b6b9-e17e-4c95-8429-6b65453ef824\*    |high volume error message from agw-stateful agw                 | 2022-03-04     |
 
 ## Sentry integration with
 
