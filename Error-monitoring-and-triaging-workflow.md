@@ -167,7 +167,7 @@ More information is given in the [mindump documentation provided by Sentry](http
 
 ### Correct linking with Bazel 
 
-While minidumps are uploaded automatically, debug information files generated with `objcopy` must be uploaded manually via `sentry-cli` beforehand. When using Bazel for the build process, `gold` is set as linker by default which leads to missing `unwind` information and may reduce the quality of the extractable stacktrace. Switching to `lld` as a linker solves the issue and additionally provides the opportunity to combine `unwind` and `symbol` information in one executable when using the `objcopy` command. Since both information are combined in one file, the debugger can benefit from it in a later step.
+While minidumps are uploaded automatically, debug information files generated with `objcopy` must be uploaded manually via `sentry-cli` beforehand. When using Bazel for the build process, `gold` is set as linker by default which may lead to missing `unwind` information and may reduce the quality of the extractable stacktrace. Switching to `lld` as a linker solves the issue and additionally provides the opportunity to combine `unwind` and `symbol` information in one executable when using the `objcopy` command. Since both information are combined in one file, the debugger can benefit from it in a later step.
 
 ### Debug crash reports
 
