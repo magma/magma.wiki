@@ -161,6 +161,20 @@ Assigning, resolving and ignoring Sentry issues can be done in the Slack channel
 
 ## Debugging C/C++ with Sentry
 
+If you want to use log file for debugging, the Sentry SDK supports log file upload. The Swagger UI integrates configuration options for activating and deactivating file upload. There are two configuration options for sending log files to Sentry after a C++ service crash occurs.  The first option is `upload_mme_log`. In the case it is set to `true` like the following example, the MME service log file located in `/var/log/mme.log` will be submitted within the crash report.
+
+```json
+"upload_mme_log": true
+```
+
+The second option `number_of_lines_in_log` supports the transmission of the journal syslog file `/var/log/syslog`. It selects the last `n` entries in the file and sends them to Sentry attached to the crash report. The sent file considers log entries of all services marked with `magma@` and additionally of the service `sctpd`. In the subsequent example, `n` is 1000. If `n` is set to 0, `number_of_lines_in_log` is disabled, and no log history will be sent.
+
+```json
+"number_of_lines_in_log": 1000 
+```
+
+If the options are activated, log files are aviable on [sentry.io](https://sentry.io/organizations/lf-9c/projects/) in the corresponding project.
+
 The Sentry SDK for C++ contains BreakPad, which is able to capture information when a process crashes and generate minidumps. Subsequently, Sentry SDK uploads it to the URL specified in the sentry configuration. Minidumps are small memory dumps that typically include the runtime stack of all active threads when a crash occurs as well as relevant meta-information about the application.
 
 More information is given in the [mindump documentation provided by Sentry](https://docs.sentry.io/platforms/native/guides/minidumps/).
