@@ -125,6 +125,8 @@ This solution will require elevated rights in Sentry.
 | AGW-non-nat                                                | ?                   |                          |
 | agw-stateless                                              | ?                   |                          |
 | agw-stateful                                               | ?                   |                          |
+| agw-mvp-stateles                                           | ?                   |                          |
+
 
 ## Inbound filters on Sentry
 
