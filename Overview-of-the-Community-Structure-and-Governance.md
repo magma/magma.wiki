@@ -52,7 +52,12 @@ Please note that this set of qualities is not an exact requirement -- if you're 
 
 All codeowner votes take place in the private Slack channel #governance-codeowners-private . Each vote will need at least half (rounded up) the number of existing maintainers to go through. The number of existing maintainers corresponds to the number of members in [repo-magma-maintain](https://github.com/orgs/magma/teams/repo-magma-maintain/discussions). 
 
-To kick off a vote, go to #governance-codeowners-private and type `/decide` and press enter. The vote title should be of the form "Add <Slack handle> (GH: @<Github handle>) to approvers-<team to be added>". The summary should include the nomination blurb presented by an existing codeowner or the nominee in #governance-codeowners. There should be 3 options: 'Yes', 'Abstain', and 'No'. Set "Close voting in…" to 1 week and "Minimum approval" to the number of maintainers divided by 2.
+To kick off a vote, go to #governance-codeowners-private and type `/decide` and press enter. The following fields should be filled out.
+* "Title/question": This should be of the form "Add <Slack handle> (GH: @<Github handle>) to approvers-<team to be added>". 
+* "Description": This should include the nomination blurb presented by an existing codeowner or the nominee in #governance-codeowners. 
+* "Option": There should be 3 options: 'Yes', 'Abstain', and 'No'. 
+* "Close voting in…": Set this to 1 week
+* "Minimum approval": Set to the number of maintainers divided by 2.
 
 #### Codowners
 
