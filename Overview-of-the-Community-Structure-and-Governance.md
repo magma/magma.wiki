@@ -59,6 +59,8 @@ To kick off a vote, go to #governance-codeowners-private and type `/decide` and 
 * "Close voting in…": Set this to 1 week
 * "Minimum approval": Set to the number of maintainers divided by 2.
 
+**IMPORTANT** If the vote goes through, make sure to update [repo-magma-maintain](https://github.com/orgs/magma/teams/repo-magma-maintain/discussions)
+
 #### Codowners
 
 | GitHub           | Email                                  | Slack (displayname)      |
