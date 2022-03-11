@@ -46,6 +46,14 @@ In order to receive a nomination, the project requests the following qualities i
 
 Please note that this set of qualities is not an exact requirement -- if you're interested in supporting the project as a codeowner, please reach out! We'd love to work with you, and work on a path toward you becoming a Magma codeowner.
 
+
+#### Kick off a Codeowner vote
+> This item is for Magma maintainers only
+
+All codeowner votes take place in the private Slack channel #governance-codeowners-private . Each vote will need at least half (rounded up) the number of existing maintainers to go through. The number of existing maintainers corresponds to the number of members in [repo-magma-maintain](https://github.com/orgs/magma/teams/repo-magma-maintain/discussions). 
+
+To kick off a vote, go to #governance-codeowners-private and type `/decide` and press enter. The vote title should be of the form "Add <Slack handle> (GH: @<Github handle>) to approvers-<team to be added>". The summary should include the nomination blurb presented by an existing codeowner or the nominee in #governance-codeowners. There should be 3 options: 'Yes', 'Abstain', and 'No'. Set "Close voting in…" to 1 week and "Minimum approval" to the number of maintainers divided by 2.
+
 #### Codowners
 
 | GitHub           | Email                                  | Slack (displayname)      |
