@@ -2,13 +2,13 @@ This page (a work in progress) will describe the communication tools and process
 
 # Communications Channels
 
-## Magma Meetings (Open to All)
+## Magma Meetings
 
 Magma meetings are listed in our [Calendar](https://calendar.google.com/calendar/embed?src=c_gbiu1t7a67ika1th2smldeh19s%40group.calendar.google.com).  Everybody is welcome to drop in to each of these meetings and get a feel for the topics of discussion - or to pose their own questions.  Most meetings have meeting notes linked in the calendar information - in which you can add your own agenda items should you like to add topics to the meeting discussion.
 
 ## Magma Technical Steering Committee (TSC)
 
-This is one of the regular meetings, which we call out here as it has a special role in various procedural operations of the Magma foundation.  The Magma TSC is described [elsewhere](https://www.magmacore.org/committee/tsc/) and defined in the [Magma Core Foundation (MCF) Governance](https://www.magmacore.org/community#governance).  You might attend the TSC in order to:
+This is one of the regular meetings, which we call out here as it has a special role in various procedural operations of the Magma foundation.  The Magma TSC, as one of the governance bodies of the project, is described [elsewhere](https://www.magmacore.org/committee/tsc/) and defined in the [Magma Core Foundation (MCF) Governance](https://www.magmacore.org/community#governance).  You might attend the TSC meetings in order to:
 
 - Reach out for help or attention on your outstanding Magma Proposal
 - Ask questions or raise concerns generally
@@ -24,7 +24,7 @@ To create a Magma Slack account see the [Accounts](../Accounts-Setup) sub-sectio
 - Communications with [CODEOWNERS](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-code-owners) (#governance-codeowners channel)
 - Communications with the Technical Steering Committee (TSC) (#governance-tsc channel)
 
-Because Slack is not very durable or searchable - slack is not the preferred mechanism for certain types of communications.  After perhaps brief discussion in slack, the following types of communications should probably move off-slack:
+Because Slack is not very durable or searchable - Slack is not the preferred mechanism for certain types of communications.  After perhaps brief discussion in Slack, the following types of communications should probably move off of Slack:
 
 - Detailed bug discussion should be in [GH Issues](#github-issues) or [GH Discussions](#github-discussions)
 - Proposals and design doc work should follow the [Proposal Process](../Adding-and-Tracking-Proposals)
