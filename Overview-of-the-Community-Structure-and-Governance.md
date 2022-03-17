@@ -4,11 +4,11 @@
 
 ### Magma technical leads
 
-Magma technical leads are an informal subset of the Magma maintainers, organized to provide an entry point for each top-level component during public development.
+Magma technical leads are an informal subset of the Magma maintainers, organized to provide an entry point for each top-level component during the development process.
 
 The [list of current Magma maintainers is available on Github](https://github.com/orgs/magma/teams/repo-magma-maintain/members).
 
-#### Component Technical Leads
+#### Component technical leads
 
 | Component                          | GitHub     | Email             | Slack (displayname) |
 |------------------------------------|------------|-------------------|---------------------|
@@ -26,18 +26,18 @@ Magma codeowners support a particular part of the project, as well as the Magma 
 Code ownership is maintained within the [CODEOWNERS file](https://github.com/magma/magma/blob/master/CODEOWNERS).
 The [list of current `approvers-*` teams and their members is also available on Github](https://github.com/orgs/magma/teams/?query=approvers).
 
-#### Becoming a code owner
+#### Becoming a codeowner
 
 To become a codeowner, send a message in the `#governance-codeowners` channel saying "I'd like to be considered as a Magma codeowner for component XXX".
 
-From there, an existing codeowner will shepherd the request. This will proceed through the following steps.
+From there, an existing codeowner will shepherd the request. This will proceed through the following steps:
 
 - An existing codeowner will need to initiate your nomination.
 - Your nomination will be voted on, and needs to receive a majority vote from the current codeowners.
 
-#### Desired qualities of a code owner
+#### Desired qualities of a codeowner
 
-In order to receive a nomination, the project requests the following qualities in relation to the Magma project, with example ways to fulfill them.
+In order to receive a nomination, the project requests the following qualities in relation to the Magma project, with example ways to fulfill them:
 
 - Solid contributions history (example: 7+ PRs merged)
 - Solid code review history (example: 10+ code reviews)
@@ -54,7 +54,7 @@ All codeowner votes take place in the private Slack channel #governance-codeowne
 
 To kick off a vote, go to #governance-codeowners-private and type `/decide` and press enter. The following fields should be filled out.
 * "Title/question": This should be of the form "Add <Slack handle> (GH: @<Github handle>) to approvers-<team to be added>". 
-* "Description": This should include the nomination blurb presented by an existing codeowner or the nominee in #governance-codeowners. The lurb should include links to indicate contribution history. Additionally, it is often useful to indicate whether the nominee is already a Magma maintainer or not.
+* "Description": This should include the nomination blurb presented by an existing codeowner or the nominee in #governance-codeowners. The blurb should include links to indicate contribution history. Additionally, it is often useful to indicate whether the nominee is already a Magma maintainer or not.
 * "Option": There should be 3 options: 'Yes', 'Abstain', and 'No'. 
 * "Close voting in…": Set this to 1 week
 * "Minimum approval": Set to the number of maintainers divided by 2.
