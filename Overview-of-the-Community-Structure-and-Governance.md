@@ -10,14 +10,14 @@ The [list of current Magma maintainers is available on Github](https://github.co
 
 #### Component technical leads
 
-| Component                          | GitHub     | Email             | Slack (displayname) |
-|------------------------------------|------------|-------------------|---------------------|
-| AGW (3GPP)                         | ulaskozat  | kozat@fb.com      | Ulas Kozat          |
-| Datapath                           | pshelar    | pbshelar@fb.com   | pravin              |
-| FeG (federation, core integration) | uri200     | obatalla@fb.com   | Oriol Batalla       |
-| Orc8r                              | hcgatewood | hcgatewood@fb.com | Hunter Gatewood     |
-| NMS                                | andreilee  | andreilee@fb.com  | Andrei Lee          |
-| CI                                 | tmdzk      | timdzik@fb.com    | Tim                 |
+| Component                          | GitHub     | Email              | Slack (displayname) |
+|------------------------------------|------------|--------------------|---------------------|
+| AGW (3GPP)                         | ulaskozat  | kozat@fb.com       | Ulas Kozat          |
+| Datapath                           | pshelar    | pbshelar@fb.com    | pravin              |
+| FeG (federation, core integration) | uri200     | obatalla@fb.com    | Oriol Batalla       |
+| Orc8r                              | hcgatewood | hcgatewood@fb.com  | Hunter Gatewood     |
+| NMS                                | andreilee  | andreilee@fb.com   | Andrei Lee          |
+| CI                                 | tmdzk      | timdzik@fb.com     | Tim                 |
 
 ### Magma codeowners and approvers
 
@@ -89,6 +89,7 @@ To kick off a vote, go to #governance-codeowners-private and type `/decide` and 
 | tmdzk            | timdzik@fb.com                         | Tim                      |
 | ulaskozat        | kozat@fb.com                           | Ulas Kozat               |
 | uri200           | obatalla@fb.com                        | Oriol Batalla            |
+| xbend            | artur.debski@freedomfi.com             | Artur Dębski             |
 
 # Governance bodies and leadership roles
 
