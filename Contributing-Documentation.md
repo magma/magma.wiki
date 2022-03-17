@@ -4,13 +4,13 @@ This page describes how to contribute changes to the Magma documentation includi
 
 The Magma documentation website is generated through the [Docusaurus](https://docusaurus.io/) tool and is hosted under the Linux Foundation's Magma [page](https://www.magmacore.org/). Changes to the documentation made within the Magma Github repository will be reflected on within the Magma documentation [website](https://docs.magmacore.org/docs/basics/introduction.html).
 
-Magma's documentation is versioned based on releases which results in a new version of the documentation for every major or minor release. The organization that is responsible for leading the release process will also be responsible to ensure that all relevant documentation is added to `master` prior to the release being cut. 
+Magma's documentation is versioned based on releases which results in a new version of the documentation for every major or minor release. The group that is responsible for leading the release process will also be responsible to ensure that all relevant documentation is added to `master` prior to the release being cut. 
 
 # Documentation Structure
 
-In order to modify or add new documentation, users will need to navigate to the proper location within the Github. For edits to any versioned documents, users should navigate to the `magma/docs/docusaurus/versioned_docs/` parent directory and select the appropriate subfolder or file. For edits to master, users should navigate to the `magma/docs/readmes/` directory.
+In order to modify or add new documentation, users will need to navigate to the proper location within the `docs` Github repo. For edits to any versioned documents, users should navigate to the `magma/docs/docusaurus/versioned_docs/` parent directory and select the appropriate subfolder or file. For edits to master, users should navigate to the `magma/docs/readmes/` directory.
 
-Finally, for any general changes such as updates to the sidebars, packages, or Docker components, users should utilize the `magma/docs/docusaurus/` folder. The `sidebars.json` and `siteConfig.js` are the main entry points for updating the look and feel of documentation site. The former determines which README docs are displayed, and the latter sets site-wide config values.
+Finally, for any general changes such as updates to the sidebars, packages, or Docker components, users should utilize the `magma/docs/docusaurus/` folder. The `sidebars.json` and `siteConfig.js` are the main entry points for updating the look and feel of the documentation site. The former determines which README docs are displayed, and the latter sets site-wide config values.
 
 # Styling and Writing Conventions
 
