@@ -9,7 +9,7 @@ Essentially there are two different Integrated Development Environments (IDEs) u
 
 # Where to start?
 
-You can use the [`good first issue` tag on our GitHub repository to search for good starter tasks](https://github.com/magma/magma/labels/good%20first%20issue). As you are working on your starter task, refer to the subsections of this page for guidance on how to author a pull request (PR) and [Contributing Conventions](Contributing-Code-Conventions) for Magma conventions. Once your PR is approved and merged, you're now an official contributor to the Magma project!
+You can use the [`good first issue` tag on our GitHub repository to search for good starter tasks](https://github.com/magma/magma/labels/good%20first%20issue). As you are working on your starter task, refer to the subsections of this page for guidance on how to author a pull request (PR) and [Code Contributing Conventions](Contributing-Code-Conventions) for code conventions in Magma. Once your PR is approved and merged, you're now an official contributor to the Magma project!
 
 Also join our community Slack channel via the link from the [Community](https://www.magmacore.org/community/) page and say hello in the `#general` channel. We can point you toward a good starter task or guide you choosing appropriate tasks given your skill set and the Magma roadmap.
 
