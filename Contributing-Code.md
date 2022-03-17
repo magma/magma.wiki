@@ -17,7 +17,7 @@ Next to the GitHub Wiki also consider the [documentation in DocuSaurus](https://
 
 # Coding Guidelines
 
-As coding guidelines are quite extensive, you can find them in the separate page about [Contributing Conventions](Contributing-Code-Conventions).
+As coding guidelines are quite extensive, you can find them in the separate page about [Code Contributing Conventions](Contributing-Code-Conventions).
 
 # Developing Workflow
 
