@@ -38,7 +38,7 @@ Once your PR has been [approved and passed all CI checks](#code-review-process),
 You must sign-off all commits on the originating branch for a PR. There is a CI check that will fail if any commit in your branch has an unsigned commit or an invalid signature.
 Git has a [built-in flag for sign-off](https://git-scm.com/docs/git-commit#Documentation/git-commit.txt--s).
 
-#### Pull-request and commit message title and following [conventional commits](https://www.conventionalcommits.org/en/v1.0.0/#summary) format
+#### Pull-request and commit message title are following [conventional commits](https://www.conventionalcommits.org/en/v1.0.0/#summary) format
 
 - Supported scopes and types can be found in the [CI check definition](https://github.com/magma/magma/blob/master/.github/workflows/semantic-pr.yml). The list is based on [the original one from the Conventional Commits project](https://github.com/commitizen/conventional-commit-types/blob/v3.0.0/index.json).
 - In short, the format is `type(scope): Title`, e.g. `fix(agw): Fix pyroute2 dependency`.
@@ -50,7 +50,7 @@ Backward-breaking PRs must use the [`breaking change` label](https://github.com/
 1. The change will require manual intervention on the next upgrade (e.g. a data migration script).
 2. The change will break the southbound interfaces between AGW and Orchestrator in a way that will require both components to upgrade in a coordinated way.
 
-### Desired
+### Further Guidelines
 
 #### Convincing test plan
 
