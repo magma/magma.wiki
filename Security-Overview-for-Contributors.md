@@ -1,4 +1,4 @@
-This document is work in progress towards a future article in [the Contributor Guide](https://github.com/magma/magma/wiki/Contributor-Guide).
+This document is work in progress towards a future article in [the Contributor Guide](https://github.com/magma/magma/wiki/Contributor-Guide). Models for this include [Adding and Tracking Proposals](https://github.com/magma/magma/wiki/Adding-and-Tracking-Proposals) and [Contributing Documentation](https://github.com/magma/magma/wiki/Contributing-Documentation).
 
 # Program management
 
