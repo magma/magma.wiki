@@ -89,6 +89,7 @@ To kick off a vote, go to #governance-codeowners-private and type `/decide` and 
 | tmdzk            | timdzik@fb.com                         | Tim                      |
 | ulaskozat        | kozat@fb.com                           | Ulas Kozat               |
 | uri200           | obatalla@fb.com                        | Oriol Batalla            |
+| VinashakAnkitAman| ankit.aman@radisys.com                 | ANKIT KUMAR AMAN         |
 | xbend            | artur.debski@freedomfi.com             | Artur Dębski             |
 
 # Governance bodies and leadership roles
