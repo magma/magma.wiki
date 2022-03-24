@@ -83,6 +83,7 @@ To kick off a vote, go to #governance-codeowners-private and type `/decide` and 
 | pshelar          | pbshelar@fb.com                        | pravin                   |
 | quentinDERORY    | derory.quentin@gmail.com               | Quentin Derory           |
 | rdefosse         | raphael.defosseux@openairinterface.org | Raphael Defosseux(OSA)   |
+| rsarwad          | rsarwad@radisys.com                    | Rashmi                   |
 | sebathomas       | sebastian.thomas@tngtech.com           | Sebastian Thomas         |
 | ssanadhya        | ssanadhya@fb.com                       | Shruti                   |
 | themarwhal       | marwhal@fb.com                         | Marie Bremner            |
