@@ -4,9 +4,12 @@ If you need to report a weakness and are not a Magma contributor, use the method
 
 If you are a potential contributor but don't yet have an established reputation around the project, first make yourself useful in other ways, like [good first issues](https://github.com/magma/magma/issues?q=is%3Aopen+is%3Aissue+label%3A%22good+first+issue%22) or [good intern projects](https://github.com/magma/magma/issues?q=is%3Aopen+is%3Aissue+label%3A%22good+intern+project%22). 
 
-If you need to contribute to security, first make sure that you have access to the security repo and Slack channel. Note that you have to have an established reputation to be granted access.
+If you are ready to contribute to security, start by getting access to the security repo and Slack channel. 
 
-To request access, try the TSC Slack channel, email to security@magmacore.org or [Lucas Gonze on GitHub](https://github.com/lucasgonze/).
+* Security repo: [https://github.com/magma/security/](https://github.com/magma/security/)
+* Slack channel: [https://magmacore.slack.com/archives/C03477H8FK4](https://magmacore.slack.com/archives/C03477H8FK4)
+
+To request access, ask around on Slack, post an issue in the regular repo, ping [Lucas Gonze on GitHub](https://github.com/lucasgonze/), or email security@magmacore.org.
 
 # Program management
 
