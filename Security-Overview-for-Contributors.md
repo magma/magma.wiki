@@ -1,6 +1,8 @@
-If you need to report a weakness and are not a member of the security team, use the method documented in [the Security tab](https://github.com/magma/magma/security)). 
-
 # Getting Started
+
+If you need to report a weakness and are not a Magma contributor, use the method documented in [the Security tab](https://github.com/magma/magma/security). 
+
+If you are a potential contributor but don't yet have an established reputation around the project, first make yourself useful in other ways, like [good first issues](https://github.com/magma/magma/issues?q=is%3Aopen+is%3Aissue+label%3A%22good+first+issue%22) or [good intern projects](https://github.com/magma/magma/issues?q=is%3Aopen+is%3Aissue+label%3A%22good+intern+project%22). 
 
 If you need to contribute to security, first make sure that you have access to the security repo and Slack channel. Note that you have to have an established reputation to be granted access.
 
