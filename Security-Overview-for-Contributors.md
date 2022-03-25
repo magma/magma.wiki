@@ -11,3 +11,8 @@ If you are ready to contribute to security, start by getting access to the secur
 
 To request access, ask around on Slack, post an issue in the regular repo, ping [Lucas Gonze on GitHub](https://github.com/lucasgonze/), or email security@magmacore.org.
 
+# Additional Resources
+
+To organize tickets using a board, use [the Security project](https://github.com/orgs/magma/projects/12).
+
+To work on upstream vulnerabilities, use [Dependabot alerts on the magma/magma repo](https://github.com/magma/magma/security/dependabot). If you need access to that, ask an admin on [the magma/magma repo](https://github.com/magma/magma). 
