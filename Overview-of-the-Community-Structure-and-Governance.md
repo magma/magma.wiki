@@ -81,7 +81,7 @@ To kick off a vote, go to #governance-codeowners-private and type `/decide` and 
 | markjen          | markjen@fb.com                         | Mark Jen                 |
 | nstng            | nils.semmelrock@tngtech.com            | Nils Semmelrock          |
 | pshelar          | pbshelar@fb.com                        | pravin                   |
-| phebbani         | pruthvi.hebbani@radisys.com            | Pruthvi Hebbani          |
+| pruthvihebbani   | pruthvi.hebbani@radisys.com            | Pruthvi Hebbani          |
 | quentinDERORY    | derory.quentin@gmail.com               | Quentin Derory           |
 | rdefosse         | raphael.defosseux@openairinterface.org | Raphael Defosseux(OSA)   |
 | rsarwad          | rsarwad@radisys.com                    | Rashmi                   |
