@@ -1,14 +1,14 @@
-This page (a work in progress) will describe the communication tools and processes the community is using to keep in touch with each other and discuss project related matters.
+This page describes the communication tools, channels and processes the community is using to keep in touch with each other and discuss project related matters.
 
 # Communications Channels
 
 ## Magma Meetings
 
-Magma meetings are listed in our [Calendar](https://calendar.google.com/calendar/embed?src=c_gbiu1t7a67ika1th2smldeh19s%40group.calendar.google.com).  Everybody is welcome to drop in to each of these meetings and get a feel for the topics of discussion - or to pose their own questions.  Most meetings have meeting notes linked in the calendar information - in which you can add your own agenda items should you like to add topics to the meeting discussion.
+Magma meetings are listed in our [Calendar](https://calendar.google.com/calendar/embed?src=c_gbiu1t7a67ika1th2smldeh19s%40group.calendar.google.com).  Everybody is welcome to drop in to each of these meetings and get a feel for the topics of discussion - or to pose their own questions and ideas and start participating.  Most meetings have meeting notes linked in the calendar information - in which you can add your own agenda items should you like to add topics to the meeting discussion.
 
-## Magma Technical Steering Committee (TSC)
+### Magma Technical Steering Committee (TSC) Meetings
 
-This is one of the regular meetings, which we call out here as it has a special role in various procedural operations of the Magma foundation.  The Magma TSC, as one of the governance bodies of the project, is described [elsewhere](https://www.magmacore.org/committee/tsc/) and defined in the [Magma Core Foundation (MCF) Governance](https://www.magmacore.org/community#governance).  You might attend the TSC meetings in order to:
+This is one of the regular meetings, which we call out here as it has a special role in various procedural operations of the Magma community.  The Magma TSC, as one of the governance bodies of the project, is described [on the project's website](https://www.magmacore.org/committee/tsc/) and defined in the [Magma Core Foundation (MCF) Governance](https://www.magmacore.org/community#governance).  You might attend the TSC meetings in order to:
 
 - Reach out for help or attention on your outstanding Magma Proposal
 - Ask questions or raise concerns generally
@@ -16,7 +16,7 @@ This is one of the regular meetings, which we call out here as it has a special 
 
 ## Magma Slack Instance
 
-To create a Magma Slack account see the [Accounts](../Accounts-Setup) sub-section of this Wiki.  Slack is the preferred channel for:
+The main platform for synchronous communication between contributors is Slack. To create a Magma Slack account see the [Accounts](../Accounts-Setup) sub-section of this Wiki.  Slack is the preferred channel for:
 
 - Unicast communications between team members and CODEOWNERS (1:1 or sub-group)
 - Magma sub-project status and coordination channels
@@ -24,7 +24,7 @@ To create a Magma Slack account see the [Accounts](../Accounts-Setup) sub-sectio
 - Communications with [CODEOWNERS](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-code-owners) (#governance-codeowners channel)
 - Communications with the Technical Steering Committee (TSC) (#governance-tsc channel)
 
-Because Slack is not very durable or searchable - Slack is not the preferred mechanism for certain types of communications.  After perhaps brief discussion in Slack, the following types of communications should probably move off of Slack:
+Because Slack is not very durable or searchable - Slack is not the preferred mechanism for certain types of topics and discussions.  After perhaps a brief discussion in Slack, the following types of communications should probably move off of Slack:
 
 - Detailed bug discussion should be in [GH Issues](#github-issues) or [GH Discussions](#github-discussions)
 - Proposals and design doc work should follow the [Proposal Process](../Adding-and-Tracking-Proposals)
