@@ -21,7 +21,7 @@ The [list of current Magma maintainers is available on Github](https://github.co
 
 ### Magma codeowners and approvers
 
-Magma codeowners support a particular part of the project, as well as the Magma Core Foundation as voting members of the Magma project's governance.
+Magma codeowners support a particular part of the project, as well as the Magma Core Foundation, as voting members of the Magma project's governance.
 
 Code ownership is maintained within the [CODEOWNERS file](https://github.com/magma/magma/blob/master/CODEOWNERS).
 The [list of current `approvers-*` teams and their members is also available on Github](https://github.com/orgs/magma/teams/?query=approvers).
