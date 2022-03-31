@@ -53,3 +53,4 @@ In open source projects a contribution can be anything which helps the project t
 7. [Adding and Tracking Proposals](https://github.com/magma/magma/wiki/Adding-and-Tracking-Proposals)
 8. [Contributing Code](https://github.com/magma/magma/wiki/Contributing-Code)
 9. [Contributing Documentation](https://github.com/magma/magma/wiki/Contributing-Documentation)
+9. [Security Overview for Contributors](https://github.com/magma/magma/wiki/Security-Overview-for-Contributors)
