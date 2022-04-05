@@ -155,3 +155,14 @@ function git-rebase-finish() {
     git checkout ${br_base} && git reset --hard ${to} && git checkout ${br}
 }
 ```
+
+
+
+
+```mermaid
+graph TD;
+    A-->B;
+    A-->C;
+    B-->D;
+    C-->D;
+```
