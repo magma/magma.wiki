@@ -12,6 +12,10 @@ In order to modify or add new documentation, users will need to navigate to the 
 
 Finally, for any general changes such as updates to the sidebars, packages, or Docker components, users should utilize the `magma/docs/docusaurus/` folder. The `sidebars.json` and `siteConfig.js` are the main entry points for updating the look and feel of the documentation site. The former determines which README docs are displayed, and the latter sets site-wide config values.
 
+# Diagrams within the documentation
+
+Github as well as DocuSaurus support [Mermaid diagrams](https://mermaid-js.github.io/mermaid). Whenever possible use Mermaid diagrams instead of pictures to include a diagram into the documentation. You can [find help regarding the Mermaid syntax in the respective documentation](https://mermaid-js.github.io/mermaid/#/) and some examples [for Github](https://github.com/magma/magma/blob/master/docs/readmes/feg/s1ap_federated_test.md) and [Docusaurus](https://docs.magmacore.org/docs/next/feg/s1ap_federated_tests#s1ap-federated-integration-tests).
+
 # Styling and Writing Conventions
 
 The end-goal is uniform, approachable documentation, especially in the Docusaurus.
