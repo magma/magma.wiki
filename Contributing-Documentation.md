@@ -143,3 +143,17 @@ In order to edit this document or other documents within in the Magma Contributo
 ## Adding images to the Magma Github Wiki
 
 To add images to the Wiki, you will need to [clone the Wiki repository and commit them using git](https://dzone.com/articles/how-add-images-github-wiki). Place you images in a subfolder with the same name as the page you are editing within the assets folder. You can link the images by using the full path to the repository root, e.g. `![your_image_alternative_text](assets/page-you-are-adding-the-image-to/image-name.png)`.
+
+# Contributing a blog post to the Magma website
+
+This section describes the guidelines for contributing new blog posts to the Magma website.
+
+The community welcomes blog posts to contribute your Magma story and share them on the magmacore.org website! Some ideas of topics to consider include:
+
+- Case study about your trial or production deployment of the project
+- An applicable use case and how the project fits into it as a solution
+- Features in the platform to highlight
+- Drawing attention to a Magma demo through a blog post
+
+The project website is hosted on WordPress. In order to submit a blog post and get it published you need to send the text and relevant files to Kendall Waters Perez (kperez@linuxfoundation.org) and Jill Lovato (jlovato@linuxfoundation.org). Kendall and Jill will assist you with next steps and work with you on the publication timeline as well.
+
