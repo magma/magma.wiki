@@ -16,6 +16,15 @@ Finally, for any general changes such as updates to the sidebars, packages, or D
 
 Github as well as DocuSaurus support [Mermaid diagrams](https://mermaid-js.github.io/mermaid). Whenever possible use Mermaid diagrams instead of pictures to include a diagram into the documentation. You can [find help regarding the Mermaid syntax in the respective documentation](https://mermaid-js.github.io/mermaid/#/) and some examples [for Github](https://github.com/magma/magma/blob/master/docs/readmes/feg/s1ap_federated_test.md) and [Docusaurus](https://docs.magmacore.org/docs/next/feg/s1ap_federated_tests#s1ap-federated-integration-tests).
 
+This shows an example mermaid created diagram:
+```mermaid
+graph LR;
+    A-->B;
+    A-->C;
+    B-->D;
+    C-->D;
+```
+
 # Styling and Writing Conventions
 
 The end-goal is uniform, approachable documentation, especially in the Docusaurus.
