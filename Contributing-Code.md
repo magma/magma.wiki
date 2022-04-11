@@ -125,6 +125,14 @@ The CI checks listed below do not block merging on failure.
 | Jenkins CWAG Libvirt                          | Run CWF integration tests                                        | @themarwhal @mattymo | TODO
 | C / C++ code coverage                         | Upload AGW C/C++ code coverage                                   | @electronjoe         | N/A
 | Jsonlint gateway.mconfig files                | Syntax check for mconfig jsons                                   | @alexzurbonsen       | validate json syntax
+| DP Configuration controller unit tests        | Run configuration-controller Unit tests                          | @magma/approvers-domain-proxy | N/A
+| DP Active mode controller unit tests          | Run active-mode controller unit tests                            | @magma/approvers-domain-proxy | N/A
+| DP Radio controller unit tests                | Run radio controller unit tests                                  | @magma/approvers-domain-proxy | N/A
+| Domain proxy db migration test                | Validate alembic database migrations                             |  @magma/approvers-domain-proxy | Check alembic migrations
+| DP DB Service unit tests                      | DB service unit tests                                            | @magma/approvers-domain-proxy | N/A
+| Domain proxy integration tests                | Run domain-proxy integration tests                               | @magma/approvers-domain-proxy | N/A
+| DP  Helm chart smoke tests                    | Run domain-proxy hel m chart smoke tests                         | @magma/approvers-domain-proxy | N/A
+
 ### How to add a new CI check to Magma
 
 To add a non-blocking check,
