@@ -153,5 +153,5 @@ The community welcomes blog posts to contribute your Magma story and share them 
 - Features in the platform to highlight
 - Drawing attention to a Magma demo through a blog post
 
-The project website is hosted on WordPress. In order to submit a blog post and get it published you need to send the text and relevant files to Kendall Waters Perez (kperez@linuxfoundation.org) and Jill Lovato (jlovato@linuxfoundation.org). Kendall and Jill will assist you with next steps and work with you on the publication timeline as well.
+The project website is hosted on WordPress. In order to submit a blog post and get it published you need to send the text and relevant files to [Kendall Waters Perez and Jill Lovato](mailto:kperez@linuxfoundation.org,jlovato@linuxfoundation.org). Kendall and Jill will assist you with next steps and work with you on the publication timeline as well.
 
