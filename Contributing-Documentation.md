@@ -146,9 +146,7 @@ To add images to the Wiki, you will need to [clone the Wiki repository and commi
 
 # Contributing a blog post to the Magma website
 
-This section describes the guidelines for contributing new blog posts to the Magma website.
-
-The community welcomes blog posts to contribute your Magma story and share them on the magmacore.org website! Some ideas of topics to consider include:
+The community welcomes blog posts to contribute your Magma story and share them on the [magmacore.org website](https://magmacore.org/)! Some ideas of topics to consider include:
 
 - Case study about your trial or production deployment of the project
 - An applicable use case and how the project fits into it as a solution
