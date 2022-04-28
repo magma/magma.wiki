@@ -16,7 +16,7 @@ This is one of the regular meetings, which we call out here as it has a special 
 
 ## Magma Slack Instance
 
-The main platform for synchronous communication between contributors is Slack. To create a Magma Slack account see the [Accounts](../Accounts-Setup) sub-section of this Wiki.  Slack is the preferred channel for:
+The main platform for synchronous communication between contributors is Slack. To create a Magma Slack account see the [Accounts Setup](https://github.com/magma/magma/wiki/Accounts-Setup) sub-section of this Wiki.  Slack is the preferred channel for:
 
 - Unicast communications between team members and CODEOWNERS (1:1 or sub-group)
 - Magma sub-project status and coordination channels
