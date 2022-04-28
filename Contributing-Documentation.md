@@ -124,8 +124,10 @@ Commit all the new generated files and tweak the sidebars if you need to. Run `m
 Before pushing, verify your Markdown passes the linter. This is enforced by the `markdown-lint` [CI check](https://docs.magmacore.org/docs/next/contributing/contribute_ci_checks). See [Markdownlint rules](https://github.com/DavidAnson/markdownlint/blob/main/doc/Rules.md) and [Magma's Markdownlint config](https://github.com/magma/magma/blob/master/docs/readmes/.markdownlint.yaml) for more info
 
 ```
-# Check if changes pass Markdown lintscd ${MAGMA_ROOT}/docs && make precommit
-# Automatically fix some of the lintscd ${MAGMA_ROOT}/docs && make precommit_fix
+# Check if changes pass Markdown lints
+cd ${MAGMA_ROOT}/docs && make precommit
+# Automatically fix some of the lints
+cd ${MAGMA_ROOT}/docs && make precommit_fix
 ```
 
 ### View local changes
