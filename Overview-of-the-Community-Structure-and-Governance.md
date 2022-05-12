@@ -103,7 +103,7 @@ To kick off a vote to add a contributor to approvers team T, go to `#approvers-T
 | VinashakAnkitAman| ankit.aman@radisys.com                 | ANKIT KUMAR AMAN         |
 | xbend            | artur.debski@freedomfi.com             | Artur Dębski             |
 
-# Governance bodies and leadership roles
+# Governance bodies
 
 ## Technical Steering Committee
 
