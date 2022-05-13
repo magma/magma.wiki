@@ -1,5 +1,3 @@
-## Bazel remote caching setup und disaster recovery plan 
-
 ### Disaster recovery in the case of poisoned caches
  - **Option 1**: Delete the entire cache (requires magma AWS access)
    - Step 1: Update the service to have desired task count zero. Wait for running tasks to stop.
