@@ -1,4 +1,4 @@
-### :warning: The following workflow is a opinionated setup procedure for MacOS. It is advisable to look at the [Contributing Code](Contributing-Code#development-environment) section of the documentation as well as the [Prerequisits](https://docs.magmacore.org/docs/next/basics/prerequisites) and [Quick Start Guide](https://docs.magmacore.org/docs/next/basics/quick_start_guide) as well.
+### :warning: The following workflow is a opinionated setup procedure for MacOS. It is advisable to look at the [Contributing Code](Contributing-Code#development-environment) section of the documentation as well as the [Prerequisites](https://docs.magmacore.org/docs/next/basics/prerequisites) and [Quick Start Guide](https://docs.magmacore.org/docs/next/basics/quick_start_guide) as well.
 
 ## Set up development environment
 
