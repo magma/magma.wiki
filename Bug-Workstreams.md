@@ -1,4 +1,4 @@
-To file a bug, you can find the relevant repo in [the list](https://github.com/orgs/magma/repositories?type=all). 
+Before filing a bug, you can use [this list](https://github.com/orgs/magma/repositories?type=all) to find the relevant repository. 
 
 For GitHub best practices, see [CONTRIBUTING.md](https://github.com/magma/community/blob/main/CONTRIBUTING.md#github-best-practices).
 
