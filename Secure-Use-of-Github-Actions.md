@@ -5,21 +5,19 @@ Github Actions create security risk. When you add a Github action, you should ta
 3. Select a particular version, such as 1.2.3
 4. Take a look at the source code for that exact version
 
-Once you have verified the vendor, code and version, look up the hash of the version label.
+Once you have verified the vendor, code and version, look up the hash of the version label. For example, the very-widely used action "checkout" is at https://github.com/actions/checkout, with releases at https://github.com/actions/checkout/releases and any given release at https://github.com/actions/checkout/releases/tag/v3.0.1. The tag page will show the hash, like https://github.com/actions/checkout/commit/dcd71f646680f2efd8db4afa5ad64fdcba30e748. Ideally the hash will use [Vigilant Mode](https://docs.github.com/en/authentication/managing-commit-signature-verification/displaying-verification-statuses-for-all-of-your-commits).
 
-For example, the very-widely used action "checkout" is at https://github.com/actions/checkout, with releases at https://github.com/actions/checkout/releases and any given release at https://github.com/actions/checkout/releases/tag/v3.0.1. The tag page will show the hash, like https://github.com/actions/checkout/commit/dcd71f646680f2efd8db4afa5ad64fdcba30e748
+Once you have the hash, add it to the YAML file in `/magma/.github/workflows` using syntax similar to:
 
-Ideally the hash will use [Vigilant Mode](https://docs.github.com/en/authentication/managing-commit-signature-verification/displaying-verification-statuses-for-all-of-your-commits).
+`- uses: actions/checkout@dcd71f646680f2efd8db4afa5ad64fdcba30e748 # pin@v3.0.1`
 
-In the YAML file in `/magma/.github/workflows`, such as `agw-workflow.yml`, the *old* way of adding the `checkout` action would be:
+Compare that to the style using only a version number:
 
 `- uses: actions/checkout@v3.0.1`
 
 The *new* way would be:
 
-`- uses: actions/checkout@dcd71f646680f2efd8db4afa5ad64fdcba30e748 # pin@v3.0.1
-
-Take care to include the trailing comment with the version. This both improves readability and enables the pin-github-action tool to auto-upgrade.
+Take care to include the trailing comment with the version and to have exactly the right number of spaces. This both improves readability and enables the pin-github-action tool to auto-upgrade.
 
 To reduce future inconvenience, I am working with the maintainer of [pin-github-action](https://github.com/mheap/pin-github-action) on [a CLI to do it all in one shot](https://github.com/mheap/pin-github-action/issues/83).
 
