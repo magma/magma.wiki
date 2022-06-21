@@ -1,4 +1,4 @@
-Github Actions create security risk. When you add a Github action, you should take care to limit the increase.
+Github Actions create security risk. When you add a Github action, you should take care to limit exposure.
 
 1. Ask whether it is necessary
 2. Investigate the vendor
