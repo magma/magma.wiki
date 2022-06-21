@@ -72,10 +72,6 @@ The assets we are protecting are secrets in the CI and built artifacts. By prote
 
 There are many threat actors who could do this. We use quite a few actions. Some are very credible, but others are by small and relatively unknown providers. 
 
-## Sunk Cost
-
-Action pinning is already in the roadmap. The time to decide against it has passed. We have already done the labor to implement it. 
-
 # How We Did It
 
 To do the initial work of converting every version to a hash, I used [pin-github-action](https://github.com/mheap/pin-github-action). You shouldn't need to do that in the future but this utility may well continue to be useful. 
