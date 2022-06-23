@@ -106,7 +106,7 @@ Once all required CI checks passed and you have at least one approval from the r
 
 When a PR is submitted to the Magma repository, a suite of CI tests and analysis is executed. Checks marked as _required_ must pass for a PR to be merged.
 
-Most of the checks are implemented as [GitHub Actions](https://github.com/magma/magma/actions), which need to run successfully. Anything not in GitHub to date is planned to be migrated in the future.
+Most of the checks are implemented as [GitHub Actions](https://github.com/magma/magma/actions), which need to run successfully. Anything not in GitHub to date is planned to be migrated in the future. Before adding or updating an action, familiarize yourself with [Secure Use of Github Actions](https://github.com/magma/magma/wiki/Secure-Use-of-Github-Actions).
 
 ### Blocking checks
 
