@@ -9,7 +9,9 @@ If you are ready to contribute to security, start by getting access to the secur
 * Security repo: [https://github.com/magma/security/](https://github.com/magma/security/)
 * Slack channel: [https://magmacore.slack.com/archives/C03477H8FK4](https://magmacore.slack.com/archives/C03477H8FK4)
 
-To request access, ask around on Slack, post an issue in the regular repo, ping [Lucas Gonze on GitHub](https://github.com/lucasgonze/), or email security@magmacore.org.
+To request access, you can ask around on Slack, post an issue in the regular repo, ping [Lucas Gonze on GitHub](https://github.com/lucasgonze/), or email security@magmacore.org.
+
+Before adding or updating an action, familiarize yourself with [Secure Use of Github Actions](https://github.com/magma/magma/wiki/Secure-Use-of-Github-Actions).
 
 # Additional Resources
 
