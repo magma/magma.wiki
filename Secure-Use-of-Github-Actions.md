@@ -1,11 +1,24 @@
-Github Actions create security risk. When you add a Github action, you should take care to limit exposure.
+Github Actions allow third parties to access CI secrets, modify source code, and modify artifacts. Take care to limit security exposure.
 
-1. Ask whether it is necessary
-2. Investigate the vendor
-3. Select a particular version, such as 1.2.3
-4. Take a look at the source code for that exact version
+Before working with Actions, review [Good security practices for using GitHub Actions features](https://docs.github.com/en/actions/security-guides/security-hardening-for-github-actions).
 
-Once you have verified the vendor, code and version, look up the hash of the version label. For example, the very-widely used action "checkout" is at https://github.com/actions/checkout, with releases at https://github.com/actions/checkout/releases and any given release at https://github.com/actions/checkout/releases/tag/v3.0.1. The tag page will show the hash, like https://github.com/actions/checkout/commit/dcd71f646680f2efd8db4afa5ad64fdcba30e748. Ideally the hash will use [Vigilant Mode](https://docs.github.com/en/authentication/managing-commit-signature-verification/displaying-verification-statuses-for-all-of-your-commits).
+When adding a new Action:
+- Investigate whether the vendor is trustworthy enough for privileged access
+- Select a particular tagged version, such as 1.2.3
+- Investigate the security risks of that version
+  - Has it been in use for long enough to uncover vulnerabilities?
+  - Are there security advisories?
+  - Scan the source code, if that is a reasonable amount of work
+  - Prefer [Vigilant Mode](https://docs.github.com/en/authentication/managing-commit-signature-verification/displaying-verification-statuses-for-all-of-your-commits)
+
+When updating the version of an Action:
+- Ask whether the need outweighs the security risk. Is there a specific new feature you need or a relevant security patch?
+- Select a particular version
+- Investigate the security risks of that version
+
+You should almost always specify Actions in a workflow using the hash of a particular release rather than a version. Otherwise malicious updates can be injected without changing the version.
+
+For example, the very-widely used action "checkout" is at https://github.com/actions/checkout, with releases at https://github.com/actions/checkout/releases and a given release at a URL like https://github.com/actions/checkout/releases/tag/v3.0.1. The tag page will show the hash, like https://github.com/actions/checkout/commit/dcd71f646680f2efd8db4afa5ad64fdcba30e748. 
 
 Once you have the hash, add it to the YAML file in `/magma/.github/workflows` using syntax similar to:
 
@@ -15,9 +28,7 @@ Compare that to the style using only a version number:
 
 `- uses: actions/checkout@v3.0.1`
 
-The *new* way would be:
-
-Take care to include the trailing comment with the version and to have exactly the right number of spaces. This both improves readability and enables the pin-github-action tool to auto-upgrade.
+Take care to include the trailing comment specifying the version and to have exactly the right number of spaces. This both improves readability and enables the pin-github-action tool to auto-upgrade.
 
 To reduce future inconvenience, I am working with the maintainer of [pin-github-action](https://github.com/mheap/pin-github-action) on [a CLI to do it all in one shot](https://github.com/mheap/pin-github-action/issues/83).
 
