@@ -34,4 +34,3 @@ cd $MAGMA_ROOT/orc8r/cloud/docker/
 ```
 
 Run the [Federated Integeration Tests](https://docs.magmacore.org/docs/next/feg/s1ap_federated_test) and the [CWF Integration Tests](https://docs.magmacore.org/docs/next/cwf/dev_testing).
-```
