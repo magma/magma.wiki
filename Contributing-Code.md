@@ -95,6 +95,11 @@ A simple way to check this is to mentally prepend the phrase "This commit _will_
 
 ## Testing code locally
 
+During their execution, `integration tests` change the configuration in the Magma VM. If the tests are not completed successfully, the changes are not removed and the VM may show a different behaviour. In this case, the VM must be reset to restore the original state. 
+
+In order to avoid this situation, you should always run the `sudo tests` first. Subsequently, the integration tests can be executed. If you swap the execution order, the sudo tests would fail. 
+
+**Workaround**: A VirtualBox snapshot of the Magma VM can be created after provisioning the VM but before running the integration tests.
 
 # Code Review Process
 
