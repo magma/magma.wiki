@@ -2,22 +2,6 @@
 
 ## Magma maintainers
 
-### Magma technical leads
-
-Magma technical leads are an informal subset of the Magma maintainers, organized to provide an entry point for each top-level component during the development process.
-
-
-#### Component technical leads
-
-| Component                          | GitHub     | Email              | Slack (displayname) |
-|------------------------------------|------------|--------------------|---------------------|
-| AGW (3GPP)                         | ulaskozat  | kozat@fb.com       | Ulas Kozat          |
-| Datapath                           | pshelar    | pbshelar@fb.com    | pravin              |
-| FeG (federation, core integration) | uri200     | obatalla@fb.com    | Oriol Batalla       |
-| Orc8r                              | hcgatewood | hcgatewood@fb.com  | Hunter Gatewood     |
-| NMS                                | andreilee  | andreilee@fb.com   | Andrei Lee          |
-| CI                                 | tmdzk      | timdzik@fb.com     | Tim                 |
-
 ### Magma codeowners and approvers
 
 Magma codeowners support a particular part of the project, as well as the Magma Core Foundation, as voting members of the Magma project's governance.
