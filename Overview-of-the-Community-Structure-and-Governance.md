@@ -6,7 +6,6 @@
 
 Magma technical leads are an informal subset of the Magma maintainers, organized to provide an entry point for each top-level component during the development process.
 
-The [list of current Magma maintainers is available on Github](https://github.com/orgs/magma/teams/repo-magma-maintain/members).
 
 #### Component technical leads
 
@@ -25,6 +24,8 @@ Magma codeowners support a particular part of the project, as well as the Magma 
 
 Code ownership is maintained within the [CODEOWNERS file](https://github.com/magma/magma/blob/master/CODEOWNERS).
 The [list of current `approvers-*` teams and their members is also available on Github](https://github.com/orgs/magma/teams/?query=approvers).
+
+In addition the [list of current Magma maintainers is available on Github](https://github.com/orgs/magma/teams/repo-magma-maintain/members).
 
 #### Becoming a codeowner
 
