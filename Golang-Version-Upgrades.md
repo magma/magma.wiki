@@ -37,7 +37,7 @@ cd $MAGMA_ROOT/orc8r/cloud/docker/
 
 Run the [Federated Integeration Tests](https://docs.magmacore.org/docs/next/feg/s1ap_federated_test) and the [CWF Integration Tests](https://docs.magmacore.org/docs/next/cwf/dev_testing).
 
-For major version upgrades of Go, orc8r should also be deployed successfully on minikube, following these [instructions](https://docs.magmacore.org/docs/orc8r/dev_minikube#deploy-on-minikube).
+For major version upgrades of Go, orc8r should also be deployed successfully on [minikube](https://minikube.sigs.k8s.io/docs/), following these [instructions](https://docs.magmacore.org/docs/orc8r/dev_minikube#deploy-on-minikube).
 
 ## 6. Update the docs
 
