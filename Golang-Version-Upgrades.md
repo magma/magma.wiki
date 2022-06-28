@@ -21,6 +21,8 @@ There is a script `golang_check_version.sh` that is run as part of the CI that c
 
 This is only necessary for major version upgrades and can be skipped for minor versions. Set the correct major version in `go.mod` files, then run `go mod tidy` in the respective folders.
 
+There are many `go.mod` files in the repository, so it may be advisable to carry out both of these steps with a script.
+
 ## 4. Fix issues
 
 Fix any issues that were introduced by the upgrade, upgraded libraries, changed APIs, removed deprecations...
@@ -34,3 +36,9 @@ cd $MAGMA_ROOT/orc8r/cloud/docker/
 ```
 
 Run the [Federated Integeration Tests](https://docs.magmacore.org/docs/next/feg/s1ap_federated_test) and the [CWF Integration Tests](https://docs.magmacore.org/docs/next/cwf/dev_testing).
+
+For major version upgrades of Go, orc8r should also be deployed successfully on minikube, following these [instructions](https://docs.magmacore.org/docs/orc8r/dev_minikube#deploy-on-minikube).
+
+## 6. Update the docs
+
+Update the [Prerequisites page](https://magma.github.io/magma/docs/next/basics/prerequisites), as in this [pull request](https://github.com/magma/magma/pull/12457), so that users download a consistent version of Go.  
