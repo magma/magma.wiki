@@ -96,6 +96,8 @@ The Magma Technical Steering Committee (TSC) is a governance body within the com
 
 You can find the current members of the TSC and the group's processes outlined on the Magma Confluence [Technical Steering Committee wiki page](https://wiki.magmacore.org/display/HOME/Technical+Steering+Committee+2022-2023).
 
+The TSC and Magma community follows and operates by the Technical Charter of the Magma Core Foundation, that you can find in the [Governance Repository](https://github.com/magma/Governance/blob/main/CHARTER.md).
+
 ## Outreach Committee
 
 The Outreach Committee is focusing on increasing the awareness of Magma and diversifying project's active contributor base.
