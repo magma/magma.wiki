@@ -98,3 +98,7 @@ You can find the current members of the TSC and the group's processes outlined o
 
 ## Outreach Committee
 
+The Outreach Committee is focusing on increasing the awareness of Magma and diversifying project's active contributor base.
+
+You can find information about the goals, processes and activities of the committee on the [Outreach Committee wiki page](https://wiki.magmacore.org/display/HOME/Outreach+Committee).
+
