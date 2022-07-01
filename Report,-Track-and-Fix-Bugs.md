@@ -14,3 +14,7 @@ All information related to an issue can be found on the issue page. For more inf
 # Fixing a bug
 
 You are welcome to fix any open bug or issue, which does not have a assignee. In case you would like to contribute to an issue which already has an assignee, please [contact](https://github.com/magma/magma/wiki/Communication-Tools-and-Processes) that person first.
+
+# See also
+
+- [Magma's Github best practices](https://github.com/magma/community/blob/main/CONTRIBUTING.md#github-best-practices)
