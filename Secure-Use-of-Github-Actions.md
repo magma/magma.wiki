@@ -30,7 +30,7 @@ Compare that to the style using only a version number:
 
 Take care to include the trailing comment specifying the version and to have exactly the right number of spaces. This both improves readability and enables the pin-github-action tool to auto-upgrade.
 
-To reduce future inconvenience, I am working with the maintainer of [pin-github-action](https://github.com/mheap/pin-github-action) on [a CLI to do it all in one shot](https://github.com/mheap/pin-github-action/issues/83).
+To increase automation and convenience, a CLI tool for [pin-github-action](https://github.com/mheap/pin-github-action) was [suggested upstream](https://github.com/mheap/pin-github-action/issues/83).
 
 # Why Pin Actions By Hash
 
