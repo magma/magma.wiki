@@ -1,11 +1,12 @@
-This page is still in progress, it will continue the following information:
+# Reporting a bug
 
-# Where to report and track bugs
+If you believe you found a bug you are welcome to report it guided by the following steps:
 
-# Process to report a bug
-Including any good practice that can guide people to write up an informative bug report
+1. Ensure that the bug is reproducable.
+1. Search if the bug already exists within [the reported issues](https://github.com/magma/magma/issues).
+   - If `yes` is the answer, leave a thumbs-up emoji to indicate you are affected. Do not comment "me too" or the like! Only comment if you can provide meaningful new information.
+1. Create a new issue of type [**Bug report**](https://github.com/magma/magma/issues/new/choose).
 
-# Bug lifecycle
-* Stages can include: triaged, in progress, fixed, released, etc
-* Steps to follow during fixing a bug; ie: assign it a person who is working on it, linking a bug report to PRs, targeting a bug report to a release
-* How to use tags
+# Tracking a bug
+
+# Fixing a bug
