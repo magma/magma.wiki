@@ -16,9 +16,17 @@ When updating the version of an Action:
 - Select a particular version
 - Investigate the security risks of that version
 
-You should almost always specify Actions in a workflow using the hash of a particular release rather than a version. Otherwise malicious updates can be injected without changing the version.
+You should almost always specify Actions in a workflow using the hash of a particular release rather than a version. Also see [the section about reasoning below](#why-pin-actions-by-hash).
 
-For example, the very-widely used action "checkout" is at https://github.com/actions/checkout, with releases at https://github.com/actions/checkout/releases and a given release at a URL like https://github.com/actions/checkout/releases/tag/v3.0.1. The tag page will show the hash, like https://github.com/actions/checkout/commit/dcd71f646680f2efd8db4afa5ad64fdcba30e748. 
+To increase automation and convenience, a CLI tool for [pin-github-action](https://github.com/mheap/pin-github-action) was [suggested upstream](https://github.com/mheap/pin-github-action/issues/83).
+
+## Example: [Checkout](https://github.com/marketplace/actions/checkout) action
+
+For the very-widely used action [Checkout](https://github.com/marketplace/actions/checkout) the following resources and details are available:
+- the Github page with the source code at https://github.com/actions/checkout,
+- the release page at https://github.com/actions/checkout/releases,
+- a specific release at an URL like https://github.com/actions/checkout/releases/tag/v3.0.1,
+- the commit hash belonging to the above given release https://github.com/actions/checkout/commit/dcd71f646680f2efd8db4afa5ad64fdcba30e748. 
 
 Once you have the hash, add it to the YAML file in `/magma/.github/workflows` using syntax similar to:
 
@@ -28,9 +36,8 @@ Compare that to the style using only a version number:
 
 `- uses: actions/checkout@v3.0.1`
 
-Take care to include the trailing comment specifying the version and to have exactly the right number of spaces. This both improves readability and enables the pin-github-action tool to auto-upgrade.
+Take care to include the trailing comment specifying the version and to have exactly the right number of spaces. This both improves readability and enables the [pin-github-action tool](https://github.com/mheap/pin-github-action) to auto-upgrade.
 
-To increase automation and convenience, a CLI tool for [pin-github-action](https://github.com/mheap/pin-github-action) was [suggested upstream](https://github.com/mheap/pin-github-action/issues/83).
 
 # Why Pin Actions By Hash
 
