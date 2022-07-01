@@ -18,8 +18,6 @@ When updating the version of an Action:
 
 You should almost always specify Actions in a workflow using the hash of a particular release rather than a version. Also see [the section about reasoning below](#why-pin-actions-by-hash).
 
-To increase automation and convenience, a CLI tool for [pin-github-action](https://github.com/mheap/pin-github-action) was [suggested upstream](https://github.com/mheap/pin-github-action/issues/83).
-
 ## Example: [Checkout](https://github.com/marketplace/actions/checkout) action
 
 For the very-widely used action [Checkout](https://github.com/marketplace/actions/checkout) the following resources and details are available:
@@ -66,20 +64,14 @@ The ideal approach would be for us to automatically accept upgrades after they h
 
 ## Manual Hash Updates
 
-A argument not to do pining is that it it is hard to do a manual upgrade. A developer who wants to upgrade the version of an Action can't use a CLI tool such as `yarn upgrade foo@1.2.1`. 
+A developer who wants to upgrade the version of an Action can't use a CLI tool such as `yarn upgrade foo@1.2.1` for JavaScript. Instead, a developer will either have to look up the hash of the version in the repository of the action, or use the [pin-github-action tool](https://github.com/mheap/pin-github-action) to look up the version. This is a significant overhead, making upgrades a complicated manual process, which is undesired.
 
-Instead, a developer will either have to look up the hash of the version in the repo for the action, or use the pin-github-action tool to look up the version.  
-
-This is a drawback. I am working on [tooling to simplify the work](https://github.com/mheap/pin-github-action/issues/83).
-
-The counterargument is that this is not an excessive burden when addding a single action.
+To increase automation and convenience, a CLI tool for [pin-github-action](https://github.com/mheap/pin-github-action) was [suggested upstream](https://github.com/mheap/pin-github-action/issues/83).
 
 ## Lack of Verification
 
 One reason not to do pinning is that we are blindly accepting all the versions currently in place. Replacing semver strings with hashes does nothing to vet the actions. 
-
 This is a one-time cost. There are too many unvetted actions at this point, about 50, but in the future when we are adding actions one at a time that will not be true. 
-
 This weakness also affected other lock file mechanisms in the past, such as packages.lock and go.sum. 
 
 ## No Alternative Mitigation
@@ -88,6 +80,6 @@ The assets we are protecting are secrets in the CI and built artifacts. By prote
 
 There are many threat actors who could do this. We use quite a few actions. Some are very credible, but others are by small and relatively unknown providers. 
 
-# How We Did It
+# How it was done
 
-To do the initial work of converting every version to a hash, I used [pin-github-action](https://github.com/mheap/pin-github-action). You shouldn't need to do that in the future but this utility may well continue to be useful. 
+To do the initial work of converting every version to a hash, the [pin-github-action tool](https://github.com/mheap/pin-github-action) was used. You shouldn't need to do that in the future but this utility may well continue to be useful.
