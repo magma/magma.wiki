@@ -9,4 +9,8 @@ If you believe you found a bug you are welcome to report it guided by the follow
 
 # Tracking a bug
 
+All information related to an issue can be found on the issue page. For more information about the Github issues and its capabilities, see [the official documentation](https://docs.github.com/en/issues/tracking-your-work-with-issues/about-issues).
+
 # Fixing a bug
+
+You are welcome to fix any open bug or issue, which does not have a assignee. In case you would like to contribute to an issue which already has an assignee, please [contact](https://github.com/magma/magma/wiki/Communication-Tools-and-Processes) that person first.
