@@ -184,3 +184,8 @@ To add a blocking check,
 1. [the table of blocking checks](#Blocking-checks) must be updated to include the new check with all columns filled out.
 2. File a proposal to outline the motivation and any relevant timelines and assign to a relevant codeowner or TSC ([An example proposal](https://github.com/magma/magma/issues/7774))
 3. Once the proposal is accepted, announce the plan in [#dev](https://magmacore.slack.com/archives/C018J8UMGMR) and coordinate with one of the [repo admins](https://github.com/orgs/magma/teams/repo-magma-admin/members) to make the switch.
+
+
+# Action on blocked CI
+
+While the `master` branch is protected by (required) CI checks, merging PRs still bears the possibility of breaking the CI workflow, e.g. by not rebasing, failing post-merge workflows or changes in workflows with 'pull_request_target' triggers. Reverting a merged PR accompanied by a discussion on Magma's slack may prove a viable option to unblock the CI workflow if the amount of time for a proper fix is significant.
