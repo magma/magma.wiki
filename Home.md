@@ -4,4 +4,9 @@ Magma is an open-source software platform that gives network operators an open, 
 
 In more approachable terms, Magma is a collection of software that makes running things like a cellular network affordable and customizable. With Magma's current rate of growth, increasing stability and reliability of the platform are huge wins.
 
-For more information consult the [Magma project documentation](https://docs.magmacore.org/docs/basics/introduction.html) or the [Magma Contributor Guide](https://github.com/magma/magma/wiki/Contributor-Guide).
+For more information consult one of the following resources.
+
+- [Magma website](https://magmacore.org/)
+- [Magma project documentation](https://docs.magmacore.org/docs/basics/introduction.html)
+- [Magma Contributor Guide](https://github.com/magma/magma/wiki/Contributor-Guide) (the documentation your are currently viewing here in the GitHub Wiki)
+- [Magma Confluence](https://wiki.magmacore.org/)
