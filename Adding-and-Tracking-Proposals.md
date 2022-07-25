@@ -5,6 +5,9 @@ This document describes the process by which interested parties may propose chan
 To start, consider skimming the existing [Magma project proposals](https://github.com/magma/magma/issues?q=is%3Aissue+label%3A%22type%3A+proposal%22+).
 
 ## Overview
+
+> The current version of mermaid used by Github has a bug which does not support bottom-to-top sub-diagrams well.
+
 ```mermaid
 graph TD
     Start[Contributer creates Issue with tag `type: proposal`] --> TSC["Public discussion with TSC. 1)"]
