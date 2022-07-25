@@ -19,7 +19,7 @@ graph TD
     withdrawn --> close
     rejected --> close
 
-    subgraph "Iterate on"
+    subgraph Iteration
         direction BT
         doc -->refinement["Developer provides additional information 2)"]
         refinement --> feedback["Await reaction 3)"]
