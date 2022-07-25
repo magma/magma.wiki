@@ -5,41 +5,45 @@ This document describes the process by which interested parties may propose chan
 To start, consider skimming the existing [Magma project proposals](https://github.com/magma/magma/issues?q=is%3Aissue+label%3A%22type%3A+proposal%22+).
 
 ## Overview
+```mermaid
+graph TD
+    Start[Contributer creates Issue with tag `type: proposal`] --> TSC["Public discussion with TSC. 1)"]
+    TSC --> result[Documentation of the discussion result on the issue.]
+    result --> void{ }
 
+    void -->|accepted| accepted[Label issue with `status: accepted`]
+    void -->|withdrawn| withdrawn[Label issue with `status: withdrawn`]
+    void -->|rejected| rejected[Label issue with `status: rejected`]
+
+    accepted --> close[Close the issue]
+    withdrawn --> close
+    rejected --> close
+
+    subgraph design [ ]
+        direction BT
+        doc -->refinement["Developer provides additional information 2)"]
+        refinement --> feedback["Await reaction 3)"]
+    end
+
+    void -->|design doc| doc[Label issue with `status: needs design doc`]
+    feedback --> TSC
 ```
-        ┌────────────────────────────┐                                                 
-        │ Issue with `proposal` tag  │                                                 
-        │   created by contributor   │                                                 
-        └───────────┬────────────────┘                                                 
-                    │                                                                  
-        ┌───────────▼────────────────┐                                                 
-        │ Discussion in public venue ◀──────────────────────┐                          
-        │    by TSC (TSC meeting,    │                      │                          
-        │  #governance-tsc slack or  │                      │                          
-        │magma-tsc-voting@lists.magma│      ┌───────────────┴─────────────────────────┐
-        │core.org). Notes on outcome │      │await one or more of:                    │
-        │  are posted to GH Issue.   │      │- PR merge of new or updated design doc  │
-        └───────────┬────────────────┘      │- reply on GH Issue by proposer          │
-                    │                       │- community comment on GH Issue          │
-                    │                       └───────────────▲─────────────────────────┘
-                    │                                       │                          
-                    │                                       │                          
-                    │                           ┌───────────┴──────────────────────┐   
-                    ▼                           │TSC notes need for:               │   
-                    Λ                           │- a design doc or                 │   
-                   ╱ ╲                          │- revision to design doc or       │   
-                  ▕   ▏────────────────────────▶│- further community discussion or │   
-                   ╲ ╱                          │- proposer response               │   
-                    V                           │                                  │   
-                    │                           └──────────────────────────────────┘   
-           ┌────────┴─────────────┬───────────────────────┐                            
-           ▼                      ▼                       ▼                            
-┌────────────────────┐ ┌─────────────────────┐ ┌────────────────────┐                  
-│ label: `proposal:  │ │       label:        │ │       label:       │                  
-│     accepted`      │ │`proposal: withdrawn`│ │`proposal: rejected`│                  
-│  and close issue   │ │   and close issue   │ │  and close issue   │                  
-└────────────────────┘ └─────────────────────┘ └────────────────────┘                              
-```
+
+With the following footnotes:
+1) Communication channels can be:
+    - TSC meeting
+    - `#governance-tsc` Slack channel
+    - magma-tsc-voting@lists.magmacore.org
+1) Additional information can be in the for of:
+    - a design document,
+    - revision to design document,
+    - further community discussion,
+    - proposer response on the issue.
+1) The reaction may include
+    - PR merge of new or updated design document,
+    - reply on Github Issue by proposer
+    - community comment on Github Issue
+
 
 ### Acceptance
 
