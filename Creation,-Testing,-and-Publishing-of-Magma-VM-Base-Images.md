@@ -57,3 +57,7 @@ The uploaded box must be published/released by a developer holding admin rights 
 ## 5. Adapt the Vagrantfile
 
 In order to download the new build by default, a PR containing the new version of the uploaded box in the lte/gateway/Vagrantfile is needed.
+
+## 6. Adapt the github workflow caches
+
+The VMs are cached in github to avoid rate limits with the vagrant cloud. The cache keys for the updated VMs have to be updated (new version) for them to be re-cached. Full-text search the repo for ~/vagrant.d/boxes for occurrences.
