@@ -56,7 +56,7 @@ The uploaded box must be published/released by a developer holding admin rights 
 
 ## 5. Adapt the Vagrantfile
 
-In order to download the new build by default, a PR containing the new version of the uploaded box in the lte/gateway/Vagrantfile is needed.
+In order to download the new build by default, a PR containing the new version of the uploaded box in the `lte/gateway/Vagrantfile` is needed.
 
 ## 6. Adapt the github workflow caches
 
