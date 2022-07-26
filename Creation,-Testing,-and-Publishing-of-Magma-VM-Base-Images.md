@@ -60,4 +60,4 @@ In order to download the new build by default, a PR containing the new version o
 
 ## 6. Adapt the github workflow caches
 
-The VMs are cached in github to avoid rate limits with the vagrant cloud. The cache keys for the updated VMs have to be updated (new version) for them to be re-cached. Full-text search the repo for ~/vagrant.d/boxes for occurrences.
+The VMs are cached in github to avoid rate limits with the vagrant cloud. The cache keys for the updated VMs have to be updated (new version) for them to be re-cached. Full-text search the repo for `~/vagrant.d/boxes` for occurrences.
