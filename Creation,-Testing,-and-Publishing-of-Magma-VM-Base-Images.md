@@ -39,7 +39,7 @@ For Vagrant to know about the base image, it has to be registered first.
 HOST [magma/lte/gateway]$ vagrant box add path/to/box.box --name <name>
 ```
 
-Check the list of VMs with vagrant box list and adapt the respective "`vm.box = <name>`" and "`vm.box_version = <version>`" in the `lte/gateway/Vagrantfile` with this information.
+Check the list of VMs with vagrant box list and adapt the respective "`vm.box = <name>`" and "`vm.box_version = <version>`" in the `lte/gateway/Vagrantfile` with this information. You may have to remove the `vm.box_version` constraint to get it to run a local box, otherwise there will be a Ruby error.
 
 The VM can now be booted. Perform all the respective unit and/or integration tests in the new environment.
 
