@@ -1,4 +1,4 @@
-# Contributing
+# Magma project overview
 
 Magma is an open-source software platform that gives network operators an open, flexible, and extendable mobile core network solution. Our mission is to connect the world to a faster network by enabling service providers to build cost-effective and extensible carrier-grade networks.
 
