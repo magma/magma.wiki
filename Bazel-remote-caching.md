@@ -17,8 +17,8 @@ graph TD;
     A--No-->C[Disk cache is the default.];
     B[Do you have the remote cache password?]--Yes-->D;
     B --No-->H[Use...];
-    D --Yes-->G[bazel/scripts/remote_cache_bazelrc_setup.sh CACHE_KEY 'false' PASSWORD];
-    D[Do you need to use sudo?]--No---> E[bazel/scripts/remote_cache_bazelrc_setup.sh CACHE_KEY 'true' PASSWORD];
+    D --Yes--->G[bazel/scripts/remote_cache_bazelrc_setup.sh CACHE_KEY 'false' PASSWORD];
+    D[Do you need to use sudo?]--No----> E[bazel/scripts/remote_cache_bazelrc_setup.sh CACHE_KEY 'true' PASSWORD];
     H--Yes-->M[bazel/scripts/remote_cache_bazelrc_setup.sh CACHE_KEY 'false'];
     H[Do you need to use sudo?]--No---> K[bazel/scripts/remote_cache_bazelrc_setup.sh CACHE_KEY 'true'];
 ```
