@@ -16,11 +16,15 @@ graph TD;
     A[Do you want to use the remote cache?]--Yes-->B;
     A--No-->C[Disk cache is the default.];
     B[Do you have the remote cache password?]--Yes-->D;
-    B --No-->H[Use...];
+    B --No-->H;
     D --Yes--->G[bazel/scripts/remote_cache_bazelrc_setup.sh CACHE_KEY 'false' PASSWORD];
     D[Do you need to use sudo?]--No----> E[bazel/scripts/remote_cache_bazelrc_setup.sh CACHE_KEY 'true' PASSWORD];
     H--Yes-->M[bazel/scripts/remote_cache_bazelrc_setup.sh CACHE_KEY 'false'];
     H[Do you need to use sudo?]--No---> K[bazel/scripts/remote_cache_bazelrc_setup.sh CACHE_KEY 'true'];
+    style G fill:#933,stroke:#333,stroke-width:4px
+    style E fill:#933,stroke:#333,stroke-width:4px
+    style M fill:#933,stroke:#333,stroke-width:4px
+    style K fill:#933,stroke:#333,stroke-width:4px
 ```
 
 ### Download optimization in CI
