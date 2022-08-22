@@ -1,4 +1,4 @@
-The remote cache feature in Bazel allows to use pre-build caches from remote locations to accelerate builds. Our current remote cache setup resides in AWS. By default this feature is currently only used in CI. This is because the needed bandwidth can not be assumed in local setups and because of AWS costs.
+The remote cache feature in Bazel allows to use pre-built caches from remote locations to accelerate builds. Our current remote cache setup resides in AWS. By default this feature is currently only used in CI. This is because the needed bandwidth can not be assumed in local setups and because of AWS costs.
 
 ### How to set up the remote cache for bazel
 
