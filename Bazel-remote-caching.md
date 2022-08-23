@@ -21,10 +21,10 @@ graph TD;
     D[Do you need to use sudo?]--No----> E[bazel/scripts/remote_cache_bazelrc_setup.sh CACHE_KEY 'true' PASSWORD];
     H--Yes-->M[bazel/scripts/remote_cache_bazelrc_setup.sh CACHE_KEY 'false'];
     H[Do you need to use sudo?]--No---> K[bazel/scripts/remote_cache_bazelrc_setup.sh CACHE_KEY 'true'];
-    style G fill:#933,stroke:#555,stroke-width:4px
-    style E fill:#933,stroke:#555,stroke-width:4px
-    style M fill:#933,stroke:#555,stroke-width:4px
-    style K fill:#933,stroke:#555,stroke-width:4px
+    style G fill:#FDD,stroke:#555,stroke-width:4px
+    style E fill:#FDD,stroke:#555,stroke-width:4px
+    style M fill:#FDD,stroke:#555,stroke-width:4px
+    style K fill:#FDD,stroke:#555,stroke-width:4px
 ```
 
 ### Download optimization in CI
