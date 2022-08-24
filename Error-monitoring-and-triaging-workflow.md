@@ -2,7 +2,7 @@
 
 [Sentry](https://sentry.io/organizations/lf-9c/projects/) is the error monitoring platform used within the project. It gathers and groups errors (called *events* in Sentry) it receives. Grouped events are called *issue* on Sentry. Each event comes with context information, e.g. tags and *breadcrumbs* (trail of events preceding the error).
 
-You need to have permissions to access the [Magma Sentry](https://sentry.io/organizations/lf-9c/projects/).
+You need to have permissions to access the [Magma Sentry](https://sentry.io/organizations/lf-9c/projects/). See [the documentation](https://docs.magmacore.org/docs/lte/configure_sentry) on how to enable Sentry for an AGW.
 
 We distinguish two types of errors, **platform errors** and **application errors**.
 Magma's Sentry is dedicated to detection and monitoring of platform errors.
