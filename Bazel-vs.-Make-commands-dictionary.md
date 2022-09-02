@@ -3,7 +3,9 @@
 ## Motivation
 For the switchover from Make/CMake to Bazel in the Magma AGW this page aims to list the Bazel commands that replace the Make commands.
 
-Until the switchover this is still a work in progress. For some of the more complicated commands convenient aliases will be created.
+### :warning: Note:
+* Until the switchover this is still a work in progress. 
+* For some of the more complicated commands convenient aliases will be created.
 
 ### The dictionary for the `lte/gateway/Makefile`
 
