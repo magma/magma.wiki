@@ -15,7 +15,6 @@ For general notes on how to specify targets in bazel see: https://bazel.build/ru
 :-----:|:-----:|:-----:
 `make (all)`/`make build`|`bazel build $(bazel query "kind(.*_binary, //orc8r/... union //lte/... union //feg/...)")`|Build all magma services
 `make base_coverage`|Not necessary (use e.g. `bazel coverage //lte/gateway/...`)|Generate complete code structural information prior to any test execution
-`make benchmark_pb`|❓ (Status unclear)|Benchmark ProtoBuf, same as `build_oai` but with `-DMME_BENCHMARK=True`
 `make build_%`|`bazel build //target/path:service_name`|Build a given service
 `make build_c`|`bazel build $(bazel query 'kind(cc_binary, //...)')`|Build all C/C++ services
 `make build_common`|`bazel build //orc8r/gateway/c/common/...`|Build shared libraries
