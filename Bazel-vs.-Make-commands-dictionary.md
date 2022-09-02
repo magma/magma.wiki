@@ -29,7 +29,7 @@ For the switchover from Make/CMake to Bazel in the Magma AGW this page aims to l
 `make clean_python`|Not necessary|Clean Python-only builds
 `make coverage`|`bazel coverage //lte/gateway/...`|Combines results of other coverage calls (Not necessary anymore, can be replaced by bazel coverage)
 `make coverage_oai`|`bazel coverage //lte/gateway/c/core/...`|Generate OAI coverage data
-`make format_all`|(Not yet supported)| 
+`make format_all`|(:x: Not yet supported)| 
 `make restart`|`sudo service magma@* stop && sudo service magma@magmad start`|Restart all services
 `make run`|`bazel build $(bazel query "kind(.*_binary, //orc8r/... union //lte/... union //feg/…)") && sudo service magma@* stop && sudo service magma@magmad start`|Build and run all services
 `make start`|`sudo service magma@magmad start`|Start all services
@@ -55,7 +55,7 @@ For the switchover from Make/CMake to Bazel in the Magma AGW this page aims to l
 `make test_all`|`bazel test //lte/gateway/python/… && bazel/scripts/run_sudo_tests.sh`|Run python unit and sudo tests
 `make unit_tests`|`bazel test //orc8r/gateway/python/… //lte/gateway/python/… `|Run all python unit tests
 `make coverage`|Not necessary (use e.g. `bazel coverage //lte/gateway/...`)|Install pip packages
-`make check`|(Not yet supported)|Check codestyle and linter
+`make check`|(:x: Not yet supported)|Check codestyle and linter
 `make clean`|`bazel clean` (should not be needed)|Clean outputs
 
 ### The dictionary for the `lte/gateway/python/integ_tests/Makefile`
