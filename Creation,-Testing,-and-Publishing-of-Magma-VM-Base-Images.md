@@ -2,9 +2,9 @@ The VMs used in Magma are handled with Vagrant. During usage, they are build on 
 
 ## 0. If you plan to upgrade to a new distribution version or different linux distribution
 
-The magmacore artifactory must support this operating system / version!
+> :warning: The magmacore artifactory must support this operating system / version!
 
-As a first stept, prepare a manual test with the new OS version by changing the corresponding "`vm.box`" entry in `lte/gateway/Vagrantfile` to the generic target one (e.g. "`ubuntu/focal64`")  and adapt the box version to the one stated in the corresponding Vagrant Cloud account. Find the ansible playbook of the VM and set "`preburn = true`" and "`full_provision = false`". Boot the VM with these settings.
+As a first stept, prepare a manual test with the new OS version by changing the corresponding `vm.box` entry in `lte/gateway/Vagrantfile` to the generic target one (e.g. `ubuntu/focal64`)  and adapt the box version to the one stated in the corresponding Vagrant Cloud account. Find the ansible playbook of the VM and set `preburn = true` and `full_provision = false`. Boot the VM with these settings.
 
 ```
 HOST [magma/lte/gateway]$ vagrant up <name>`
@@ -20,7 +20,7 @@ Fix possible issues (missing packages, changed dependencies, removed deprecatio
 
 ## 1. Add your changes and run smoke test
 
-For feature changes start again with  "`preburn = true`" and "`full_provision = false`".  You can now edit the ansible playbooks to make the changes you want for the VM. The two boot steps are the same as above. Test all features / possible use-cases for the VM.
+For feature changes start again with `preburn = true` and `full_provision = false`. You can now edit the ansible playbooks to make the changes you want for the VM. The two boot steps are the same as above. Test all features / possible use-cases for the VM.
 
 
 ## 2. Package the VM to create a new base image
@@ -39,7 +39,7 @@ For Vagrant to know about the base image, it has to be registered first.
 HOST [magma/lte/gateway]$ vagrant box add path/to/box.box --name <name>
 ```
 
-Check the list of VMs with vagrant box list and adapt the respective "`vm.box = <name>`" and "`vm.box_version = <version>`" in the `lte/gateway/Vagrantfile` with this information. You may have to remove the `vm.box_version` constraint to get it to run a local box, otherwise there will be a Ruby error.
+Check the list of VMs with vagrant box list and adapt the respective `vm.box = <name>` and `vm.box_version = <version>` in the `lte/gateway/Vagrantfile` with this information. You may have to remove the `vm.box_version` constraint to get it to run a local box, otherwise there will be a Ruby error.
 
 The VM can now be booted. Perform all the respective unit and/or integration tests in the new environment.
 
