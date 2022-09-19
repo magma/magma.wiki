@@ -25,7 +25,7 @@ For feature changes start again with `preburn = true` and `full_provision = fals
 
 ## 2. Package the VM to create a new base image
 
-The packaging process is done via packer, for installation see https://www.packer.io/downloads. When updating the VM OS: adapt `boot_command`, `iso_url`, `iso_checksum`, etc for the new OS in the corresponding JSON in `orc8r/tools/packer` (some templates can be found [here](https://github.com/chef/bento/tree/main/packer_templates)).
+The packaging process is done via [Packer](https://www.packer.io/). When updating the VM OS: adapt `boot_command`, `iso_url`, `iso_checksum`, etc. for the new OS in the corresponding JSON in `orc8r/tools/packer` (some templates can be found [here](https://github.com/chef/bento/tree/main/packer_templates)).
 
 ```
 HOST [magma/orc8r/tools/packer]$ packer build <JSON-file>.json
