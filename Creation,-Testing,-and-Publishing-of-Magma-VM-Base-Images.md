@@ -4,7 +4,7 @@ The VMs used in Magma are handled with Vagrant. During usage, they are build on 
 
 > :warning: The magmacore artifactory must support this operating system / version!
 
-As a first stept, prepare a manual test with the new OS version by changing the corresponding `vm.box` entry in `lte/gateway/Vagrantfile` to the generic target one (e.g. `ubuntu/focal64`)  and adapt the box version to the one stated in the corresponding Vagrant Cloud account. Find the ansible playbook of the VM and set `preburn = true` and `full_provision = false`. Boot the VM with these settings.
+As a first stept, prepare a manual test with the new OS version by changing the corresponding `vm.box` entry in `lte/gateway/Vagrantfile` to the generic target one (e.g. `ubuntu/focal64`) and adapt the box version to the one stated in the corresponding Vagrant Cloud account. Find the ansible playbook of the VM and set `preburn = true` and `full_provision = false`. Boot the VM with these settings.
 
 ```
 HOST [magma/lte/gateway]$ vagrant up <name>`
