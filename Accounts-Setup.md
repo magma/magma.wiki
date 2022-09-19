@@ -1,3 +1,7 @@
+### Slack
+
+- Get an invitation to [Magma workspace](https://magmacore.slack.com) on Slack:  [Join magmacore](https://join.slack.com/t/magmacore/shared_invite/zt-g76zkofr-g6~jYiS3KRzC9qhAISUC2A)
+
 ### GitHub Setup
 
 - Create a GitHub account if you don't have already. [github.com/signup](https://github.com/signup)
