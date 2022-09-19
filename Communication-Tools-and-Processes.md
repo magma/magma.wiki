@@ -40,3 +40,8 @@ Magma uses [GH Issues](https://github.com/magma/magma/issues) for a variety of p
 ## Github Discussions
 
 [GH Discussions](https://github.com/magma/magma/discussions) may be a good starting point for certain types of questions.  They are more durable and discoverable.  If you have a problem, you might start by searching here, or post a question.  If you want to propose some change to Magma, you might also begin here to see if there is a related historical discussion - or open a discussion yourself to get feedback on the idea before beginning the [Proposal Process](../wiki/Adding-and-Tracking-Proposals).
+
+## Mailing Lists
+
+- Join [magma-dev](https://groups.google.com/forum/#!forum/magma-dev) for technical discussions
+- Join [magma-announce](https://groups.google.com/forum/#!forum/magma-announce) for announcements
