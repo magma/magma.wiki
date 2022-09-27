@@ -129,7 +129,7 @@ Detailed explanation on how to change the system resources can be found in the [
 Different build targets in Magma require different resources, e.g.
 
 - 7 GB RAM are required for `make test_oai` and `make build_oai` within `lte/gateway/`, while
-- 12 GB RAM are required from `make test_connection_manager` within `lte/gateway/`.
+- 12 GB RAM are required from `make test_session_manager` within `lte/gateway/`.
 
 #### Troubleshooting
 
