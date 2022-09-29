@@ -37,3 +37,25 @@ graph TD;
     E[Is a 'bazel run' executed?] --Yes--> F[ '--remote_download_toplevel' should be used. ];
     E--No-->I['--remote_download_minimal' should be used.];
 ```
+
+### Solving breaking changes in remote caches
+
+#### How can this happen?
+
+If, for example, the version of a dev library that is installed externally (not via Bazel) is changed. Lets say `folly-dev` was downgraded from `0.58` to `0.57` in the Bazel base image.
+
+The caches are used in CI in various workflows. On the Bazel base image for example in `bazel.yml` with the cache "bazel-base-image". The cache contains artifacts where `folly-dev` `0.58` is linked. This information is **not** included in the respective cache keys. This is, if the workflow runs on a Bazel base container using `folly-dev` `0.57` then linking the artifacts will fail.
+
+#### How to solve this?
+
+This needs to be done in three steps where each step is represented by a PR.
+
+1. In all workflows where the affected caches are used change in `BAZEL_BASE_IMAGE: "ghcr.io/magma/magma/bazel-base:latest"` "latest" to the respective sha that is currently tagged as "latest", e.g., "sha-4a878d8". Find the sha values [here](https://github.com/magma/magma/pkgs/container/magma%2Fbazel-base). Why?: This makes sure that all PRs created from this moment on will use the unchanged and working Bazel base image.
+
+2. Wait an appropriate number of days (all PRs created before 1. are rebased), e.g., three working days. Create a PR with the respective change, e.g, change the `folly-dev` version in the Bazel base image. Note: After the merge the new Bazel base image is created and is tagged as latest. All workflows will still use the old image tagged by the explicit sha.
+
+3. Directly after 2. is merged and the new Bazel base image is successfully created, change the tag in all workflows back to "latest" and change the cache key, e.g., from "CACHE_KEY: bazel-base-image" to "CACHE_KEY: bazel-base-image-sha-c4de1e5". (Note "sha-c4de1e5" is the sha of the image created after 2. was merged.) Note: after the first master workflow runs using the new cache key, the respective cache is created from scratch. This is, these runs can take a while. Optionally this can be done before on a local setup if the password is available.
+
+#### Naming of the cache key
+
+We use the cache name followed by the sha of the oldest image that works with the caches. For example: "bazel-base-image-sha-c4de1e5". This references the cache that is used for the Bazel base image and makes clear that the image "sha-c4de1e5" is the first one that is compatible to this cache.
