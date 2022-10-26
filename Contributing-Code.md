@@ -183,11 +183,11 @@ To add a blocking check,
 2. File a proposal to outline the motivation and any relevant timelines and assign to a relevant codeowner or TSC ([An example proposal](https://github.com/magma/magma/issues/7774))
 3. Once the proposal is accepted, announce the plan in [#dev](https://magmacore.slack.com/archives/C018J8UMGMR) and coordinate with one of the [repo admins](https://github.com/orgs/magma/teams/repo-magma-admin/members) to make the switch.
 
-#### Naming conventions
+### Naming conventions
 
 The convention for naming new workflows is as follows:
 
-_{component} {verbs} {additions}_
+__{component} {verbs} {additions}__
 
 with
 
