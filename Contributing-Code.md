@@ -183,6 +183,26 @@ To add a blocking check,
 2. File a proposal to outline the motivation and any relevant timelines and assign to a relevant codeowner or TSC ([An example proposal](https://github.com/magma/magma/issues/7774))
 3. Once the proposal is accepted, announce the plan in [#dev](https://magmacore.slack.com/archives/C018J8UMGMR) and coordinate with one of the [repo admins](https://github.com/orgs/magma/teams/repo-magma-admin/members) to make the switch.
 
+#### Naming conventions
+
+The convention for naming new workflows is as follows:
+
+_{component} {verbs} {additions}_
+
+with
+
+- {component} in AGW, CWAG, Docs, DP, FeG, Magma, NMS, Orc8r, PR
+- {verbs} in Analyse, Backport, Build, Check, Deploy, Format, Generate, Lint, Promote, Publish, Test
+- {addition} being a short descriptive addition 
+
+Rules and notes:
+- All words in the name should be capitalized.
+- {component}:
+  - Exactly one component should be chosen for every workflow.
+  - "Magma" is intended for workflows relating to multiple Magma components.
+  - "PR" is intended for workflows that interact with pull requests.
+- {verbs}:
+  - In the case that multiple verbs are applicable, the last separator should be an ampersand with one space each side, while any other separator should be a comma followed by one space, e.g. `Build & Test`, `Lint, Build & Test`
 
 # Action on blocked CI
 
