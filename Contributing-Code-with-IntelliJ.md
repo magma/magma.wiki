@@ -23,5 +23,5 @@ NOTE: a minority of tests require a running Postgres instance, and will otherwis
 
 ## Python Setup
 
-Set the Python SDK Path to sftp://vagrant@localhost:2222/home/vagrant/build/python/bin/python
+In the VM, execute `rm -rf ~/python_ide_env && cd $MAGMA_ROOT && bazel run //dev_tools:python_env ~/python_ide_env`. Set the Python SDK Path to sftp://vagrant@localhost:2222/home/vagrant/python_ide_env/bin/python
 This requires IntelliJ IDEA Ultimate.
