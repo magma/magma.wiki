@@ -5,8 +5,7 @@ For the switchover from Make/CMake to Bazel in the Magma AGW this page aims to l
 
 For general notes on how to specify targets in bazel see: https://bazel.build/run/build#specifying-build-targets
 
-### :warning: Note:
-* Until the switchover this is still a work in progress. 
+### :warning: Note: 
 * For some of the more complicated commands convenient aliases will be created.
 
 ### The dictionary for the `lte/gateway/Makefile`
