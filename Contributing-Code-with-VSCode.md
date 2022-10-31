@@ -176,12 +176,12 @@ If you see errors about clangd, try the following:
 
 #### In Remote SSH + Magma VM
 
-First SSH into your VM and run `magtivate`. This will setup a virtual Python environment we will need.
+First SSH into your VM and run `rm -rf ~/python_ide_env && cd $MAGMA_ROOT && bazel run //dev_tools:python_env ~/python_ide_env`. This will setup a virtual Python environment we will need.
 
 Follow the following steps to enable code completion and navigation
 
 1. Open the command palette (**Command+Shift+P**)
-2. Select **Python: Select interpreter** and choose `magma` and the default Python interpreter (`~/build/python/bin/python`)
+2. Select **Python: Select interpreter** and choose `magma` and the default Python interpreter (`~/python_ide_env/bin/python`)
 3. Run **Python: Build Workplace Symbols** via the command palette
 
 Additional features such as formatting on save is enabled for the Python source files.
@@ -190,7 +190,7 @@ Additional features such as formatting on save is enabled for the Python source 
 
 Python code navigation, code completion, formatting on save and other supporting features are available in the DevContainer by default. VS Code might prompt you to reload the window to activate the Pylance extension. This is necessary to enable code navigation and the like.
 
-Be aware that by default the selected Python Interpreter is the one from a virtual Python environment. Also, by default, every Terminal window that is opened while this interpreter is selected, will source the virtual environment. Of course you can deactivate the environment by running `deactivate`. Conversely, if you open a Terminal window while the virtual env interpreter is not selected, the environment won't be sourced automatically. You can acitvate it with the `magtivate` command.   
+Be aware that by default the selected Python Interpreter is the one from a virtual Python environment. Also, by default, every Terminal window that is opened while this interpreter is selected, will source the virtual environment. Of course you can deactivate the environment by running `deactivate`. Conversely, if you open a Terminal window while the virtual env interpreter is not selected, the environment won't be sourced automatically. You can activate it with the command `source ~/python_ide_env/bin/activate`.
 
 ### Building and testing with Bazel
 
