@@ -59,3 +59,8 @@ This needs to be done in three steps where each step is represented by a PR.
 #### Naming of the cache key
 
 We use the cache name followed by the sha of the oldest image that works with the caches. For example: "bazel-base-image-sha-c4de1e5". This references the cache that is used for the Bazel base image and makes clear that the image "sha-c4de1e5" is the first one that is compatible to this cache.
+
+### Service administration
+
+The remote cache is deployed to AWS with Terraform. The Terraform code lives in the `ci_infra` repository of the Magma Github organization, in the folder `bazel/remote_caching`. The remote cache is deployed as ECS service, currently in us-east-1. You can use Cloudwatch Logs to see the server logs, and Cloudwatch Container Insights to take a look at resource consumption.
+
