@@ -1,6 +1,6 @@
 ### Slack
 
-- Get an invitation to [Magma workspace](https://magmacore.slack.com) on Slack:  [Join magmacore](https://join.slack.com/t/magmacore/shared_invite/zt-g76zkofr-g6~jYiS3KRzC9qhAISUC2A)
+- Get an invitation to [Magma workspace](https://magmacore.slack.com) on Slack:  [Join magmacore](http://slack.magmacore.org/)
 
 ### GitHub Setup
 
