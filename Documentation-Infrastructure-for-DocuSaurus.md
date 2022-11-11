@@ -15,6 +15,7 @@ The DocuSaurus source code can be found in the [`docs/` folder](https://github.c
 - There is another deployment to `https://magma.github.io/magma`.
 - :warning: Accessing `https://magma.github.io/` will result in a 404.
 One point where this is configured is in the respective [`docusaurus-workflow.yml`](https://github.com/magma/magma/blob/5d3041e8001d72c767ab90e2b376411744df4117/.github/workflows/docusaurus-workflow.yml#L26). However, there might be more duplicated configurations somewhere in the JavaScript code.
+- The deployment seems to have the base URL hard coded somewhere, because the search always provides links to https://docs.magmacore.org/ and not itself. However, "normal" navigation works fine.
 
 #### Github action workflows
 
