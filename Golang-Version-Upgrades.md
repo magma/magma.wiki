@@ -1,6 +1,7 @@
 Major version upgrades of Go have been a significant challenge in the past:
 * [Upgrade to 1.13](https://github.com/magma/magma/pull/2331)
 * [Upgrade to 1.18](https://github.com/magma/magma/pull/12151)
+* [Upgrade to 1.19](https://github.com/magma/magma/pull/14366)
 
 This page will give an overview of the necessary steps for such an upgrade.
 
