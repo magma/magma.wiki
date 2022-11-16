@@ -14,6 +14,8 @@ Visual Studio Code is available for downloads at [their official website](https:
 - Heavy CPU load of process `rg`:
   - Solution: set [`"search.followSymlinks": false`](https://github.com/microsoft/vscode/wiki/Search-Issues#slow-search-rg-running-for-a-long-time-or-consuming-lots-of-cpumemory)
   - https://github.com/microsoft/vscode/issues/98594
+- The DevContainer image is not the one, you expect it to be:
+  - [Rebuild you DevContainer](https://code.visualstudio.com/docs/devcontainers/containers)
 
 ## Opening up a VSCode workspace
 
