@@ -12,7 +12,7 @@ For general notes on how to specify targets in bazel see: https://bazel.build/ru
 
 **Make command**|**Bazel command**|**Description**
 :-----:|:-----:|:-----:
-`make (all)`/`make build`|`magma-build-agw` (VM only), `bazel build `bazel query "attr(tags, \"service\|util_script\", kind(.*_binary, //orc8r/... union //lte/... union //feg/... except //lte/gateway/c/core:mme_oai))"` |Build all magma services
+`make (all)`/`make build`|`magma-build-agw` (VM only) |Build all magma services
 `make base_coverage`|Not necessary (use e.g. `bazel coverage //lte/gateway/...`)|Generate complete code structural information prior to any test execution
 `make build_%`|`bazel build //target/path:service_name`|Build a given service
 `make build_c`|`bazel build $(bazel query 'kind(cc_binary, //...)')`|Build all C/C++ services
