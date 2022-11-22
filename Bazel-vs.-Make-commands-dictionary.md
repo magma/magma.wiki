@@ -31,7 +31,7 @@ For general notes on how to specify targets in bazel see: https://bazel.build/ru
 `make coverage_oai`|`bazel coverage //lte/gateway/c/core/...`|Generate OAI coverage data
 `make format_all`|(:x: Not yet supported)| 
 `make restart`|`sudo service magma@* stop && sudo service magma@magmad start`|Restart all services
-`make run`|`bazel build $(bazel query "kind(.*_binary, //orc8r/... union //lte/... union //feg/...)") && sudo service magma@* stop && sudo service magma@magmad start`|Build and run all services
+`make run`| No direct analog, please follow the steps outlined in the [docs](https://magma.github.io/magma/docs/next/lte/s1ap_tests#directly-compiling-services). |Build and run all services
 `make start`|`sudo service magma@magmad start`|Start all services
 `make status`|`sudo service magma@* status`|Status of all services
 `make stop`|`sudo service magma@* stop`|Stop all services
