@@ -12,7 +12,7 @@ For general notes on how to specify targets in bazel see: https://bazel.build/ru
 
 **Make command**|**Bazel command**|**Description**
 :-----:|:-----:|:-----:
-`make (all)`/`make build`|`bazel build $(bazel query "kind(.*_binary, //orc8r/... union //lte/... union //feg/...)")`|Build all magma services
+`make (all)`/`make build`|`magma-build-agw`|Build all magma services
 `make base_coverage`|Not necessary (use e.g. `bazel coverage //lte/gateway/...`)|Generate complete code structural information prior to any test execution
 `make build_%`|`bazel build //target/path:service_name`|Build a given service
 `make build_c`|`bazel build $(bazel query 'kind(cc_binary, //...)')`|Build all C/C++ services
@@ -30,11 +30,11 @@ For general notes on how to specify targets in bazel see: https://bazel.build/ru
 `make coverage`|`bazel coverage //lte/gateway/...`|Combines results of other coverage calls (Not necessary anymore, can be replaced by bazel coverage)
 `make coverage_oai`|`bazel coverage //lte/gateway/c/core/...`|Generate OAI coverage data
 `make format_all`|(:x: Not yet supported)| 
-`make restart`|`sudo service magma@* stop && sudo service magma@magmad start`|Restart all services
+`make restart`|`magma-restart`|Restart all services
 `make run`| No direct analog, please follow the steps outlined in the [docs](https://magma.github.io/magma/docs/next/lte/s1ap_tests#directly-compiling-services). |Build and run all services
-`make start`|`sudo service magma@magmad start`|Start all services
-`make status`|`sudo service magma@* status`|Status of all services
-`make stop`|`sudo service magma@* stop`|Stop all services
+`make start`|`magma-start`|Start all services
+`make status`|`magma-status`|Status of all services
+`make stop`|`magma-stop`|Stop all services
 `make test`|`bazel test //lte/gateway/...`|Run all tests in this folder
 `make test_%`|`bazel test //target/path/...`|Run tests for a service
 `make test_c`|`bazel test $(bazel query 'kind(cc_*, //...)')`|Run all C/C++ tests
