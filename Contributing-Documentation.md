@@ -111,15 +111,15 @@ yarn run version X.Y.0  # e.g. version 1.5.0
 
 Commit all the new generated files and tweak the sidebars if you need to. Run `make dev` to preview your changes.
 
-# Versioning Workflow
+# Modifying the Documentation
 
-### Make changes
+### Making changes
 
 - Add a doc: add the doc to the appropriate path under `docs/readmes/`, then update `sidebars.json` to include the added doc
 - Update a current doc: edit the relevant doc under `docs/readmes/`
 - Update a versioned doc: first update the corresponding current doc, then edit the relevant doc under `docs/docusaurus/versioned_docs`
 
-### Precommit
+### Checking changes
 
 Before pushing, verify your Markdown passes the linter. This is enforced by the `markdown-lint` [CI check](https://docs.magmacore.org/docs/next/contributing/contribute_ci_checks). See [Markdownlint rules](https://github.com/DavidAnson/markdownlint/blob/main/doc/Rules.md) and [Magma's Markdownlint config](https://github.com/magma/magma/blob/master/docs/readmes/.markdownlint.yaml) for more info
 
@@ -130,7 +130,7 @@ cd ${MAGMA_ROOT}/docs && make precommit
 cd ${MAGMA_ROOT}/docs && make precommit_fix
 ```
 
-### View local changes
+### Viewing changes locally
 
 Generate and run a local server serving your changes
 
