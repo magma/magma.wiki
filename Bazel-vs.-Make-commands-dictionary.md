@@ -13,7 +13,7 @@ For general notes on how to specify targets in bazel see: https://bazel.build/ru
 **Make command**|**Bazel command**|**Description**
 :-----:|:-----:|:-----:
 `make (all)`/`make build`|`magma-build-agw` (VM only) |Build all magma services
-`make base_coverage`|Not necessary (use e.g. `bazel coverage //lte/gateway/...`)|Generate complete code structural information prior to any test execution
+`make base_coverage`|Not necessary (use e.g. `bazel coverage //lte/gateway/...` [1])|Generate complete code structural information prior to any test execution
 `make build_%`|`bazel build //target/path:service_name`|Build a given service
 `make build_c`|`bazel build $(bazel query 'kind(cc_binary, //...)')`|Build all C/C++ services
 `make build_common`|`bazel build //orc8r/gateway/c/common/...`|Build shared libraries
@@ -27,8 +27,8 @@ For general notes on how to specify targets in bazel see: https://bazel.build/ru
 `make clean`|`bazel clean` (should not be needed)|Clean all builds
 `make clean_envoy_controller`|Not necessary|Clean envoy controller build
 `make clean_python`|Not necessary|Clean Python-only builds
-`make coverage`|`bazel coverage //lte/gateway/...`|Combines results of other coverage calls (Not necessary anymore, can be replaced by bazel coverage)
-`make coverage_oai`|`bazel coverage //lte/gateway/c/core/...`|Generate OAI coverage data
+`make coverage`|`bazel coverage //lte/gateway/...`[1]|Combines results of other coverage calls (Not necessary anymore, can be replaced by bazel coverage)
+`make coverage_oai`|`bazel coverage //lte/gateway/c/core/...`[1]|Generate OAI coverage data
 `make format_all`|(:x: Not yet supported)| 
 `make restart`|`magma-restart`|Restart all services
 `make run`| No direct analog, please follow the steps outlined in the [docs](https://magma.github.io/magma/docs/next/lte/s1ap_tests#directly-compiling-services). |Build and run all services
@@ -54,7 +54,7 @@ For general notes on how to specify targets in bazel see: https://bazel.build/ru
 `make buildenv`|Not necessary|Set up python env with swagger, protos, patches
 `make test_all`|`bazel test //lte/gateway/python/... && bazel/scripts/run_sudo_tests.sh`|Run python unit and sudo tests
 `make unit_tests`|`bazel test //orc8r/gateway/python/... //lte/gateway/python/... `|Run all python unit tests
-`make coverage`|Not necessary (use e.g. `bazel coverage //lte/gateway/...`)|Install pip packages
+`make coverage`|Not necessary (use e.g. `bazel coverage //lte/gateway/...`[1])|Install pip packages
 `make check`|(:x: Not yet supported)|Check codestyle and linter
 `make clean`|`bazel clean` (should not be needed)|Clean outputs
 
@@ -70,4 +70,4 @@ For general notes on how to specify targets in bazel see: https://bazel.build/ru
 
 
 
-
+[1] Generated coverage data can be found in `$MAGMA_ROOT/bazel-out/_coverage/_coverage_report.dat`. The data can be further processed with, e.g., `genhtml` via `genhtml bazel-out/_coverage/_coverage_report.dat --output-directory path/to/output/directory`.
