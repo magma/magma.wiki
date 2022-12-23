@@ -10,7 +10,7 @@ As a first step, prepare a manual test with the new OS version by changing the c
 HOST [magma/lte/gateway]$ vagrant up <name>`
 ```
 
-After the initial boot, fully provision the VM by reverting the changes of the flags in the Ansible playbook.
+After the initial boot, shut down the VM via `vagrant halt <name>`, revert the changes of the flags in the Ansible playbook, and fully provision it.
 
 ```
 HOST [magma/lte/gateway]$ vagrant up <name> --provision && vagrant ssh <name>
