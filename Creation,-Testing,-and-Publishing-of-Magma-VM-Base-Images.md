@@ -20,7 +20,7 @@ Fix possible issues (missing packages, changed dependencies, removed deprecatio
 
 ## 1. Add your changes and run smoke test
 
-For feature changes start again with `preburn = true` and `full_provision = false`. You can now edit the Ansible playbooks to make the changes you want for the VM. The two boot steps are the same as above. Test all features / possible use-cases for the VM.
+For feature changes start again with `preburn = true` and `full_provision = false`. You can now edit the Ansible playbooks to make the changes you want for the VM. The two-step provisioning is the same as described above. Test all features / possible use-cases for the VM.
 
 
 ## 2. Package the VM to create a new base image
