@@ -50,23 +50,23 @@ The VM can now be booted. Perform all the respective unit and/or integration tes
 * S1AP LTE Integration Tests (also with a containerized AGW)
 * S1AP Federated Integration Tests
 * CWAG Integration Tests
-* Connect Orchestrator and build NMS along the [Quick Start Guide](https://magma.github.io/magma/docs/next/basics/quick_start_guide) 
+* Connect Orchestrator and build NMS along the [Quick Start Guide](https://magma.github.io/magma/docs/next/basics/quick_start_guide)
 
 ## 4. Publish the build artifact
 
-The Linux Foundation can provide the corresponding token for the upload of the base image to the Magmacore account in the vagrant cloud. The upload is done via a script. The VM's name and provider are extracted from the filename and the version number is set to the current date.
+The Linux Foundation can provide the corresponding token for the upload of the base image to the [Magmacore account](https://app.vagrantup.com/magmacore) in the vagrant cloud. The upload is done via a script. The VM's name and provider are extracted from the filename and the version number is set to the current date.
 
 ```
 HOST [magma/orc8r/tools/packer]$ export VAGRANT_CLOUD_TOKEN=<token>
 HOST [magma/orc8r/tools/packer]$ ./vagrant-box-upload.sh path/to/box.box
 ```
 
-The uploaded box must be published/released by a developer holding admin rights to the Magmacore Vagrant Cloud account.
+The uploaded box must be published/released by a developer holding admin rights to the Magmacore Vagrant Cloud account. This step is necessary for CI testing. A (buggy) uploaded box can be deleted via [vagrant cloud CLI](https://developer.hashicorp.com/vagrant/docs/cli/cloud), for example `vagrant cloud version delete magmacore/magma_dev $VERSION`.
 
 ## 5. Adapt the Vagrantfile
 
-In order to download the new build by default, a PR containing the new version of the uploaded box in the `lte/gateway/Vagrantfile` is needed.
+In order to download the new build by default, a PR containing the new version of the uploaded box in the `lte/gateway/Vagrantfile` is needed. The versions are timestamped to the upload date, e.g.`1.2.20221012`.
 
 ## 6. Adapt the Github workflow caches
 
-The VMs are cached in Github to avoid rate limits with the vagrant cloud. The cache keys for the updated VMs have to be updated (new version) for them to be re-cached. Full-text search the repository for `~/vagrant.d/boxes` for occurrences.
+The VMs are cached in Github to avoid rate limits with the vagrant cloud. The cache keys for the updated VMs have to be updated (new version) for them to be re-cached. Full-text search the repository for `~/vagrant.d/boxes` for occurrences (the cache in the CWF integ tests contain the trfserver) . For consistency, these caches are named after the VM versions.
