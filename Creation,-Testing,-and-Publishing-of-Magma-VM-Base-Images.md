@@ -25,25 +25,32 @@ For feature changes start again with `preburn = true` and `full_provision = fals
 
 ## 2. Package the VM to create a new base image
 
-The packaging process is done via [Packer](https://www.packer.io/). When updating the VM OS: adapt `boot_command`, `iso_url`, `iso_checksum`, etc. for the new OS in the corresponding JSON in `orc8r/tools/packer` (some templates can be found [here](https://github.com/chef/bento/tree/main/packer_templates)).
+The packaging process is done via [Packer](https://www.packer.io/). When updating the VM OS: adapt `boot_command`, `iso_url`, `iso_checksum`, etc. for the new OS in the corresponding JSON in `orc8r/tools/packer` (some templates can be found [here](https://github.com/chef/bento/tree/main/packer_templates)). All Ansible roles (even if its jobs are `full_provision`-only) must be included in the `"role_paths"` JSON entry.
 
 ```
 HOST [magma/orc8r/tools/packer]$ packer build <JSON-file>.json
 ```
 
-This packs the VM at its default path `magma/orc8r/tools/packer/builds/<name>.box
+This packs the VM at its default path `magma/orc8r/tools/packer/builds/<name>.box`.
 
 ## 3. Testing the new base image
 
 For Vagrant to know about the base image, it has to be registered first.
 
 ```
-HOST [magma/lte/gateway]$ vagrant box add path/to/box.box --name <name>
+HOST [magma/lte/gateway]$ vagrant box add path/to/box.box --name <name> --force
 ```
 
-Check the list of VMs with `vagrant box list` and adapt the respective `vm.box = <name>` and `vm.box_version = <version>` in the `lte/gateway/Vagrantfile` with this information. You may have to remove the `vm.box_version` constraint to get it to run a local box, otherwise there will be a Ruby error.
+Check the list of VMs with `vagrant box list` and adapt the respective `vm.box = <name>` and `vm.box_version = <version>` in the `lte/gateway/Vagrantfile` with this information (by default, `vm.box_version = 0` should do it). You may have to remove the `vm.box_version` constraint to get it to run a local box, otherwise there will be a Ruby error.
 
 The VM can now be booted. Perform all the respective unit and/or integration tests in the new environment.
+
+* AGW Unit Tests
+* AGW Sudo Python Tests
+* S1AP LTE Integration Tests (also with a containerized AGW)
+* S1AP Federated Integration Tests
+* CWAG Integration Tests
+* Connect Orchestrator and build NMS along the [Quick Start Guide](https://magma.github.io/magma/docs/next/basics/quick_start_guide) 
 
 ## 4. Publish the build artifact
 
