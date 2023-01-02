@@ -54,14 +54,14 @@ The VM can now be booted. Perform all the respective unit and/or integration tes
 
 ## 4. Publish the build artifact
 
-The Linux Foundation can provide the corresponding token for the upload of the base image to the [Magmacore account](https://app.vagrantup.com/magmacore) in the vagrant cloud. The upload is done via a script. The VM's name and provider are extracted from the filename and the version number is set to the current date.
+The Linux Foundation can provide the corresponding token for the upload of the base image to the [Magmacore account](https://app.vagrantup.com/magmacore) in the vagrant cloud. The upload is done via script which extracts the VM's name and provider from the filename and the version number from to the current date.
 
 ```
 HOST [magma/orc8r/tools/packer]$ export VAGRANT_CLOUD_TOKEN=<token>
 HOST [magma/orc8r/tools/packer]$ ./vagrant-box-upload.sh path/to/box.box
 ```
 
-The uploaded box must be published/released by a developer holding admin rights to the Magmacore Vagrant Cloud account. This step is necessary for CI testing. A (buggy) uploaded box can be deleted via [vagrant cloud CLI](https://developer.hashicorp.com/vagrant/docs/cli/cloud), for example `vagrant cloud version delete magmacore/magma_dev $VERSION`.
+In general, uploaded boxes must be published by a developer holding admin rights to the Magmacore Vagrant Cloud account. This step  necessary for CI testing. The `vagrant-box-upload.sh` script publishes boxes automatically. A (buggy) uploaded box can be deleted via [vagrant cloud CLI](https://developer.hashicorp.com/vagrant/docs/cli/cloud), for example `vagrant cloud version delete magmacore/magma_dev $VERSION`.
 
 ## 5. Adapt the Vagrantfile
 
