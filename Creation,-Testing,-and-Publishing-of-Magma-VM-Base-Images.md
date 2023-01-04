@@ -70,3 +70,7 @@ In order to download the new build by default, a PR containing the new version o
 ## 6. Adapt the Github workflow caches
 
 The VMs are cached in Github to avoid rate limits with the vagrant cloud. The cache keys for the updated VMs have to be updated (new version) for them to be re-cached. Full-text search the repository for `~/vagrant.d/boxes` for occurrences (the cache in the CWF integ tests contain the trfserver) . For consistency, these caches are named after the VM versions.
+
+## 7. GitHub workflow in CI
+
+A draft for a CI workflow to build, publish, and release a virtual machine can be found in [PR #14777](https://github.com/magma/magma/pull/14777).
