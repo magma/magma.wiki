@@ -1,3 +1,7 @@
+:warning: As of the 4th of January 2022 the bazel remote cache for magma is **deprecated**, see [#14796](https://github.com/magma/magma/issues/14796).
+
+:warning: Instructions on how to re-deploy the remote cache can be found in the [magma/ci-infra repository](https://github.com/magma/ci-infra/blob/master/bazel/remote_caching/Readme.md).
+
 ### Disaster recovery in the case of poisoned caches
  - **Option 1**: Delete the entire cache (requires magma AWS access)
    - Step 1: Update the service to have desired task count zero. Wait for running tasks to stop.
