@@ -31,7 +31,7 @@ For general notes on how to specify targets in bazel see: https://bazel.build/ru
 `make coverage_oai`|`bazel coverage //lte/gateway/c/core/...`[1]|Generate OAI coverage data
 `make format_all`|(:x: Not yet supported)| 
 `make restart`|`magma-restart`|Restart all services
-`make run`| No direct analog, please follow the steps outlined in the [docs](https://magma.github.io/magma/docs/next/lte/s1ap_tests#directly-compiling-services). |Build and run all services
+`make run`| `cd $MAGMA_ROOT && bazel/scripts/build_and_run_bazelified_agw.sh` or follow the steps outlined in the [docs](https://magma.github.io/magma/docs/next/lte/s1ap_tests#directly-compiling-services). |Build and run all services
 `make start`|`magma-start`|Start all services
 `make status`|`magma-status`|Status of all services
 `make stop`|`magma-stop`|Stop all services
