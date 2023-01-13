@@ -6,7 +6,8 @@ For the switchover from Make/CMake to Bazel in the Magma AGW this page aims to l
 For general notes on how to specify targets in bazel see: https://bazel.build/run/build#specifying-build-targets
 
 ### :warning: Note: 
-* For some of the more complicated commands convenient aliases will be created.
+* Not all Make commands have analogous Bazel commands as some of the concepts or setups are different.
+* In Bazel there may be several ways of building or testing the same targets depending on what is needed. This list mentions only one way of replacing the Make commands, but depending on the use case there may be more convenient options.
 
 ### The dictionary for the `lte/gateway/Makefile`
 
