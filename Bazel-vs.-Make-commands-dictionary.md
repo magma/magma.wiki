@@ -17,13 +17,13 @@ For general notes on how to specify targets in bazel see: https://bazel.build/ru
 `make build_%`|`bazel build //target/path:service_name`|Build a given service
 `make build_c`|`bazel build $(bazel query 'kind(cc_binary, //...)')`|Build all C/C++ services
 `make build_common`|`bazel build //orc8r/gateway/c/common/...`|Build shared libraries
-`make build_connection_tracker`|`bazel build //lte/gateway/c/connection_tracker/src:connectiond`|Build connectiond
-`make build_envoy_controller`|`bazel build //feg/gateway/services/envoy_controller`|Build envoy controller
-`make build_li_agent`|`bazel build //lte/gateway/c/li_agent/src:liagentd`|Build liagentd
-`make build_oai`|`bazel build //lte/gateway/c/core:agw_of`|Build OAI
+`make build_connection_tracker`|`bazel build //:connectiond`|Build connectiond
+`make build_envoy_controller`|`bazel build //:envoy_controller`|Build envoy controller
+`make build_li_agent`|`bazel build //:liagentd`|Build liagentd
+`make build_oai`|`bazel build //:agw_of`|Build OAI
 `make build_python`|Not necessary|Stop services and build Python environment
-`make build_sctpd`|`bazel build //lte/gateway/c/sctpd/src:sctpd`|Build sctpd
-`make build_session_manager`|`bazel build //lte/gateway/c/session_manager:sessiond`|Build session manager
+`make build_sctpd`|`bazel build //:sctpd`|Build sctpd
+`make build_session_manager`|`bazel build //:sessiond`|Build session manager
 `make clean`|`bazel clean` (should not be needed)|Clean all builds
 `make clean_envoy_controller`|Not necessary|Clean envoy controller build
 `make clean_python`|Not necessary|Clean Python-only builds
