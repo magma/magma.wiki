@@ -126,29 +126,29 @@ Merge blocking CI checks are listed below.
 | DCO Check              | Check PR is signed off                        | any maintainer                | [PR guidelines](#commit-and-pull-request-guidelines)
 | Semantic PR            | PR format checker                             | any maintainer                | [PR guidelines](#commit-and-pull-request-guidelines)
 | mergefreeze            | Stop merges during a code freeze              | @themarwhal                   | N/A
-| orc8r-build            | Validate Orc8r builds                         | @magma/approvers-orc8r        | [Orc8r build](https://docs.magmacore.org/docs/next/basics/quick_start_guide#terminal-tab-2-build-orchestrator)
-| cloud-test             | Run Orc8r unit tests                          | @magma/approvers-orc8r        | [Orc8r tests](https://docs.magmacore.org/docs/next/orc8r/dev_testing)
-| cloud_lint             | Check Orc8r changes satisfy golint            | @magma/approvers-orc8r        | [Orc8r tests](https://docs.magmacore.org/docs/next/orc8r/dev_testing)
-| insync-checkin         | Ensure generated files are committed          | @magma/approvers-orc8r        | [Orc8r tests](https://docs.magmacore.org/docs/next/orc8r/dev_testing)
-| feg-build              | Validate FeG builds                           | @magma/approvers-feg          | [FeG build](https://docs.magmacore.org/docs/next/feg/deploy_build)
-| feg-precommit          | Run FeG unit tests                            | @magma/approvers-feg          | [FeG tests](https://docs.magmacore.org/docs/next/feg/dev_testing)
-| nms-build              | Validate NMS builds                           | @magma/approvers-nms          | [NMS build](https://docs.magmacore.org/docs/next/basics/quick_start_guide#using-the-nms-ui)
-| eslint                 | Ensure NMS changes satisfy eslint             | @magma/approvers-nms          | [NMS tests](https://docs.magmacore.org/docs/next/nms/dev_testing)
-| nms-flow-test          | Validate NMS changes satisfy flow             | @magma/approvers-nms          | [NMS tests](https://docs.magmacore.org/docs/next/nms/dev_testing)
-| nms-yarn-test          | Run NMS unit tests                            | @magma/approvers-nms          | [NMS tests](https://docs.magmacore.org/docs/next/nms/dev_testing)
-| nms-e2e-test           | Run NMS end to end tests                      | @magma/approvers-nms          | [NMS tests](https://docs.magmacore.org/docs/next/nms/dev_testing)
-| lte-test               | Run AGW Python unit tests                     | @magma/approvers-agw          | [AGW tests](https://docs.magmacore.org/docs/next/lte/dev_unit_testing)
-| mme_test               | Run MME and sctpd unit tests                  | @magma/approvers-agw-mme      | [AGW tests](https://docs.magmacore.org/docs/next/lte/dev_unit_testing)
-| session_manager_test   | Run SessionD unit tests                       | @magma/approvers-agw-sessiond | [AGW tests](https://docs.magmacore.org/docs/next/lte/dev_unit_testing)
-| orc8r-gateway-test     | Run Golang unit tests for orc8r/gateway       | @magma/approvers-agw          | [AGW tests](https://docs.magmacore.org/docs/next/lte/dev_unit_testing)
-| cwag-precommit         | Run CWAG unit tests                           | @magma/approvers-cwf          | [CWAG tests](https://docs.magmacore.org/docs/next/cwf/dev_testing)
+| orc8r-build            | Validate Orc8r builds                         | @magma/approvers-cloud        | [Orc8r build](https://docs.magmacore.org/docs/next/basics/quick_start_guide#terminal-tab-2-build-orchestrator)
+| cloud-test             | Run Orc8r unit tests                          | @magma/approvers-cloud        | [Orc8r tests](https://docs.magmacore.org/docs/next/orc8r/dev_testing)
+| cloud_lint             | Check Orc8r changes satisfy golint            | @magma/approvers-cloud        | [Orc8r tests](https://docs.magmacore.org/docs/next/orc8r/dev_testing)
+| insync-checkin         | Ensure generated files are committed          | @magma/approvers-cloud        | [Orc8r tests](https://docs.magmacore.org/docs/next/orc8r/dev_testing)
+| feg-build              | Validate FeG builds                           | @magma/approvers-gw          | [FeG build](https://docs.magmacore.org/docs/next/feg/deploy_build)
+| feg-precommit          | Run FeG unit tests                            | @magma/approvers-gw          | [FeG tests](https://docs.magmacore.org/docs/next/feg/dev_testing)
+| nms-build              | Validate NMS builds                           | @magma/approvers-cloud          | [NMS build](https://docs.magmacore.org/docs/next/basics/quick_start_guide#using-the-nms-ui)
+| eslint                 | Ensure NMS changes satisfy eslint             | @magma/approvers-cloud          | [NMS tests](https://docs.magmacore.org/docs/next/nms/dev_testing)
+| nms-flow-test          | Validate NMS changes satisfy flow             | @magma/approvers-cloud          | [NMS tests](https://docs.magmacore.org/docs/next/nms/dev_testing)
+| nms-yarn-test          | Run NMS unit tests                            | @magma/approvers-cloud          | [NMS tests](https://docs.magmacore.org/docs/next/nms/dev_testing)
+| nms-e2e-test           | Run NMS end to end tests                      | @magma/approvers-cloud          | [NMS tests](https://docs.magmacore.org/docs/next/nms/dev_testing)
+| lte-test               | Run AGW Python unit tests                     | @magma/approvers-gw          | [AGW tests](https://docs.magmacore.org/docs/next/lte/dev_unit_testing)
+| mme_test               | Run MME and sctpd unit tests                  | @magma/approvers-gw      | [AGW tests](https://docs.magmacore.org/docs/next/lte/dev_unit_testing)
+| session_manager_test   | Run SessionD unit tests                       | @magma/approvers-gw | [AGW tests](https://docs.magmacore.org/docs/next/lte/dev_unit_testing)
+| orc8r-gateway-test     | Run Golang unit tests for orc8r/gateway       | @magma/approvers-gw          | [AGW tests](https://docs.magmacore.org/docs/next/lte/dev_unit_testing)
+| cwag-precommit         | Run CWAG unit tests                           | @magma/approvers-gw          | [CWAG tests](https://docs.magmacore.org/docs/next/cwf/dev_testing)
 | Magma-OAI-Jenkins      | OAI's MME integration test run on OAI Jenkins | @rdefosse                     | N/A
-| cwf-operator-build     | Validate CWF deployer builds                  | @magma/approvers-cwf          | TODO
-| cwf-operator-precommit | Run CWF deployer unit tests                   | @magma/approvers-cwf          | TODO
+| cwf-operator-build     | Validate CWF deployer builds                  | @magma/approvers-gw          | TODO
+| cwf-operator-precommit | Run CWF deployer unit tests                   | @magma/approvers-gw          | TODO
 | Python Format Check    | Ensure Python changes are formatted           | @themarwhal                   | [AGW formatting](https://docs.magmacore.org/docs/next/lte/dev_unit_testing#format-agw)
-| lint-clang-format      | Ensure C++/C changes are formatted            | @magma/approvers-agw          | [AGW formatting](https://docs.magmacore.org/docs/next/lte/dev_unit_testing#format-agw)
-| markdown-lint          | Ensure documentation changes are formatted    | @magma/approvers-docs         | [Docs precommit](https://docs.magmacore.org/docs/next/docs/docs_overview#precommit)
-| C/C++ unit tests with Bazel | Run all C/C++ tests covered with Bazel   | @magma/approvers-agw          | [AGW tests](https://docs.magmacore.org/docs/next/lte/dev_unit_testing)
+| lint-clang-format      | Ensure C++/C changes are formatted            | @magma/approvers-gw          | [AGW formatting](https://docs.magmacore.org/docs/next/lte/dev_unit_testing#format-agw)
+| markdown-lint          | Ensure documentation changes are formatted    | @magma/approvers-infra         | [Docs precommit](https://docs.magmacore.org/docs/next/docs/docs_overview#precommit)
+| C/C++ unit tests with Bazel | Run all C/C++ tests covered with Bazel   | @magma/approvers-gw          | [AGW tests](https://docs.magmacore.org/docs/next/lte/dev_unit_testing)
 
 ### Non-blocking checks
 
@@ -163,13 +163,13 @@ The CI checks listed below do not block merging on failure.
 | Jenkins CWAG Libvirt                          | Run CWF integration tests                                        | @themarwhal @mattymo | TODO
 | C / C++ code coverage                         | Upload AGW C/C++ code coverage                                   | @electronjoe         | N/A
 | Jsonlint gateway.mconfig files                | Syntax check for mconfig jsons                                   | @alexzurbonsen       | validate json syntax
-| DP Configuration controller unit tests        | Run configuration-controller Unit tests                          | @magma/approvers-domain-proxy | N/A
-| DP Active mode controller unit tests          | Run active-mode controller unit tests                            | @magma/approvers-domain-proxy | N/A
-| DP Radio controller unit tests                | Run radio controller unit tests                                  | @magma/approvers-domain-proxy | N/A
-| Domain proxy db migration test                | Validate alembic database migrations                             |  @magma/approvers-domain-proxy | Check alembic migrations
-| DP DB Service unit tests                      | DB service unit tests                                            | @magma/approvers-domain-proxy | N/A
-| Domain proxy integration tests                | Run domain-proxy integration tests                               | @magma/approvers-domain-proxy | N/A
-| DP  Helm chart smoke tests                    | Run domain-proxy hel m chart smoke tests                         | @magma/approvers-domain-proxy | N/A
+| DP Configuration controller unit tests        | Run configuration-controller Unit tests                          | @magma/approvers-cloud | N/A
+| DP Active mode controller unit tests          | Run active-mode controller unit tests                            | @magma/approvers-cloud | N/A
+| DP Radio controller unit tests                | Run radio controller unit tests                                  | @magma/approvers-cloud | N/A
+| Domain proxy db migration test                | Validate alembic database migrations                             |  @magma/approvers-cloud | Check alembic migrations
+| DP DB Service unit tests                      | DB service unit tests                                            | @magma/approvers-cloud | N/A
+| Domain proxy integration tests                | Run domain-proxy integration tests                               | @magma/approvers-cloud | N/A
+| DP  Helm chart smoke tests                    | Run domain-proxy hel m chart smoke tests                         | @magma/approvers-cloud | N/A
 
 ### How to add a new CI check to Magma
 
