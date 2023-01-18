@@ -113,6 +113,8 @@ When a PR is submitted to the Magma repository, a suite of CI tests and analysis
 
 Most of the checks are implemented as [GitHub Actions](https://github.com/magma/magma/actions), which need to run successfully. Anything not in GitHub to date is planned to be migrated in the future. Before adding or updating an action, familiarize yourself with [Secure Use of Github Actions](https://github.com/magma/magma/wiki/Secure-Use-of-Github-Actions).
 
+See [[this page|Magma CI]] for a technical overview of magma CI workflows.
+
 ### Blocking checks
 
 > ToDo: If and when documentation on components is migrated, the links here need to be updated.
