@@ -3,7 +3,7 @@
 ## Motivation
 For the switchover from Make/CMake to Bazel in the Magma AGW this page aims to list the Bazel commands that replace the Make commands.
 
-For general notes on how to specify targets in bazel see: https://bazel.build/run/build#specifying-build-targets
+A detailed introduction to the Magma AGW with Bazel can be found in the [Magma docs](https://magma.github.io/magma/docs/next/bazel/agw_with_bazel). For general notes on how to specify targets in Bazel see the [official Bazel documentation](https://bazel.build/run/build#specifying-build-targets).
 
 ### :warning: Note: 
 * Not all Make commands have analogous Bazel commands as some of the concepts or setups are different.
