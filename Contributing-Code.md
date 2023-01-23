@@ -109,81 +109,77 @@ If you create a pull request against the Magma master branch, a codeowner will a
 
 ## Continuous Integration (CI) / Continuous Deployment (CD)
 
-When a PR is submitted to the Magma repository, a suite of CI tests and analysis is executed. Checks marked as _required_ must pass for a PR to be merged.
+When a PR is submitted to the Magma repository, a suite of CI tests and analysis is executed. Checks marked as _required_ (blocking checks) must pass for a PR to be merged.
 
-Most of the checks are implemented as [GitHub Actions](https://github.com/magma/magma/actions), which need to run successfully. Anything not in GitHub to date is planned to be migrated in the future. Before adding or updating an action, familiarize yourself with [Secure Use of Github Actions](https://github.com/magma/magma/wiki/Secure-Use-of-Github-Actions).
+Most of the checks are implemented as [GitHub Actions](https://github.com/magma/magma/actions), which need to run successfully. Before adding or updating an action, familiarize yourself with the [Secure Use of Github Actions](https://github.com/magma/magma/wiki/Secure-Use-of-Github-Actions).
 
 See [[this page|Magma CI]] for a technical overview of magma CI workflows.
 
-### Blocking checks
+### Overview of checks applied to a pull request
 
-> ToDo: If and when documentation on components is migrated, the links here need to be updated.
-> 
-> Note: No user mentions in GitHub wiki so far: https://github.com/isaacs/github/issues/205.
+You can find a summary of the check results on the overview page of a pull request. All workflow runs can be found via the [GitHub actions](https://github.com/magma/magma/actions) page, which can be filtered by branch name and user. Alternatively, you can use the [GitHub CLI](https://cli.github.com/) to get the same information (and more) from the command line. Some useful commands for the GitHub CLI are listed below.
 
-Merge blocking CI checks are listed below.
+List the last couple of pull requests:
+```
+gh pr list
+```
+
+List the executed checks on a pull request with results:
+```
+gh pr checks some_remote:branch_name
+```
+
+Same as above filtered by required checks:
+```
+gh pr checks --required some_remote:branch_name
+```
+
+List all workflows (including disabled workflows):
+```
+gh workflow list -a
+```
+
+See the yaml definition of a workflow:
+```
+gh workflow view "DP Lint & Test" --yaml
+```
+
+If you get stuck by a failing check it usually suffices to write a respective comment on the pull request. If necessary the approver group that owns the check can be mentioned. You can find the needed group in the workflow definition. This can be found, e.g., via:
+```
+gh workflow view "DP Lint & Test" --yaml | grep "^# owner:"
+```
+
+Get the purpose of a check:
+```
+gh workflow view "DP Lint & Test" --yaml | grep "^# purpose:"
+```
+
+Get additional information for the check:
+```
+gh workflow view "DP Lint & Test" --yaml | grep "^# remediation:"
+```
+
+There are a couple of checks that are not modeled by github workflows. 
 
 | Check Name             | Purpose                                       | Owner                         | Remediation Steps |
 | ---------------------- | --------------------------------------------- | ----------------------------- | ----------------- |
-| DCO Check              | Check PR is signed off                        | any maintainer                | [PR guidelines](#commit-and-pull-request-guidelines)
-| Semantic PR            | PR format checker                             | any maintainer                | [PR guidelines](#commit-and-pull-request-guidelines)
-| mergefreeze            | Stop merges during a code freeze              | @themarwhal                   | N/A
-| orc8r-build            | Validate Orc8r builds                         | @magma/approvers-cloud        | [Orc8r build](https://docs.magmacore.org/docs/next/basics/quick_start_guide#terminal-tab-2-build-orchestrator)
-| cloud-test             | Run Orc8r unit tests                          | @magma/approvers-cloud        | [Orc8r tests](https://docs.magmacore.org/docs/next/orc8r/dev_testing)
-| cloud_lint             | Check Orc8r changes satisfy golint            | @magma/approvers-cloud        | [Orc8r tests](https://docs.magmacore.org/docs/next/orc8r/dev_testing)
-| insync-checkin         | Ensure generated files are committed          | @magma/approvers-cloud        | [Orc8r tests](https://docs.magmacore.org/docs/next/orc8r/dev_testing)
-| feg-build              | Validate FeG builds                           | @magma/approvers-gw          | [FeG build](https://docs.magmacore.org/docs/next/feg/deploy_build)
-| feg-precommit          | Run FeG unit tests                            | @magma/approvers-gw          | [FeG tests](https://docs.magmacore.org/docs/next/feg/dev_testing)
-| nms-build              | Validate NMS builds                           | @magma/approvers-cloud          | [NMS build](https://docs.magmacore.org/docs/next/basics/quick_start_guide#using-the-nms-ui)
-| eslint                 | Ensure NMS changes satisfy eslint             | @magma/approvers-cloud          | [NMS tests](https://docs.magmacore.org/docs/next/nms/dev_testing)
-| nms-flow-test          | Validate NMS changes satisfy flow             | @magma/approvers-cloud          | [NMS tests](https://docs.magmacore.org/docs/next/nms/dev_testing)
-| nms-yarn-test          | Run NMS unit tests                            | @magma/approvers-cloud          | [NMS tests](https://docs.magmacore.org/docs/next/nms/dev_testing)
-| nms-e2e-test           | Run NMS end to end tests                      | @magma/approvers-cloud          | [NMS tests](https://docs.magmacore.org/docs/next/nms/dev_testing)
-| lte-test               | Run AGW Python unit tests                     | @magma/approvers-gw          | [AGW tests](https://docs.magmacore.org/docs/next/lte/dev_unit_testing)
-| mme_test               | Run MME and sctpd unit tests                  | @magma/approvers-gw      | [AGW tests](https://docs.magmacore.org/docs/next/lte/dev_unit_testing)
-| session_manager_test   | Run SessionD unit tests                       | @magma/approvers-gw | [AGW tests](https://docs.magmacore.org/docs/next/lte/dev_unit_testing)
-| orc8r-gateway-test     | Run Golang unit tests for orc8r/gateway       | @magma/approvers-gw          | [AGW tests](https://docs.magmacore.org/docs/next/lte/dev_unit_testing)
-| cwag-precommit         | Run CWAG unit tests                           | @magma/approvers-gw          | [CWAG tests](https://docs.magmacore.org/docs/next/cwf/dev_testing)
-| Magma-OAI-Jenkins      | OAI's MME integration test run on OAI Jenkins | @rdefosse                     | N/A
-| cwf-operator-build     | Validate CWF deployer builds                  | @magma/approvers-gw          | TODO
-| cwf-operator-precommit | Run CWF deployer unit tests                   | @magma/approvers-gw          | TODO
-| Python Format Check    | Ensure Python changes are formatted           | @themarwhal                   | [AGW formatting](https://docs.magmacore.org/docs/next/lte/dev_unit_testing#format-agw)
-| lint-clang-format      | Ensure C++/C changes are formatted            | @magma/approvers-gw          | [AGW formatting](https://docs.magmacore.org/docs/next/lte/dev_unit_testing#format-agw)
-| markdown-lint          | Ensure documentation changes are formatted    | @magma/approvers-infra         | [Docs precommit](https://docs.magmacore.org/docs/next/docs/docs_overview#precommit)
-| C/C++ unit tests with Bazel | Run all C/C++ tests covered with Bazel   | @magma/approvers-gw          | [AGW tests](https://docs.magmacore.org/docs/next/lte/dev_unit_testing)
-
-### Non-blocking checks
-
-The CI checks listed below do not block merging on failure.
-
-| Check Name                                    | Purpose                                                          | Point of Contact     | Remediation Steps |
-| --------------------------------------------- | ---------------------------------------------------------------- | -------------------- | ----------------- |
-| Shellcheck by Reviewdog                       | Annotate PRs with shell script static analysis                   | @electronjoe         | N/A
-| GCC Warnings & Errors / gen_build_container   | Passive check generates container for GCC builds                 | @electronjoe         | N/A
-| GCC Warnings & Errors / build_oai             | Annotate PRs with any GCC warnings or errors for MME             | @electronjoe         | N/A
-| GCC Warnings & Errors / build_session_manager | Annotate PRs with any GCC warnings or errors for session_manager | @electronjoe         | N/A
-| Jenkins CWAG Libvirt                          | Run CWF integration tests                                        | @themarwhal @mattymo | TODO
-| C / C++ code coverage                         | Upload AGW C/C++ code coverage                                   | @electronjoe         | N/A
-| Jsonlint gateway.mconfig files                | Syntax check for mconfig jsons                                   | @alexzurbonsen       | validate json syntax
-| DP Configuration controller unit tests        | Run configuration-controller Unit tests                          | @magma/approvers-cloud | N/A
-| DP Active mode controller unit tests          | Run active-mode controller unit tests                            | @magma/approvers-cloud | N/A
-| DP Radio controller unit tests                | Run radio controller unit tests                                  | @magma/approvers-cloud | N/A
-| Domain proxy db migration test                | Validate alembic database migrations                             |  @magma/approvers-cloud | Check alembic migrations
-| DP DB Service unit tests                      | DB service unit tests                                            | @magma/approvers-cloud | N/A
-| Domain proxy integration tests                | Run domain-proxy integration tests                               | @magma/approvers-cloud | N/A
-| DP  Helm chart smoke tests                    | Run domain-proxy hel m chart smoke tests                         | @magma/approvers-cloud | N/A
+| mergefreeze            | Stop merges during a code freeze (required)             | @magma/approvers-infra                  | N/A
+| Magma-OAI-Jenkins      | OAI's MME integration test run on OAI Jenkins (required) | @rdefosse                     | N/A
+| Codecov.io | Evaluate code coverage data (not required)  | @magma/approvers-infra  | N/A
 
 ### How to add a new CI check to Magma
 
-To add a non-blocking check,
-
-1. [the table of non-blocking checks](#Non-blocking-checks) must be updated to include the new check with at least the Purpose and PoC filled out.
+Please add meta data to the workflow definition that can be parsed by the commands above, e.g.,
+```
+# owner: @magma/approvers-gw
+# purpose: Linting various components in AGW
+# remediation: https://magma.github.io/magma/docs/next/lte/dev_unit_testing#format-agw
+```
 
 To add a blocking check,
 
-1. [the table of blocking checks](#Blocking-checks) must be updated to include the new check with all columns filled out.
-2. File a proposal to outline the motivation and any relevant timelines and assign to a relevant codeowner or TSC ([An example proposal](https://github.com/magma/magma/issues/7774))
-3. Once the proposal is accepted, announce the plan in [#dev](https://magmacore.slack.com/archives/C018J8UMGMR) and coordinate with one of the [repo admins](https://github.com/orgs/magma/teams/repo-magma-admin/members) to make the switch.
+1. File a proposal to outline the motivation and any relevant timelines and assign to a relevant codeowner or TSC ([example proposal](https://github.com/magma/magma/issues/7774))
+2. Once the proposal is accepted, announce the plan in [#dev](https://magmacore.slack.com/archives/C018J8UMGMR) and coordinate with one of the [repo admins](https://github.com/orgs/magma/teams/repo-magma-admin/members) to make the switch.
 
 ### Naming conventions
 
