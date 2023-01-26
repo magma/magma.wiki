@@ -2,19 +2,19 @@ This page describes how to contribute changes to the Magma documentation includi
 
 # Overview of Documentation Structure and Sources
 
-The Magma documentation website is generated through the [Docusaurus](https://docusaurus.io/) tool and is hosted under the Linux Foundation's Magma [page](https://www.magmacore.org/). Changes to the documentation made within the Magma Github repository will be reflected on within the Magma documentation [website](https://docs.magmacore.org/docs/basics/introduction.html).
+The Magma documentation website is generated through the [Docusaurus](https://docusaurus.io/) tool and is hosted under the Linux Foundation's Magma [page](https://www.magmacore.org/). Changes to the documentation made within the Magma GitHub repository will be reflected on within the Magma documentation [website](https://docs.magmacore.org/docs/basics/introduction.html).
 
 Magma's documentation is versioned based on releases which results in a new version of the documentation for every major or minor release. The group that is responsible for leading the release process will also be responsible to ensure that all relevant documentation is added to `master` prior to the release being cut. 
 
 # Documentation Structure
 
-In order to modify or add new documentation, users will need to navigate to the proper location within the `docs` Github repo. For edits to any versioned documents, users should navigate to the `magma/docs/docusaurus/versioned_docs/` parent directory and select the appropriate subfolder or file. For edits to master, users should navigate to the `magma/docs/readmes/` directory.
+In order to modify or add new documentation, users will need to navigate to the proper location within the `docs` GitHub repo. For edits to any versioned documents, users should navigate to the `magma/docs/docusaurus/versioned_docs/` parent directory and select the appropriate subfolder or file. For edits to master, users should navigate to the `magma/docs/readmes/` directory.
 
 Finally, for any general changes such as updates to the sidebars, packages, or Docker components, users should utilize the `magma/docs/docusaurus/` folder. The `sidebars.json` and `siteConfig.js` are the main entry points for updating the look and feel of the documentation site. The former determines which README docs are displayed, and the latter sets site-wide config values.
 
 # Diagrams within the documentation
 
-Github as well as DocuSaurus support [Mermaid diagrams](https://mermaid-js.github.io/mermaid). Whenever possible use Mermaid diagrams instead of pictures to include a diagram into the documentation. You can [find help regarding the Mermaid syntax in the respective documentation](https://mermaid-js.github.io/mermaid/#/) and some examples [for Github](https://github.com/magma/magma/blob/master/docs/readmes/feg/s1ap_federated_test.md) and [Docusaurus](https://docs.magmacore.org/docs/next/feg/s1ap_federated_tests#s1ap-federated-integration-tests).
+GitHub as well as Docusaurus support [Mermaid diagrams](https://mermaid-js.github.io/mermaid). Whenever possible use Mermaid diagrams instead of pictures to include a diagram in the documentation. You can [find help regarding the Mermaid syntax in the respective documentation](https://mermaid-js.github.io/mermaid/#/) and some examples [for GitHub](https://github.com/magma/magma/blob/master/docs/readmes/feg/s1ap_federated_test.md) and [Docusaurus](https://docs.magmacore.org/docs/next/feg/s1ap_federated_tests#s1ap-federated-integration-tests).
 
 This shows an example mermaid created diagram:
 ```mermaid
@@ -138,11 +138,11 @@ Generate and run a local server serving your changes
 cd ${MAGMA_ROOT}/docs && make dev
 ```
 
-# Editing the Magma Github Wiki
+# Editing the Magma GitHub Wiki
 
 In order to edit this document or other documents within in the Magma Contributor Guide Wiki you must first ensure your account is established as part of the Magma organization. Once you are a member of the organization you will see an "Edit" button located in the top right hand portion of each wiki page. Selecting this button will enable you to make edits to any page within the Magma Wiki. 
 
-## Adding images to the Magma Github Wiki
+## Adding images to the Magma GitHub Wiki
 
 To add images to the Wiki, you will need to [clone the Wiki repository and commit them using git](https://dzone.com/articles/how-add-images-github-wiki). Place you images in a subfolder with the same name as the page you are editing within the assets folder. You can link the images by using the full path to the repository root, e.g. `![your_image_alternative_text](assets/page-you-are-adding-the-image-to/image-name.png)`.
 
