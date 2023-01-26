@@ -4,7 +4,7 @@ The Docusaurus source code can be found in the [`docs/` folder](https://github.c
 
 # Deployment
 
-## https://docs.magmacore.org with redirect to https://magma.github.io/magma
+## https://magma.github.io/magma (with redirect from https://docs.magmacore.org)
 
 - The Docusaurus is deployed to `https://magma.github.io/magma`.
 - :warning: Accessing `https://magma.github.io/` will result in a 404.
