@@ -50,7 +50,7 @@ Integration tests executed vs a federated gateway. The workflow is specified in 
 
 Integration tests executed vs a carrier Wi-FI gateway. The workflow is specified in `.github/workflows/cwf-integ-test.yml`.
 
-## External workflows.
+## External workflows
 
 In the pre-merge workflows, some OAI specific tests are run on an OAI hosted Jenkins (https://jenkins-oai.eurecom.fr). Also code coverage is analyzed by codecov.io (https://app.codecov.io/gh/magma/magma).
 
