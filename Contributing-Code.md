@@ -204,4 +204,4 @@ Rules and notes:
 
 # Action on blocked CI
 
-While the `master` branch is protected by (required) CI checks, merging PRs still bears the possibility of breaking the CI workflow, e.g. by not rebasing, failing post-merge workflows or changes in workflows with `pull_request_target` triggers. Reverting a merged PR accompanied by a discussion on Magma's slack may prove a viable option to unblock the CI workflow if the amount of time for a proper fix is significant.
+While the `master` branch is protected by (required) CI checks, merging PRs still bears the possibility of breaking the CI workflow, e.g. by not rebasing, failing post-merge workflows or changes in workflows with `pull_request_target` triggers. Reverting a merged PR accompanied by a discussion on Magma's Slack may prove a viable option to unblock the CI workflow if the amount of time for a proper fix is significant.
