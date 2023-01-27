@@ -55,6 +55,12 @@ To kick off a vote to add a contributor to approvers team T, go to `#approvers-T
 
 **IMPORTANT** If the vote goes through, make sure to update the member information of the respective [approvers team](https://github.com/orgs/magma/teams?query=approvers) and the [repo-magma-maintain](https://github.com/orgs/magma/teams/repo-magma-maintain/members) list
 
+#### Removing code-owners
+
+- An existing code-owner can always choose to leave the `approvers-*` team by sending a request to @wendallkaters .
+
+- Periodically, each `approvers-*` team can also review the code owner activity and initiate a vote to remove a member from the team. @wendallkaters can facilitate the voting, similar to the process for [becoming a code-owner](#becoming-a-codeowner). This should be done at least once every year.
+
 #### Codowners
 
 | GitHub           | Email                                  | Slack (displayname)      |
