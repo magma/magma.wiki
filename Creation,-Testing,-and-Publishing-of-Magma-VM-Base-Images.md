@@ -1,4 +1,4 @@
-The VMs used in Magma are handled with Vagrant. During usage, they are build on top of pre-build base images that are currently hosted in the Vagrant Cloud. This documentation describes how these base images can be created, tested, and published.
+The VMs used in Magma are handled with Vagrant. During usage, they are built on top of pre-built base images that are currently hosted in the Vagrant Cloud. This documentation describes how these base images can be created, tested, and published.
 
 ## 0. If you plan to upgrade to a new distribution version or different linux distribution
 
