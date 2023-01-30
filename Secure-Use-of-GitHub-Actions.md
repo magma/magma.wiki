@@ -1,4 +1,4 @@
-Github Actions allow third parties to access CI secrets, modify source code, and modify artifacts. Take care to limit security exposure.
+GitHub Actions allow third parties to access CI secrets, modify source code, and modify artifacts. Take care to limit security exposure.
 
 Before working with Actions, review [Good security practices for using GitHub Actions features](https://docs.github.com/en/actions/security-guides/security-hardening-for-github-actions).
 
@@ -21,7 +21,7 @@ You should almost always specify Actions in a workflow using the hash of a parti
 ## Example: [Checkout](https://github.com/marketplace/actions/checkout) action
 
 For the very-widely used action [Checkout](https://github.com/marketplace/actions/checkout) the following resources and details are available:
-- the Github page with the source code at https://github.com/actions/checkout,
+- the GitHub page with the source code at https://github.com/actions/checkout,
 - the release page at https://github.com/actions/checkout/releases,
 - a specific release at an URL like https://github.com/actions/checkout/releases/tag/v3.0.1,
 - the commit hash belonging to the above given release https://github.com/actions/checkout/commit/dcd71f646680f2efd8db4afa5ad64fdcba30e748. 
@@ -43,7 +43,7 @@ Take care to include the trailing comment specifying the version and to have exa
 
 Action pinning has consensus wisdom behind it.
 
-- [Github recommends it](https://docs.github.com/en/actions/security-guides/security-hardening-for-github-actions#using-third-party-actions):
+- [GitHub recommends it](https://docs.github.com/en/actions/security-guides/security-hardening-for-github-actions#using-third-party-actions):
 
   > Pinning an action to a full length commit SHA is currently the only way to use an action as an immutable release. Pinning to a particular SHA helps mitigate the risk of a bad actor adding a backdoor to the action's repository, as they would need to generate a SHA-1 collision for a valid Git object payload.
 
