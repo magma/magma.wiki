@@ -115,7 +115,7 @@ Commit all the new generated files and tweak the sidebars if you need to. Run `m
 
 ### Making changes
 
-- Add a doc: add the doc to the appropriate path under `docs/readmes/`, then update `sidebars.json` to include the added doc
+- Add/delete a doc: add/delete the doc to the appropriate path under `docs/readmes/`, then update `sidebars.json` to include/remove the doc. Afterwards, run `cd ${MAGMA_ROOT}/docs && make dev` to have the changes to the file structure reflected in the generated file `docs/docusaurus/i18n/en.json`.
 - Update a current doc: edit the relevant doc under `docs/readmes/`
 - Update a versioned doc: if appropriate, first update the corresponding current doc, then edit the relevant doc under `docs/docusaurus/versioned_docs`.
 
@@ -123,7 +123,8 @@ Commit all the new generated files and tweak the sidebars if you need to. Run `m
   X.X.0 and X.X.1, then this doc will not appear in the tree of `versioned_docs/version-X.X.1`. Instead, the X.X.1 documentation will use the
   version of the doc in `versioned_docs/version-X.X.0`. Therefore, if you want to make changes to such a doc in version X.X.1 but not in
   X.X.0, you need to copy the file from `versioned_docs/version.X.X.0` to `versioned_docs/version.X.X.1` before making your changes. An
-  example of this can be seen in this [pull request](https://github.com/magma/magma/pull/14512).
+  example of this can be seen in this [pull request](https://github.com/magma/magma/pull/14512). This feature means that extreme care should
+  be taken if deleting a doc from a previous version, as this may have unintended consequences for other versions.
 
 ### Checking changes
 
