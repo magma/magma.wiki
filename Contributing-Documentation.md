@@ -121,7 +121,7 @@ Commit all the new generated files and tweak the sidebars if you need to. Run `m
 
 ### Checking changes
 
-Before pushing, verify your Markdown passes the linter. This is enforced by the `markdown-lint` [CI check](https://docs.magmacore.org/docs/next/contributing/contribute_ci_checks). See [Markdownlint rules](https://github.com/DavidAnson/markdownlint/blob/main/doc/Rules.md) and [Magma's Markdownlint config](https://github.com/magma/magma/blob/master/docs/readmes/.markdownlint.yaml) for more info
+Before pushing, verify your Markdown passes the linter. This is enforced by the `markdown-lint` [CI check](https://github.com/magma/magma/blob/master/.github/workflows/docs-workflow.yml#L61). See [Markdownlint rules](https://github.com/DavidAnson/markdownlint/blob/main/doc/Rules.md) and [Magma's Markdownlint config](https://github.com/magma/magma/blob/master/docs/readmes/.markdownlint.yaml) for more info
 
 ```
 # Check if changes pass Markdown lints
