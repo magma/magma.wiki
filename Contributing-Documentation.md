@@ -117,7 +117,13 @@ Commit all the new generated files and tweak the sidebars if you need to. Run `m
 
 - Add a doc: add the doc to the appropriate path under `docs/readmes/`, then update `sidebars.json` to include the added doc
 - Update a current doc: edit the relevant doc under `docs/readmes/`
-- Update a versioned doc: first update the corresponding current doc, then edit the relevant doc under `docs/docusaurus/versioned_docs`
+- Update a versioned doc: if appropriate, first update the corresponding current doc, then edit the relevant doc under `docs/docusaurus/versioned_docs`.
+
+  :warning: Note that due to the versioning system used by Docusaurus, if a doc has not been updated between versions, say between version 
+  X.X.0 and X.X.1, then this doc will not appear in the tree of `versioned_docs/version-X.X.1`. Instead, the X.X.1 documentation will use the
+  version of the doc in `versioned_docs/version-X.X.0`. Therefore, if you want to make changes to such a doc in version X.X.1 but not in
+  X.X.0, you need to copy the file from `versioned_docs/version.X.X.0` to `versioned_docs/version.X.X.1` before making your changes. An
+  example of this can be seen in this [pull request](https://github.com/magma/magma/pull/14512).
 
 ### Checking changes
 
