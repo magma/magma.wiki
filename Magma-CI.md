@@ -16,7 +16,7 @@ These workflows cover, among others, unit tests, linters, code coverage checkers
 
 ## Post-merge workflows
 
-Post-merge workflows also include almost all pre-merge workflows. In addition, multiple long running integration tests and workflows that build and publish artifacts are executed - let's call those "strict-post-merge" workflows. The statuses of strict-post-merge workflows are also displayed on https://magma-ci.web.app/ for each commit (merge) on master or on one of the release branches. The extra tooling to display the workflow results is used because GitHub currently does not offer such a nice overview as this and we also want to display results of CI runs that are not modeled as GitHub workflows (e.g., 5g tests).
+Post-merge workflows also include almost all pre-merge workflows. In addition, multiple long running integration tests and workflows that build and publish artifacts are executed - let's call those "strict-post-merge" workflows. The statuses of strict-post-merge workflows are also displayed on https://magma-ci.web.app/ for each commit (merge) on master or on one of the release branches. The extra tooling to display the workflow results is used because GitHub currently does not offer such a nice overview as this and we also want to display results of CI runs that are not modeled as GitHub workflows (e.g., 5g tests). For more information on this, see its section of the [Technical Infrastructure](https://github.com/magma/magma/wiki/Technical-Infrastructure#ci-dashboard-and-firebase) page.
 
 In the following we describe the strict-post-merge workflows, based on their names on https://magma-ci.web.app/, in more detail.
 
