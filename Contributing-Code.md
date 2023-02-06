@@ -202,6 +202,22 @@ Rules and notes:
 - {verbs}:
   - In the case that multiple verbs are applicable, the last separator should be an ampersand with one space each side, while any other separator should be a comma followed by one space, e.g. `Build & Test`, `Lint, Build & Test`
 
+# Backporting changes to release branches
+
+The process for backporting code changes to release branches, such as `v1.8`, is as follows:
+
+- Create and merge a pull request to the `master` branch.
+- On the merged pull request, add the label `apply-<branch_name>`, e.g. `apply-v1.8`. This change triggers the backporting workflow, see `backport-pull-request.yml`.
+- A new (back-port) pull request is automatically created by the [MagmaCIBot](https://github.com/MagmaCIBot).
+- This new pull request should be reviewed and posted in the [#magma-releases](https://magmacore.slack.com/archives/C0301NRRL7K) Slack channel, where the managers of the release need to approve the change for backporting.
+- Once the pull request is approved it can be merged.
+
+For example, the pull request https://github.com/magma/magma/pull/14763 was merged to the master branch. The label `apply-v1.8` was added and the backport pull request https://github.com/magma/magma/pull/14945 was created and merged.
+
+:warning: The above steps apply to code changes that are also merged to the `master` branch. If a change is only needed for a release branch, but should not be applied to the `master` branch, then a regular pull request on the release branch should be opened and announced in the [#magma-releases](https://magmacore.slack.com/archives/C0301NRRL7K) Slack channel.
+
+:warning: Changes to the documentation in the docusaurus are **never** backported, because the docusaurus is deployed from the versioned docs on the `master` branch, see `docs/docusaurus/versioned_docs` and the [contributing documentation page](https://github.com/magma/magma/wiki/Contributing-Documentation#modifying-the-documentation). Documentation in `README.md` files outside of the docusaurus can be backported if necessary.
+
 # Action on blocked CI
 
 While the `master` branch is protected by (required) CI checks, merging PRs still bears the possibility of breaking the CI workflow, e.g. by not rebasing, failing post-merge workflows or changes in workflows with `pull_request_target` triggers. Reverting a merged PR accompanied by a discussion on Magma's Slack may prove a viable option to unblock the CI workflow if the amount of time for a proper fix is significant.
