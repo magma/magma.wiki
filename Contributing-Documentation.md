@@ -117,7 +117,7 @@ Commit all the new generated files and tweak the sidebars if you need to. Run `m
 
 - Add/delete a doc: add/delete the doc to/from the appropriate path under `docs/readmes/`, then update `sidebars.json` to include/remove the doc. Afterwards, run `cd ${MAGMA_ROOT}/docs && make dev` to have the changes to the file structure reflected in the generated file `docs/docusaurus/i18n/en.json`.
 - Update a current doc: edit the relevant doc under `docs/readmes/`
-- Update a versioned doc: if appropriate, first update the corresponding current doc, then edit the relevant doc under `docs/docusaurus/versioned_docs`. The documentation for the docusaurus is never backported to release branches, because the docusaurus for past versions is deployed from the versioned docs on the master branch.
+- Update a versioned doc: if appropriate, first update the corresponding current doc, then edit the relevant doc under `docs/docusaurus/versioned_docs`. Note that the documentation for the docusaurus is never backported to release branches, because the docusaurus for past versions is deployed from the versioned docs on the master branch. This does not apply to documentation in README files that are not part of the docusaurus.
 
   :warning: Note that due to the versioning system used by Docusaurus, if a doc has not been updated between versions, say between version 
   X.X.0 and X.X.1, then this doc will not appear in the tree of `versioned_docs/version-X.X.1`. Instead, the X.X.1 documentation will use the
