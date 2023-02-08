@@ -1,5 +1,3 @@
-# Magma Artifactory
-
 This page documents the usage and the structure of the Magma artifactory located at https://linuxfoundation.jfrog.io/.
 
 # Usage
