@@ -71,6 +71,17 @@ In order to download the new build by default, a PR containing the new version o
 
 The VMs are cached in GitHub to avoid rate limits with the Vagrant Cloud. The cache keys for the updated VMs have to be updated (new version) for them to be re-cached. Full-text search the repository for `~/vagrant.d/boxes` for occurrences (the cache in the CWF integ tests contains the trfserver) . For consistency, these caches are named after the VM versions.
 
-## 7. GitHub workflow in CI
+## 7. Use new VM base images locally
 
-A draft for a CI workflow to build, publish, and release a virtual machine can be found in [PR #14777](https://github.com/magma/magma/pull/14777).
+After the changes in the Ansible files, Vagrant files, and box-caches have been merged to master, the VMs need to be re-built locally. This means destroying the VMs built with the old images and provisioning them again with `vagrant up`. By doing so, the new base images are downloaded and all updated Ansible roles will be applied to the images. This ensures an up-to-date system for development and testing. For example, for the AGW VMs, one can do the following after pulling the master branch:
+
+```
+HOST [magma/lte/gateway]$ vagrant destroy         # destroys all AGW VMs
+HOST [magma/lte/gateway]$ vagrant up              # build the VMs with new base images
+```
+
+:warning: Destroying the VMs also removes any changes which are not part of the magma directory. If there is any important work on these machines, transfer it, for example, onto a local machine before destroying them.
+
+## 8. GitHub workflow in CI
+
+Note that a draft for a CI workflow to build, publish, and release a virtual machine can be found in [PR #14777](https://github.com/magma/magma/pull/14777).
