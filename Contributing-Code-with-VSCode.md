@@ -154,7 +154,7 @@ We've enabled several extensions and custom configurations to improve developer 
 
 We utilize [clangd](https://clangd.llvm.org) to enable smart code insights. Clangd looks at `$MAGMA_ROOT/compile_commands.json` to figure out file dependencies for code navigation. Most often, clangd will need to be restarted when the compile_commands.json is modified.
 
-The compilation database can be gernated with both CMake and Bazel. The Bazel method will be described more in detail below. With CMake, it is not possible to generate a single compilation database for all C/C++ targets, so you will have generate one at a time and restart clangd.
+The compilation database can be generated with both CMake and Bazel. The Bazel method will be described more in detail below. With CMake, it is not possible to generate a single compilation database for all C/C++ targets, so you will have generate one at a time and restart clangd.
 
 To generate the compilation database with CMake, run `make build_oai` or the equivalent command for another target. This will generate a `compile_commands.json` file which contains compilation commands for every file in the target. Due to a quirk in our CMake configurations, you may need to run the build command twice to get a `compile_commands.json` file that contains all instructions.
 
