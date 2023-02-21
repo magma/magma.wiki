@@ -61,7 +61,7 @@ To kick off a vote to add a contributor to approvers team T, go to `#approvers-T
 
 - Periodically, each `approvers-*` team can also review the code owner activity and initiate a vote to remove a member from the team. [Kendall Waters Perez](https://github.com/wendallkaters) can facilitate the voting, similar to the process for [becoming a code-owner](#becoming-a-codeowner). This should be done at least once every year.
 
-#### Codowners
+#### Codeowners
 
 | GitHub           | Email                                  | Slack (displayname)      |
 | ---------------- | -------------------------------------- | ------------------------ |
