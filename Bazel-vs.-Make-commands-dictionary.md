@@ -30,7 +30,7 @@ A detailed introduction to the Magma AGW with Bazel can be found in the [Magma d
 `make clean_python`|Not necessary|Clean Python-only builds
 `make coverage`|`bazel coverage //lte/gateway/...`[1]|Combines results of other coverage calls (Not necessary anymore, can be replaced by bazel coverage)
 `make coverage_oai`|`bazel coverage //lte/gateway/c/core/...`[1]|Generate OAI coverage data
-`make format_all`|(:x: Not yet supported)| 
+`~make format_all~` (:x: Not longer supported)|(:x: Not yet supported)| Logic was moved to `dev_tools/clang_format.sh`
 `make restart`|`magma-restart`|Restart all services
 `make run`| `cd $MAGMA_ROOT && bazel/scripts/build_and_run_bazelified_agw.sh` or follow the steps outlined in the [docs](https://magma.github.io/magma/docs/next/lte/s1ap_tests#directly-compiling-services). |Build and run all services
 `make start`|`magma-start`|Start all services
