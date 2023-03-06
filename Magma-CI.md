@@ -58,6 +58,6 @@ For the strict-post-merge CI we currently have "WL 5G" (also displayed on https:
 
 ## GitHub Action Cache
 
-A 10GB cache is reserved to store data from all workflows (https://github.com/magma/magma/actions/caches). This is mostly used to cache the VM base images which are needed for these workflows to reduce build time and possible rate limits to the Vagrant Cloud and for bazel caching, also to reduce build time. 
+A 10GB cache is reserved to store data from all workflows (https://github.com/magma/magma/actions/caches). This is mostly used to cache the VM base images which are needed for these workflows to reduce build time and possible rate limits to the Vagrant Cloud and for bazel caching, also to reduce build time. Reading and writing the cache from the CI workflows is done via GitHub's `action/cache` (https://github.com/actions/cache).
 
-Least recently used caches will be automatically removed to keep the cache storage below the data limit, but can be manually removed as well. 
+Least recently used caches will be automatically removed to keep the cache storage below the data limit, but can be manually removed as well.
