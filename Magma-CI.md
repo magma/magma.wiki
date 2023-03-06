@@ -55,3 +55,9 @@ Integration tests executed vs a carrier Wi-FI gateway. The workflow is specified
 In the pre-merge workflows, some OAI specific tests are run on an OAI hosted Jenkins (https://jenkins-oai.eurecom.fr). Also code coverage is analyzed by codecov.io (https://app.codecov.io/gh/magma/magma).
 
 For the strict-post-merge CI we currently have "WL 5G" (also displayed on https://magma-ci.web.app/) that displays results of 5G specific tests.
+
+## GitHub Action Cache
+
+A 10GB cache is reserved to store data from all workflows (https://github.com/magma/magma/actions/caches). This is mostly used to cache the VM base images which are needed for these workflows to reduce build time and possible rate limits to the Vagrant Cloud and for bazel caching, also to reduce build time. 
+
+Least recently used caches will be automatically removed to keep the cache storage below the data limit, but can be manually removed as well. 
