@@ -9,7 +9,7 @@ If you have issues with using the Magma Slack, feel free to ask for support in p
 
 # GitHub
 
-Magma uses GitHub at https://github.com/magma/magma to host the Magma source code. This includes, among others, pull request workflows, CI, docker artifacts (for CI), and issue tracking.
+Magma uses GitHub at https://github.com/magma/magma to host the Magma source code. This includes, among others, pull request workflows, CI, docker artifacts (for CI), and issue tracking. The workflows use GitHub's built-in caching solution to reduce workflow run times.
 
 ## Support
 
