@@ -8,7 +8,7 @@ This page will give an overview of the necessary steps for such an upgrade.
 ## 1. Upload the Go release to Artifactory
 
 Get the target release from https://go.dev/dl/ and upload it to:
-* https://artifactory.magmacore.org/ui/repos/tree/General/generic
+* https://linuxfoundation.jfrog.io/ui/repos/tree/General/magma-blob
 
 Talk to a [CI code owner](https://github.com/orgs/magma/teams/approvers-ci/members) if you don't have permission to upload files.
 
