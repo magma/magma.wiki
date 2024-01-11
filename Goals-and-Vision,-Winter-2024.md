@@ -14,8 +14,12 @@ What have we done in the last year that shows we're on track?
 
 What is the legacy vision, at founding and later?
 
-Links to earlier / legacy statements and documentation:
-* TBD: early documentation
+- Market innovation: for low-cost wireless access where operator economics are difficult due to issues such as
+low population density or income levels
+- Technical innovation: leverage Internet design patterns, terminating access network-specific protocols at the edge and abstracting the ac-
+cess network from the core architecture
+- Development innovation: open source community, radically flexible system architecture
+
 * Current home page https://magmacore.org/
 
 # How is this different?
