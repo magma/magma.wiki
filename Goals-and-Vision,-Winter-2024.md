@@ -14,13 +14,17 @@ What have we done in the last year that shows we're on track?
 
 What is the legacy vision, at founding and later?
 
+From [the founding paper](https://arxiv.org/pdf/2209.10001.pdf):
+
 - Market innovation: for low-cost wireless access where operator economics are difficult due to issues such as
 low population density or income levels
 - Technical innovation: leverage Internet design patterns, terminating access network-specific protocols at the edge and abstracting the ac-
 cess network from the core architecture
 - Development innovation: open source community, radically flexible system architecture
 
-* Current home page https://magmacore.org/
+From [the current home page](https://magmacore.org/):
+
+- TBD
 
 # How is this different?
 
