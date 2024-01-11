@@ -78,3 +78,20 @@ Driven by a commitment to openness and innovation, Magma Community strives to de
 
 With Magma Community, we aim to revolutionize network infrastructure, ensuring that the advantages of a faster, more efficient network are within reach for every participant in our connected world. Together, let us build a future where connectivity is not just a service but a shared endeavor, accelerating the pace of global communication.
 
+# Working Group
+
+## outreach committee
+This involves organizing events, webinars, and conferences to share insights, foster dialogue, and address industry challenges. By fostering an open and collaborative environment, the outreach committee aims to build a strong network that not only promotes Magmacore's innovations but also contributes to the overall growth and development of the 5G landscape (and beyond). Some outreach ideas may include:
+ - monthly Newsletter
+ - Attend conference (as Attendee and Speaker)
+ - Live sessions
+ - create demo days
+ - create live office support hours (Be able to enter room where you can connect with one of our supporter
+
+
+### Outreach Sub-Projects:
+
+#### Starterkit
+This Magma Starter Kit is designed to facilitate the deployment of Magma in your network. It provides: a basic bill of materials that is required to deploy Magma; a set of instructions on how to obtain, deploy, and configure Magma software components; and a section dedicated to answering some common questions including how to obtain support from the community
+
+
