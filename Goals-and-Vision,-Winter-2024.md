@@ -14,7 +14,7 @@ What have we done in the last year that shows we're on track?
 
 What is the legacy vision, at founding and later?
 
-From [the founding paper](https://arxiv.org/pdf/2209.10001.pdf):
+From [the founding paper](https://arxiv.org/pdf/2209.10001.pdf) ([Hasan, S., Padmanabhan, A., Davie, B., Rexford, J., Kozat, U., Gatewood, H., ... & Tomar, A. (2023). Building Flexible,{Low-Cost} Wireless Access Networks With Magma. In 20th USENIX Symposium on Networked Systems Design and Implementation (NSDI 23) (pp. 1667-1681).](https://arxiv.org/pdf/2209.10001.pdf)):
 
 - Market innovation: for low-cost wireless access where operator economics are difficult due to issues such as
 low population density or income levels
@@ -58,6 +58,3 @@ Driven by a commitment to openness and innovation, Magma Community strives to de
 
 With Magma Community, we aim to revolutionize network infrastructure, ensuring that the advantages of a faster, more efficient network are within reach for every participant in our connected world. Together, let us build a future where connectivity is not just a service but a shared endeavor, accelerating the pace of global communication.
 
-
-# References
-[Hasan, S., Padmanabhan, A., Davie, B., Rexford, J., Kozat, U., Gatewood, H., ... & Tomar, A. (2023). Building Flexible,{Low-Cost} Wireless Access Networks With Magma. In 20th USENIX Symposium on Networked Systems Design and Implementation (NSDI 23) (pp. 1667-1681).](https://arxiv.org/pdf/2209.10001.pdf)
