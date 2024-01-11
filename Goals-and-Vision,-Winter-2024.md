@@ -42,7 +42,17 @@ Whose needs are top of mind? Personas.
 
 What are our target markets currently using? 
 
+## User Personas (of the opensource version)
+These are not (yet) personas but give a flavor of who we see as users.
+* Telecom System Integrator
+* Academic Researcher
+* Use Case Specific Private Network Integrator (e.g., a Manufacturing IoT technology company building 5G integration into their factory robots)
+* Digital Divide Non-Profit Solution Provider
 
+## Downstream Personas (of a hardened solution built on the opensource version)
+* Community leader in rural Africa seeking to provider internet access to their community
+* Small MVNO
+* ...
 
 
 # 1.9
