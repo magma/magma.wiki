@@ -16,6 +16,13 @@ What is unique about Magma?
 
 Who do we aim to serve? Whose needs are top of mind?
 
+
+
+
 # 1.9
 
 How does this fit the big picture? Why are these the items we chose to work on?
+
+
+# References
+[Hasan, S., Padmanabhan, A., Davie, B., Rexford, J., Kozat, U., Gatewood, H., ... & Tomar, A. (2023). Building Flexible,{Low-Cost} Wireless Access Networks With Magma. In 20th USENIX Symposium on Networked Systems Design and Implementation (NSDI 23) (pp. 1667-1681).](https://arxiv.org/pdf/2209.10001.pdf)
