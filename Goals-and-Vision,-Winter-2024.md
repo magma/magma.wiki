@@ -49,6 +49,8 @@ These are not (yet) personas but give a flavor of who we see as users.
 * Use Case Specific Private Network Integrator (e.g., a Manufacturing IoT technology company building 5G integration into their factory robots)
 * Digital Divide Non-Profit Solution Provider
 
+We could do a survey of the community members (esp. those who identify as users) to find out **why** they're using it.
+
 ## Downstream Personas (of a hardened solution built on the opensource version)
 * Community leader in rural Africa seeking to provider internet access to their community
 * Small MVNO
