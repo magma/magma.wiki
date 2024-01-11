@@ -1,5 +1,12 @@
 What is the vision? Why do we exist? Not only tech but also big picture.
 
+# The Compelling Story for 2024
+What is the big reason(s) we are communicating out? Why would people listen? Who are the target "people"? What evidence do we have for our story?
+
+How does our story relate to our vision? Is our story a stepping stone enroute to our vision? Does it represent a shift in course from our earlier vision?
+
+How does our story relate to what's going on outside our community? In industry, research, user needs, other projects, etc.?
+
 # Vision history
 
 What is the legacy vision, at founding and later?
