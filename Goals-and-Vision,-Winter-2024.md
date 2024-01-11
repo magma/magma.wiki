@@ -32,7 +32,15 @@ What is unique about Magma?
 
 # Market and use cases
 
-Who do we aim to serve? Whose needs are top of mind?
+## Markets
+
+Who do we aim to serve? Be as specific as possible.
+
+Whose needs are top of mind? Personas.
+
+## Competitors
+
+What are our target markets currently using? 
 
 
 
