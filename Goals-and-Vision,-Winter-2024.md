@@ -7,10 +7,7 @@ How does our story relate to our vision? Is our story a stepping stone enroute t
 
 How does our story relate to what's going on outside our community? In industry, research, user needs, other projects, etc.?
 
-# Major Accomplishments in 2023
-What have we done in the last year that shows we're on track?
-
-# Vision history
+# Founding Vision
 
 What is the legacy vision, at founding and later?
 
@@ -52,10 +49,12 @@ We could do a survey of the community members (esp. those who identify as users)
 * Small MVNO
 * ...
 
+# Where are we?
 
-# 1.9
+Major Accomplishments in 2023: what have we done in the last year that shows we're on track?
 
-How does this fit the big picture? Why are these the items we chose to work on?
+
+1.9: how does this fit the big picture? Why are these the items we chose to work on?
 
 # Proposed new Vision and Mission statements for 2024
 ## Vision Statement
