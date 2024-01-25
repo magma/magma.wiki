@@ -22,10 +22,6 @@ low population density or income levels
 cess network from the core architecture
 - Development innovation: open source community, radically flexible system architecture
 
-From [the current home page](https://magmacore.org/):
-
-- TBD
-
 # How is this different?
 
 What is unique about Magma?
