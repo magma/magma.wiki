@@ -4,3 +4,9 @@ After 100 request within 15 minutes for a given IP, a 429: too many request erro
 
 The default rate limit is set in /magma/nms/config/config.ts in RATE_LIMIT_CONFIG.
 
+You can override the default values with these environment variables:
+`RATE_LIMIT_WINDOW=900000`
+`RATE_LIMIT_COUNT=100`
+
+To understand the code in depth see https://github.com/magma/magma/pull/15380/files
+
