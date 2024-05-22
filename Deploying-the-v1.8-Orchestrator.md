@@ -396,8 +396,6 @@ Now you need to modify the file config for the nginx ssl proxy, because the synt
 
 <img width="608" alt="image" src="https://github.com/magma/magma/assets/111581/756064d6-8437-481a-ad7f-6048e31d6696">
 
-[![image.png](https://wiki.jaubertnet.com/uploads/images/gallery/2023-06/scaled-1680-/v2U5i0oyDzPSMR5y-image.png)](https://wiki.jaubertnet.com/uploads/images/gallery/2023-06/v2U5i0oyDzPSMR5y-image.png)
-
 Now the certs are created you can rise the nms containers, use , docker compose -f docker-compose-nms.yml up -d. And proceed to enter the NMS container and create de master user.
 
 ```
