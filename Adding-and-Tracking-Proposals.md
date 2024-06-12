@@ -55,7 +55,9 @@ To be accepted, proposals must receive a majority vote from the TSC (these votes
 
 ### Tracking
 
-Proposals are tracked as GitHub Issues, using the [`type: proposal`](https://github.com/magma/magma/issues?q=is%3Aissue+label%3A%22type%3A+proposal%22+) label. Note that once resolved (`proposal: accepted`, `proposal: withdrawn` or `proposal: rejectd`), the associated Proposal GitHub issue is `closed` but remains [discoverable](https://github.com/magma/magma/issues?q=is%3Aissue+label%3A%22type%3A+proposal%22+is%3Aclosed) in order to document the conclusion.
+Proposals are saved as GitHub Issues, using the [`type: proposal`](https://github.com/magma/magma/issues?q=is%3Aissue+label%3A%22type%3A+proposal%22+) label. Note that once resolved (`proposal: accepted`, `proposal: withdrawn` or `proposal: rejectd`), the associated Proposal GitHub issue is `closed` but remains [discoverable](https://github.com/magma/magma/issues?q=is%3Aissue+label%3A%22type%3A+proposal%22+is%3Aclosed) in order to document the conclusion.
+
+Proposals are tracked using a Github Project: [Proposal Tracker](https://github.com/orgs/magma/projects/26/views/1)
 
 The `#proposals` Slack channel receives notifications when new proposals are created.
 
