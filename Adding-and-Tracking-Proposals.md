@@ -6,8 +6,6 @@ To start, consider skimming the existing [Magma project proposals](https://githu
 
 ## Overview
 
-> The current version of mermaid used by Github has a bug which does not support bottom-to-top sub-diagrams well.
-
 ```mermaid
 graph TD
     Start[Contributer creates Issue with tag `type: proposal`] --> TSC["Public discussion with TSC. 1)"]
