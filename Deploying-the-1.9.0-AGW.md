@@ -1,4 +1,10 @@
-The following is a mirror of [a Slack post](https://magmacore.slack.com/archives/C01Q1T14YJ2/p1732189582525479) by Tapas Mishra on Nov 25 2024. A similar wiki page is [Deploying the 1.8 Orchestrator](https://github.com/magma/magma/wiki/Deploying-the-v1.8-Orchestrator)
+The following is a mirror of [a Slack post](https://magmacore.slack.com/archives/C01Q1T14YJ2/p1732189582525479) by Tapas Mishra on Nov 25 2024. 
+
+* A similar wiki page is [Deploying the 1.8 Orchestrator](https://github.com/magma/magma/wiki/Deploying-the-v1.8-Orchestrator). 
+
+> Jim Blakely posted this relevant comment: 
+
+> This is, of course, for deployment of the non-containerized version. That is good but we should have similar for (and encourage the use of) the containerized version. I have a proposal in for putting the deployment docs and recipes into the magma-deployer project. https://github.com/magma/magma/issues/15575
 
 # Magma 1.9.0 AGW Deployment on Ubuntu 20.04
 
