@@ -1,0 +1,44 @@
+The following is a mirror of a Slack post by Tapas Mishra on Nov 25 2024.
+
+# Magma 1.9.0 AGW Deployment on Ubuntu 20.04
+
+## Prerequisites
+
+Ensure you have Ubuntu 20.04 installed.
+
+You need root access to the system.
+
+## Steps to Deploy Magma AGW
+
+1. Switch to the Root User
+
+`sudo su -`
+
+2.  Download the Installation Script
+
+`wget https://raw.githubusercontent.com/magma/magma/refs/heads/v1.9/lte/gateway/deploy/agw_install_ubuntu.sh`
+
+3. Add Execution Permission to the Script
+
+`chmod +x agw_install_ubuntu.sh`
+
+4. Modify the Script
+
+`Edit the script at lines 115-116 to match your eth1 IP information.`
+
+5. Execute the Script to Start the Deployment
+
+`./agw_install_ubuntu.sh`
+
+6. System Reboot
+
+The system will reboot after a few minutes. Log in again after the reboot. The deployment process may take 5-10 minutes or longer, depending on your internet speed.
+
+7. Monitor the Deployment Process
+
+To see the deployment process, run:
+`journalctl -fu agw_installation`
+
+8. Final Reboot and Check Magmad Status
+
+The system will reboot automatically again. After logging in, check the status of the Magmad process: bash service 'magma@*' status
