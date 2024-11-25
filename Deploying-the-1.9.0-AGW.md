@@ -1,4 +1,4 @@
-The following is a mirror of a Slack post by Tapas Mishra on Nov 25 2024.
+The following is a mirror of [a Slack post](https://magmacore.slack.com/archives/C01Q1T14YJ2/p1732189582525479) by Tapas Mishra on Nov 25 2024. A similar wiki page is [Deploying the 1.8 Orchestrator](https://github.com/magma/magma/wiki/Deploying-the-v1.8-Orchestrator)
 
 # Magma 1.9.0 AGW Deployment on Ubuntu 20.04
 
