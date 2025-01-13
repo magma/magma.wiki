@@ -1,6 +1,4 @@
 # Deployer
-# Contributer
- 
 
 1) Documentation for Security Administrators at Live Deployment Sites 
 
@@ -36,13 +34,6 @@
 * Update Network Segmentation Rules: Ensure proper isolation of critical components. 
 * Check for Unauthorized Access to Control Plane: Monitor for any suspicious activity in the control plane. 
 
-3) Improvements to Core Software 
-
-* Inspect Software Dependencies: Ensure software dependencies are updated regularly to minimize vulnerabilities. 
-* Analyze API Security: Regularly update and audit API security practices to avoid vulnerabilities. 
-* Inspect Encryption Methods: Evaluate and improve encryption techniques and protocols to ensure secure data transmission and storage. 
-* Update Network Segmentation Rules: Enhance segmentation strategies to protect critical components from potential breaches. 
-
 4) Performance 
 
 * Monitor Network Traffic: Analyze traffic patterns to identify performance issues or unusual activity. 
@@ -61,6 +52,24 @@
 * Backup Core Configuration: Ensure backups are taken regularly and stored securely for recovery purposes. 
 * Test Disaster Recovery Plan: Regularly simulate security breaches or disasters to test recovery strategies and ensure quick restoration of services. 
 
+8) Access Control & Identity Management 
+
+* Audit Access Controls: Periodically validate that only authorized users have access to critical systems and applications. 
+* Review User Account Audits: Regularly disable or remove inactive accounts to prevent unauthorized access. 
+* Validate VPN Configurations: Ensure VPN access is correctly implemented and encryption standards are met for remote users. 
+
+
+# Contributer
+ 
+
+3) Improvements to Core Software 
+
+* Inspect Software Dependencies: Ensure software dependencies are updated regularly to minimize vulnerabilities. 
+* Analyze API Security: Regularly update and audit API security practices to avoid vulnerabilities. 
+* Inspect Encryption Methods: Evaluate and improve encryption techniques and protocols to ensure secure data transmission and storage. 
+* Update Network Segmentation Rules: Enhance segmentation strategies to protect critical components from potential breaches. 
+
+
 7) Vulnerability Management 
 
 * Check for Vulnerability Reports: Stay up to date with CVEs and ensure they are reviewed for relevance to Magma components. 
@@ -70,8 +79,3 @@
 
  
 
-8) Access Control & Identity Management 
-
-* Audit Access Controls: Periodically validate that only authorized users have access to critical systems and applications. 
-* Review User Account Audits: Regularly disable or remove inactive accounts to prevent unauthorized access. 
-* Validate VPN Configurations: Ensure VPN access is correctly implemented and encryption standards are met for remote users. 
