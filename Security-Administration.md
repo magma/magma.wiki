@@ -49,14 +49,14 @@
 
 6) Backup & Recovery 
 
-* Backup Core Configuration: Ensure backups are taken regularly and stored securely for recovery purposes. 
+* Backup Core Configuration: Ensure backups are taken regularly and stored securely for recovery purposes. (where is the configuration store)
 * Test Disaster Recovery Plan: Regularly simulate security breaches or disasters to test recovery strategies and ensure quick restoration of services. 
-
+(wait for previous item)
 8) Access Control & Identity Management 
 
 * Audit Access Controls: Periodically validate that only authorized users have access to critical systems and applications. 
 * Review User Account Audits: Regularly disable or remove inactive accounts to prevent unauthorized access. 
-* Validate VPN Configurations: Ensure VPN access is correctly implemented and encryption standards are met for remote users. 
+* Validate VPN Configurations: Ensure VPN access is correctly implemented and encryption standards are met for remote users. (delete)
 
 
 # Contributer
