@@ -11,5 +11,6 @@ The intended uses are
 
 et cetera
 
-Useful Links
+Also see:
+* [Magma Starter Kit information on Linux Foundation Project Wiki](https://lf-magma.atlassian.net/wiki/x/Ndx5)
 
