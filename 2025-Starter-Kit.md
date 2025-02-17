@@ -1,4 +1,4 @@
-# Starter Kit 2025 Introduction  
+## Starter Kit 2025 Introduction  
 
 Magma TSC has been working on creating a Starter Kit that consists of digital controllers (AGW, UE) and radio (4G and 5G).
 The intended uses are 
