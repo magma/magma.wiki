@@ -11,6 +11,13 @@ The intended uses are
 
 et cetera
 
+# Starter Kit Inventroy: Management and Status
+
+
+
+
+# Starter Kit Allocation: Process
+
 Also see:
 * [Magma Starter Kit information on Linux Foundation Project Wiki](https://lf-magma.atlassian.net/wiki/x/Ndx5)
 
