@@ -13,6 +13,12 @@ et cetera
 
 ## Inventroy: Management and Status
 
+Status (Feb 24, 2025) - 
+1. Isolated Networks, the company in charge of inventory management, has assigned [Julie Lobb](julie.lobb@isolatednet.works) as the point of contact
+2. It is recommended that the TSC Chair and coordinator for Starter Kits are included in all communications with them
+> As of Feb, 2025 [Jordan Vrtanoski](jordan.vrtanoski@connectvg.com ) is the TSC chair and [Som Sikdar](som@barnstormers.group) is the starter kit coordinator
+
+3. Proposal template, allocation procedure, shipping request process and other processes are being developed (will be tracked at TSC)
 
 
 
